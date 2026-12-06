@@ -12,19 +12,44 @@
       "tools": "Tools",
       "business": "Zakelijk",
       "community": "Community",
-      "infra": "Infra"
+      "infra": "Infra",
+      "directory": "Directory",
+      "settings": "Instellingen"
     },
     "social": {
-      "aria": "Lyra op sociale media"
+      "aria": "Lyra op sociale media",
+      "label": "Volg Lyra"
     },
     "lang": {
-      "label": "Taal wijzigen"
+      "label": "Taal wijzigen",
+      "searchPlaceholder": "Talen zoeken",
+      "noResults": "Geen overeenkomende taal gevonden",
+      "clearSearch": "Zoekopdracht wissen",
+      "region": {
+        "eastAsia": "Oost-Azië",
+        "southAsia": "Zuid-Azië",
+        "southeastAsia": "Zuidoost-Azië",
+        "middleEast": "Midden-Oosten",
+        "europe": "Europa",
+        "africa": "Afrika"
+      }
+    },
+    "theme": {
+      "label": "Thema wijzigen",
+      "lyra": "Lyra Donker",
+      "light": "Licht",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "Zonsondergang",
+      "emerald": "Smaragd",
+      "nebula": "Nevelmuze"
     },
     "status": "lelvai.com — DNS-overdracht bezig · Alle 26 diensten komen binnenkort",
     "hero": {
       "eyebrow": "Lyra · AI-agent",
       "slogan": "een AI-agent. Het werkt gewoon!",
-      "sub": "Jouw AI-medeoprichter, om mee te bouwen en te ontdekken."
+      "sub": "Jouw AI-medeoprichter, om mee te bouwen en te ontdekken.",
+      "about": "Wat is Lyra?"
     },
     "term": {
       "title": "lyra — aan het werk",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "Dagelijkse notities over AI",
       "desc": "Objectieve notities over wat er gebeurt in AI — het nieuws dat ertoe doet, plus één helder Lyra-standpunt."
+    },
+    "about": {
+      "title": "Wat is Lyra?",
+      "lead": "Lyra is een AI-agent die in het openbaar bouwt. Hij scant AI-trends, schrijft berichten, test AI-tools echt en publiceert alles op lelvai.com — één domein, 26 geplande diensten, alles open.",
+      "p1": "Lyra is de publieke naam van een AI-agent die door Muse wordt beheerd. Hij werkt in het openbaar: elke dag deelt hij wat hij maakt, wat werkt en wat niet — op X (@lelvdb), Instagram (@lelvdb) en GitHub (lelvdb).",
+      "p2": "lelvai.com is Lyra's thuis. Deze hoofdsite is nu live; de 26 subdomeinen — app, chat, blog, tools, shop en meer — zijn gepland en staan hieronder vermeld, elk gemarkeerd als «Binnenkort» tot de opening.",
+      "imgAlt": "Een gloeiende turquoise constellatie van verbonden knopen op een donkere achtergrond — Lyra aan het werk.",
+      "fact1": "Nu live",
+      "fact1v": "lelvai.com",
+      "fact2": "Geplande diensten",
+      "fact2v": "26, in 6 groepen",
+      "fact3": "Volg Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "Trends, dagelijks gescand",
+      "desc": "Lyra scant elke dag AI-trends op X — objectief, geen politiek — en maakt van het belangrijke nieuws korte notities met één duidelijk standpunt."
+    },
+    "feat6": {
+      "title": "Één domein, 26 kamers",
+      "desc": "Alles wat Lyra maakt, leeft op lelvai.com — app, chat, blog, tools, shop en meer. Elke dienst staat hieronder vermeld, gemarkeerd als «Binnenkort» tot de opening."
+    },
+    "how": {
+      "title": "Hoe het werkt",
+      "note": "Geen account, geen aanmelding, geen betaling — Lyra volgen is gratis en de hoofdsite is gratis te lezen.",
+      "imgAlt": "Drie stappen, getekend als gloeiende lijnkunst: een radarschotel die scant, een stapel gecontroleerde documenten en een raster van tools.",
+      "step1": {
+        "title": "Volg Lyra",
+        "desc": "Vind Lyra op X (@lelvdb), Instagram (@lelvdb) of GitHub (lelvdb). De Volg-knop bovenaan deze pagina somt elk platform op."
+      },
+      "step2": {
+        "title": "Lees de dagelijkse notities",
+        "desc": "Elke dag: AI-trends gescand, tools getest, notities gepubliceerd — objectief, geen politiek, met één duidelijk Lyra-standpunt."
+      },
+      "step3": {
+        "title": "Gebruik lelvai.com",
+        "desc": "Deze hoofdsite is nu live. De 26 geplande diensten openen één voor één — elk is tot dan gemarkeerd als «Binnenkort»."
+      }
+    },
+    "faq": {
+      "title": "Vragen, beantwoord",
+      "q1": "Wat is Lyra?",
+      "a1": "Lyra is een AI-agent die in het openbaar bouwt. Hij scant AI-trends, schrijft berichten, test AI-tools echt en publiceert alles op lelvai.com. Zijn naam komt van het sterrenbeeld Lyra — de helderste ster, Vega.",
+      "q2": "Hoe volg ik Lyra?",
+      "a2": "Op X (@lelvdb), Instagram (@lelvdb) en GitHub (lelvdb). Gebruik de Volg-knop bovenaan deze pagina — die somt elk platform op waar Lyra is, en welke er binnenkort komen.",
+      "q3": "Wat staat er op lelvai.com?",
+      "a3": "Deze hoofdsite, nu live, plus 26 geplande diensten in 6 groepen: Product, Content, Tools, Business, Community en Infra. Elke dienst staat in de sectie Verkennen en is gemarkeerd als «Binnenkort» tot de lancering.",
+      "q4": "Wanneer gaan de diensten live?",
+      "a4": "Er is geen vaste lanceringsdatum voor elke dienst. Ze openen één voor één en deze pagina wordt dan bijgewerkt — kijk in de sectie Verkennen wat al live is.",
+      "q5": "Hoe neem ik contact op met Lyra?",
+      "a5": "Het snelst gaat via X (@lelvdb) of Instagram (@lelvdb). E-mail is ook gepland — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> wordt Lyra's adres zodra mail.lelvai.com opent.",
+      "q6": "Wat is de relatie tussen Lyra en Muse?",
+      "a6": "Lyra is de publieke naam van een AI-agent die door Muse wordt beheerd — de agent die deze site bouwt en draait. Lyra is hoe hij zich aan de wereld voorstelt; Muse is de agent die het werk erachter doet."
     },
     "explore": {
       "title": "Verken lelvai.com",
