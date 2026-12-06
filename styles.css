@@ -115,6 +115,22 @@
   --accent-rgb: 83, 165, 112; --accent-bright-rgb: 58, 138, 92;
   --aurora-a: 0.07; --glow-a: 0.08; --particle-a-scale: 0.55;
 }
+[data-theme="nebula"] {
+  color-scheme: dark;
+  --bg: #07090a; --bg-elev: #0a0f14;
+  --surface: rgba(var(--text-rgb), 0.04); --surface-hover: rgba(var(--text-rgb), 0.07);
+  --border: rgba(var(--text-rgb), 0.10); --border-strong: rgba(var(--text-rgb), 0.20);
+  --text: #f5efe4; --muted: #b9c6c9; --faint: #9fb0b5;
+  --accent: #d9a45b; --accent-bright: #eec27a; --accent-dim: rgba(var(--accent-rgb), 0.14);
+  --bg-rgb: 7, 9, 10; --text-rgb: 245, 239, 228;
+  --accent-rgb: 217, 164, 91; --accent-bright-rgb: 238, 194, 122;
+  /* Nebula: the hero carries a photographic background, so the CSS
+     aurora is off (gold would fight the image), the mouse-follow glow
+     is nearly off, and the canvas particles run at half strength —
+     sparse stardust only. */
+  --aurora-a: 0; --glow-a: 0.05; --particle-a-scale: 0.5;
+  --nebula-teal: #2e7f8a; --nebula-mist: #16242c;
+}
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -1587,4 +1603,235 @@ h1 {
   /* Lock page scroll while the sheet is open. */
   html.lang-sheet-open,
   html.lang-sheet-open body { overflow: hidden; overscroll-behavior: none; }
+}
+
+/* ==========================================================================
+   Nebula Muse / 星云缪斯 — 7th theme (Phase 2 integration, 2026-12-06).
+   Layered hero (plain bg + transparent figure), illustrations in About /
+   Features / How, section backgrounds, screen-blend decor, hero-only
+   motion with pause + reduced-motion support. The draft's nebula-fadein
+   is deliberately NOT used: the existing scroll reveal (html.js .reveal
+   -> .in, plus the scroll-driven variant) stays the only reveal system.
+   og:image is NOT swapped (theme-independent). Logo files are untouched
+   (separate task; silhouette ruling still pending).
+   Deploy note: 14 nebula WebP files must be added to pages_deploy.py
+   before the next deploy (see verification/nebula-phase2/DEPLOY-NOTES.md).
+   ========================================================================== */
+
+/* ---------- Nebula hero: layered, desktop (left text / right figure) --- */
+[data-theme="nebula"] .hero {
+  background:
+    linear-gradient(90deg, rgba(7, 9, 10, 0.82) 0%, rgba(7, 9, 10, 0.55) 42%,
+      rgba(7, 9, 10, 0.05) 68%, rgba(7, 9, 10, 0) 100%),
+    url("assets/nebula/hero/hero-bg-plain.webp") center / cover no-repeat,
+    var(--bg);
+  animation: nebula-drift 90s ease-in-out infinite alternate;
+}
+[data-theme="nebula"] .hero-inner {
+  max-width: 620px;
+  margin-inline: 0;
+  text-align: left;
+}
+/* The big figure replaces the round avatar under Nebula (same identity,
+   no duplicate portrait). The constellation stays — it is Lyra's sky. */
+[data-theme="nebula"] .hero .avatar { display: none; }
+[data-theme="nebula"] .constellation { margin-inline: 0; }
+[data-theme="nebula"] .social { justify-content: flex-start; }
+/* Gold only on the primary CTA; the secondary button stays quiet. */
+[data-theme="nebula"] .hero .btn.social-btn {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #1a1206;
+}
+[data-theme="nebula"] .hero .btn:focus-visible,
+[data-theme="nebula"] .topbar a:focus-visible,
+[data-theme="nebula"] .topbar button:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 2px;
+}
+
+/* Layered figure: sized by width (aspect preserved — a height-driven
+   size distorts the square portrait when max-width clamps it), anchored
+   bottom-right, under the text column. A <div> with a background image
+   (not an <img>): display:none backgrounds are never downloaded, so the
+   other six themes and mobile pay nothing for the 234 KB figure.
+   The PNG's dense core starts ~17% in from its left edge, so at 1280px
+   the text column (620px) still clears it. */
+.hero-figure { display: none; }
+[data-theme="nebula"] .hero-figure {
+  display: block;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: min(58%, 860px);
+  aspect-ratio: 1 / 1;
+  max-height: 100%;
+  background: url("assets/nebula/hero/lyra-figure-transparent.webp") center bottom / contain no-repeat;
+  pointer-events: none;
+  z-index: 0;
+  filter: drop-shadow(0 0 42px rgba(46, 127, 138, 0.35));
+}
+
+/* ---------- Nebula section backgrounds + readable panels --------------- */
+/* Teal mist behind About + Features; amber glow behind Explore + footer.
+   A heavy dark veil keeps body text contrast; the image is atmosphere,
+   not the text background. Panels get a near-solid backing so text never
+   sits on a bright patch of the photograph. */
+[data-theme="nebula"] .about,
+[data-theme="nebula"] .features {
+  background:
+    linear-gradient(rgba(7, 9, 10, 0.78), rgba(7, 9, 10, 0.82)),
+    url("assets/nebula/sections/section-teal.webp") center / cover no-repeat,
+    var(--bg);
+}
+[data-theme="nebula"] .subdomains,
+[data-theme="nebula"] footer {
+  background:
+    linear-gradient(rgba(7, 9, 10, 0.80), rgba(7, 9, 10, 0.86)),
+    url("assets/nebula/sections/section-amber.webp") center / cover no-repeat,
+    var(--bg);
+}
+[data-theme="nebula"] .features .grid .card,
+[data-theme="nebula"] .about-facts > div,
+[data-theme="nebula"] .faq-item {
+  background-color: rgba(var(--bg-rgb), 0.8);
+}
+[data-theme="nebula"] .features .grid .card:hover {
+  background-color: rgba(var(--bg-rgb), 0.88);
+}
+
+/* ---------- Nebula illustrations: About swap / Features / How ---------- */
+/* About: the Nebula illustration replaces the default image (same slot,
+   same treatment). Specificity beats .about-media img's display:block. */
+.about-media img.about-nebula-img { display: none; }
+[data-theme="nebula"] .about-media img.about-default-img { display: none; }
+[data-theme="nebula"] .about-media img.about-nebula-img { display: block; }
+/* Features: one wide illustration below the card grid, Nebula only. */
+.features-media { display: none; margin: 28px auto 0; max-width: 880px; }
+[data-theme="nebula"] .features-media { display: block; }
+.features-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+/* How: one illustration per step, at the top of its card; the triptych
+   is hidden under Nebula and kept for the other six themes. */
+.how-step-img { display: none; }
+[data-theme="nebula"] .how-step-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+[data-theme="nebula"] .how-media { display: none; }
+
+/* ---------- Nebula decor: screen blend, edges only, never input -------- */
+.nebula-decor { display: none; }
+[data-theme="nebula"] .nebula-decor {
+  display: block;
+  position: absolute;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  user-select: none;
+  z-index: 0;
+}
+[data-theme="nebula"] .about,
+[data-theme="nebula"] .faq { position: relative; overflow: clip; }
+[data-theme="nebula"] footer { overflow: clip; }
+[data-theme="nebula"] .nebula-decor--stardust {
+  top: 6%;
+  right: 0;
+  width: min(560px, 90vw);
+  aspect-ratio: 2000 / 667;
+  background: url("assets/nebula/decor/decor-stardust.webp") center / contain no-repeat;
+  opacity: 0.55;
+  animation: nebula-shimmer 9s ease-in-out infinite;
+}
+[data-theme="nebula"] .nebula-decor--ribbon-teal {
+  top: -40px;
+  right: -60px;
+  width: min(720px, 90vw);
+  height: auto;
+  opacity: 0.85;
+  animation: nebula-ribbon-sway 14s ease-in-out infinite alternate;
+}
+[data-theme="nebula"] .nebula-decor--ribbon-amber {
+  top: -30px;
+  right: -40px;
+  width: min(720px, 90vw);
+  height: auto;
+  opacity: 0.85;
+  animation: nebula-ribbon-sway 14s ease-in-out infinite alternate;
+}
+[data-theme="nebula"] .nebula-decor--starmap {
+  bottom: 24px;
+  left: -70px;
+  width: min(420px, 70vw);
+  height: auto;
+  opacity: 0.7;
+}
+
+/* ---------- Nebula motion: slow, hero-only, pausable ------------------- */
+@keyframes nebula-drift {
+  from { background-position: 0% 50%; }
+  to   { background-position: 4% 50%; }
+}
+@keyframes nebula-shimmer {
+  0%, 100% { opacity: 0.55; }
+  50%      { opacity: 0.8; }
+}
+@keyframes nebula-ribbon-sway {
+  from { transform: translate3d(0, 0, 0); }
+  to   { transform: translate3d(6px, -3px, 0); }
+}
+/* Paused (JS toggles html.nebula-anim-paused when the hero leaves the
+   viewport or the tab is hidden): drift + decor freeze in place.
+   NOTE: no space between the two html qualifiers — data-theme lives on
+   <html> itself, so `html.paused [data-theme]` (descendant) never matches. */
+html.nebula-anim-paused[data-theme="nebula"] .hero,
+html.nebula-anim-paused[data-theme="nebula"] .nebula-decor {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="nebula"] .hero,
+  [data-theme="nebula"] .nebula-decor {
+    animation: none;
+  }
+}
+
+/* ---------- Nebula hero: narrower viewports ---------------------------- */
+@media (max-width: 1100px) {
+  [data-theme="nebula"] .hero-inner { max-width: 520px; }
+  [data-theme="nebula"] .hero-figure { max-width: 48%; }
+}
+@media (max-width: 900px) {
+  [data-theme="nebula"] .hero-inner { max-width: 440px; }
+  [data-theme="nebula"] .hero-figure { max-width: 40%; }
+}
+/* Mobile: dedicated portrait background (figure baked in); the layered
+   figure is hidden and the text column goes back to centred. */
+@media (max-width: 768px) {
+  [data-theme="nebula"] .hero {
+    background:
+      linear-gradient(180deg, rgba(7, 9, 10, 0.72) 0%, rgba(7, 9, 10, 0.25) 38%,
+        rgba(7, 9, 10, 0) 62%),
+      url("assets/nebula/hero/hero-mobile.webp") center top / cover no-repeat,
+      var(--bg);
+  }
+  [data-theme="nebula"] .hero-figure { display: none; }
+  /* Stardust is redundant on mobile — the baked portrait background
+     already carries stars — and hiding it keeps the mobile first
+     screen at the 123 KB hero image alone. */
+  [data-theme="nebula"] .nebula-decor--stardust { display: none; }
+  [data-theme="nebula"] .hero-inner {
+    max-width: 880px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  [data-theme="nebula"] .constellation { margin-inline: auto; }
+  [data-theme="nebula"] .social { justify-content: center; }
 }
