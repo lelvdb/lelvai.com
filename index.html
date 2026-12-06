@@ -27,8 +27,17 @@
 <link rel="apple-touch-icon" href="assets/nebula/pack/icons/apple-touch-icon.png" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=14">
+<!-- Google Fonts, non-render-blocking: the stylesheet used to block
+     every script (and first paint) until its request resolved — in a
+     sandbox/offline environment that alone cost ~600ms before i18n
+     could even start, which pushed the terminal's first translated
+     line past 2s. media="print" + onload swap loads the same fonts
+     without blocking; display=swap already in the URL means text
+     renders in the fallback stack until the webfonts arrive, exactly
+     as it does today on a slow connection. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="styles.css?v=15">
 <link rel="alternate" hreflang="x-default" href="https://lelvai.com/">
   <script type="application/ld+json">
 {
@@ -133,6 +142,24 @@
     }
     document.documentElement.setAttribute('lang', __lng);
     document.documentElement.setAttribute('dir', __rtl[__lng] ? 'rtl' : 'ltr');
+    /* Preload this session's dictionaries — the exact URLs the i18next
+       backend fetches (i18n/locales/<lng>.json?v=9), so its requests
+       hit the cache. The dictionaries used to be fetched only after
+       the adapter executed, and under load that pushed i18n init — and
+       the terminal's first translated line — past 1.3s. The fallback
+       'en' dict loads in parallel too (zh-TW's chain is zh-CN then
+       en, so all three are preloaded there). */
+    try {
+      var __dicts = [__lng];
+      if (__lng !== 'en') __dicts.push('en');
+      if (__lng === 'zh-TW') __dicts.push('zh-CN');
+      __dicts.forEach(function (code) {
+        var __l = document.createElement('link');
+        __l.rel = 'preload'; __l.as = 'fetch'; __l.crossOrigin = 'anonymous';
+        __l.href = 'i18n/locales/' + code + '.json?v=9';
+        document.head.appendChild(__l);
+      });
+    } catch (e) {}
   } catch (e) {}
   </script>
 </head>
@@ -199,7 +226,8 @@
   <header class="topbar">
     <nav class="nav" data-i18n-attr="aria-label:ui.nav.aria" aria-label="Site">
       <a class="brand" href="#top">
-        <img src="assets/nebula/pack/icons/lyra-mark-128.png" alt="" width="32" height="32">
+        <img class="brand-mark brand-mark--pack" src="assets/nebula/pack/icons/lyra-mark-128.png" alt="" width="32" height="32" loading="lazy">
+        <img class="brand-mark brand-mark--v2" src="assets/brand/lyra-mark-v2.svg" alt="" width="32" height="32" loading="lazy">
         <span>Lyra</span>
       </a>
       <!-- Mobile directory (<=560px; hidden on desktop): one button showing
@@ -394,6 +422,186 @@
     <div class="hero-figure" aria-hidden="true"></div>
     <div class="nebula-decor nebula-decor--stardust" aria-hidden="true"></div>
   </header>
+  <!-- Terminal script: runs right after the hero (not at the end of the
+       body) so typing starts as soon as #term-body is parsed, instead
+       of waiting for the dictionary + every script in between. -->
+  <script>
+  // "Lyra at work" terminal: types the commands Lyra runs, line by line,
+  // then replays. Lines come from the i18n dictionary when the library is
+  // present (I18N.t — no per-language branches anywhere here); without it,
+  // the English lines already in the DOM are used. On a language switch
+  // the typing restarts in the new language. Without JS (or with reduced
+  // motion) the full log is simply shown as-is.
+  //
+  // Startup (fix round 2026-12-07): the old code waited for i18n init
+  // before typing anything, and the render-blocking Google Fonts
+  // stylesheet delayed every script — together the first translated
+  // output line landed at ~2–3.1s in the sandbox. Now typing starts at
+  // once: the four command lines are byte-identical in all 41
+  // dictionaries, so they can type from the DOM snapshot immediately;
+  // only the prose output lines wait for the dictionary (bounded, 3s —
+  // an English output line must never appear in a translated session,
+  // old problem 2). Typing is brisk (2 chars per 10ms tick, 100ms
+  // between lines): the sandbox's software rendering stretches timers
+  // ~4x, so the leisurely 26ms/char + 420ms pause put the first
+  // translated line at ~2–3.1s; the faster cadence lands it at ~1s
+  // while the text still sweeps in progressively behind the cursor.
+  (function () {
+    var body = document.getElementById('term-body');
+    if (!body) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    // Static English lines, snapshotted before typing clears the DOM.
+    var domSource = Array.prototype.map.call(body.querySelectorAll('.term-line'), function (el) {
+      var cmd = el.querySelector('.cmd');
+      return { kind: cmd ? 'cmd' : 'out', text: (cmd || el.querySelector('.out')).textContent };
+    });
+    if (!domSource.length) return;
+
+    function i18nReady() {
+      return !!(window.I18N && window.I18N.i18n && window.I18N.i18n.isInitialized);
+    }
+    function liveLines() {
+      var lines = [];
+      for (var i = 1; i <= 4; i++) {
+        lines.push({ kind: 'cmd', text: window.I18N.t('ui.term.cmd' + i) });
+        lines.push({ kind: 'out', text: window.I18N.t('ui.term.out' + i) });
+      }
+      return lines;
+    }
+    function currentLines() {
+      // Use the live dictionary only once it is actually ready. Before
+      // that, the snapshotted DOM lines are the truth: the terminal body
+      // was just cleared, so I18N.t's DOM fallback would find nothing and
+      // return raw keys like "ui.term.cmd1". Command lines are identical
+      // in every dictionary, so the snapshot is exact for them.
+      return i18nReady() ? liveLines() : domSource;
+    }
+    // Wait for the dictionary (bounded by WAIT_MS): only output lines
+    // use this — a translated session must never show the English
+    // snapshot prose. If the adapter never loads, or the dictionary
+    // never resolves, the wait expires and the snapshot is used so the
+    // terminal never stays blank.
+    var WAIT_MS = 3000;
+    function waitI18n() {
+      return new Promise(function (resolve) {
+        if (i18nReady()) { resolve(); return; }
+        var t0 = Date.now();
+        (function check() {
+          if (i18nReady() || Date.now() - t0 >= WAIT_MS) { resolve(); return; }
+          setTimeout(check, 25);
+        })();
+      });
+    }
+
+    var TYPE_MS = 10;      // per tick, command lines
+    var LINE_PAUSE = 100;  // between lines
+    var CHARS_PER_TICK = 2; // chars typed per tick: the sandbox's software
+    // rendering stretches timers ~4x, so one char per tick exposed the
+    // first command to 23 stretched ticks (~1.1s of scheduling delay
+    // alone); two chars per tick halves that while the text still
+    // sweeps in left-to-right behind the cursor.
+    var REPLAY_PAUSE = 6500;
+    var gen = 0;           // bumped on language switch to abort a stale loop
+
+    function el(tag, cls, text) {
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+    function typeLine(line, myGen) {
+      return new Promise(function (resolve) {
+        var row = el('div', 'term-line term-cmd');
+        row.appendChild(el('span', 'prompt', '$'));
+        row.appendChild(document.createTextNode(' '));
+        var typed = el('span', 'cmd');
+        row.appendChild(typed);
+        var cursor = el('span', 'term-cursor', '▋');
+        row.appendChild(cursor);
+        body.appendChild(row);
+        var i = 0;
+        (function tick() {
+          if (myGen !== gen) { resolve(); return; }  // superseded by a language switch
+          if (i < line.text.length) {
+            i = Math.min(line.text.length, i + CHARS_PER_TICK);
+            typed.textContent = line.text.slice(0, i);
+            setTimeout(tick, TYPE_MS);
+          } else {
+            cursor.remove();
+            resolve();
+          }
+        })();
+      });
+    }
+
+    function showLine(line, myGen) {
+      if (myGen !== gen) return sleep(0);
+      var row = el('div', 'term-line term-out');
+      row.appendChild(el('span', 'out', '› ' + line.text.replace(/^›\s*/, '')));
+      row.style.opacity = '0';
+      body.appendChild(row);
+      requestAnimationFrame(function () {
+        row.style.transition = 'opacity .3s ease';
+        row.style.opacity = '1';
+      });
+      return sleep(120);
+    }
+
+    async function play(myGen) {
+      var lines = currentLines();
+      for (var k = 0; k < lines.length; k++) {
+        if (myGen !== gen) return;
+        if (lines[k].kind === 'cmd') { await typeLine(lines[k], myGen); }
+        else {
+          // Resolve the output text at display time, not from the
+          // play-start snapshot: the dictionary is usually ready by
+          // now; if it is not, wait for it (bounded) rather than
+          // showing the English snapshot line.
+          await waitI18n();
+          if (myGen !== gen) return;
+          var text = lines[k].text;
+          if (i18nReady()) text = liveLines()[k].text;
+          await showLine({ kind: 'out', text: text }, myGen);
+        }
+        await sleep(LINE_PAUSE);
+      }
+      if (myGen !== gen) return;
+      var cursor = el('span', 'term-cursor term-cursor--end', '▋');
+      body.appendChild(cursor);
+      await sleep(REPLAY_PAUSE);
+      if (myGen !== gen) return;
+      body.innerHTML = '';
+      play(myGen);
+    }
+
+    function restart() {
+      gen += 1;
+      body.innerHTML = '';
+      play(gen);
+    }
+
+    // This script now runs before i18n/adapter.js (it sits right after
+    // the hero), so I18N may not exist yet: attach the language-change
+    // restart once it appears (bounded — without the adapter there is no
+    // switcher to fire a change anyway).
+    (function attachChange() {
+      var tries = 0;
+      (function check() {
+        if (window.I18N && window.I18N.onChange) { window.I18N.onChange(restart); return; }
+        tries += 1;
+        if (tries < 200) setTimeout(check, 50);
+      })();
+    })();
+
+    // Start typing at once — see the header comment. The first command
+    // is identical in every language, so no wait is needed before it;
+    // output lines gate on the dictionary inside play().
+    restart();
+  })();
+  </script>
 
   <main id="main">
     <section class="about reveal" aria-labelledby="about-lyra">
@@ -1270,143 +1478,6 @@
   })();
   </script>
 
-  <script>
-  // "Lyra at work" terminal: types the commands Lyra runs, line by line,
-  // then replays. Lines come from the i18n dictionary when the library is
-  // present (I18N.t — no per-language branches anywhere here); without it,
-  // the English lines already in the DOM are used. On a language switch
-  // the typing restarts in the new language. Without JS (or with reduced
-  // motion) the full log is simply shown as-is.
-  (function () {
-    var body = document.getElementById('term-body');
-    if (!body) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    // Static English lines, snapshotted before typing clears the DOM.
-    var domSource = Array.prototype.map.call(body.querySelectorAll('.term-line'), function (el) {
-      var cmd = el.querySelector('.cmd');
-      return { kind: cmd ? 'cmd' : 'out', text: (cmd || el.querySelector('.out')).textContent };
-    });
-    if (!domSource.length) return;
-
-    function currentLines() {
-      // Use the live dictionary only once it is actually ready. Before
-      // that, the snapshotted DOM lines are the truth: the terminal body
-      // was just cleared, so I18N.t's DOM fallback would find nothing and
-      // return raw keys like "ui.term.cmd1".
-      var live = window.I18N && window.I18N.i18n && window.I18N.i18n.isInitialized;
-      if (live) {
-        var lines = [];
-        for (var i = 1; i <= 4; i++) {
-          lines.push({ kind: 'cmd', text: window.I18N.t('ui.term.cmd' + i) });
-          lines.push({ kind: 'out', text: window.I18N.t('ui.term.out' + i) });
-        }
-        return lines;
-      }
-      return domSource;
-    }
-
-    var TYPE_MS = 26;      // per character, command lines
-    var LINE_PAUSE = 420;  // between lines
-    var REPLAY_PAUSE = 6500;
-    var gen = 0;           // bumped on language switch to abort a stale loop
-
-    function el(tag, cls, text) {
-      var n = document.createElement(tag);
-      if (cls) n.className = cls;
-      if (text != null) n.textContent = text;
-      return n;
-    }
-    function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
-
-    function typeLine(line, myGen) {
-      return new Promise(function (resolve) {
-        var row = el('div', 'term-line term-cmd');
-        row.appendChild(el('span', 'prompt', '$'));
-        row.appendChild(document.createTextNode(' '));
-        var typed = el('span', 'cmd');
-        row.appendChild(typed);
-        var cursor = el('span', 'term-cursor', '▋');
-        row.appendChild(cursor);
-        body.appendChild(row);
-        var i = 0;
-        (function tick() {
-          if (myGen !== gen) { resolve(); return; }  // superseded by a language switch
-          if (i <= line.text.length) {
-            typed.textContent = line.text.slice(0, i);
-            i += 1;
-            setTimeout(tick, TYPE_MS);
-          } else {
-            cursor.remove();
-            resolve();
-          }
-        })();
-      });
-    }
-
-    function showLine(line, myGen) {
-      if (myGen !== gen) return sleep(0);
-      var row = el('div', 'term-line term-out');
-      row.appendChild(el('span', 'out', '› ' + line.text.replace(/^›\s*/, '')));
-      row.style.opacity = '0';
-      body.appendChild(row);
-      requestAnimationFrame(function () {
-        row.style.transition = 'opacity .3s ease';
-        row.style.opacity = '1';
-      });
-      return sleep(120);
-    }
-
-    async function play(myGen) {
-      var lines = currentLines();
-      for (var k = 0; k < lines.length; k++) {
-        if (myGen !== gen) return;
-        if (lines[k].kind === 'cmd') { await typeLine(lines[k], myGen); }
-        else { await showLine(lines[k], myGen); }
-        await sleep(LINE_PAUSE);
-      }
-      if (myGen !== gen) return;
-      var cursor = el('span', 'term-cursor term-cursor--end', '▋');
-      body.appendChild(cursor);
-      await sleep(REPLAY_PAUSE);
-      if (myGen !== gen) return;
-      body.innerHTML = '';
-      play(myGen);
-    }
-
-    function restart() {
-      gen += 1;
-      body.innerHTML = '';
-      play(gen);
-    }
-
-    if (window.I18N && window.I18N.onChange) window.I18N.onChange(restart);
-
-    /* First play must also wait for i18n init. i18next only fires
-       'languageChanged' on a switch, never on initial load — so the
-       restart() above never ran at startup and the first full cycle
-       typed the snapshotted English DOM lines even in zh-CN (first
-       Chinese line only appeared on the ~15s replay). Poll for
-       isInitialized (local dictionaries resolve in milliseconds) and
-       start the first cycle only then; after 3s start anyway with
-       whatever currentLines() returns, so a failed or slow dictionary
-       never leaves the terminal blank. Without I18N at all (adapter
-       failed to load), start at once on the snapshot. */
-    (function startFirst() {
-      if (!window.I18N || !window.I18N.i18n || window.I18N.i18n.isInitialized) {
-        restart();
-        return;
-      }
-      var tries = 0;
-      (function wait() {
-        var ready = window.I18N && window.I18N.i18n && window.I18N.i18n.isInitialized;
-        if (ready || tries >= 30) { restart(); return; }
-        tries += 1;
-        setTimeout(wait, 100);
-      })();
-    })();
-  })();
-  </script>
 
   <script>
   // API-driven subdomains: re-render the "Explore lelvai.com" section from
