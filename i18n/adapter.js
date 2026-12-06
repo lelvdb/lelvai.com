@@ -66,6 +66,38 @@
     { code: 'pcm', name: 'Naija', en: 'Nigerian Pidgin', region: 'Africa' }
   ];
   var REGIONS = ['East Asia', 'South Asia', 'Southeast Asia', 'Middle East', 'Europe', 'Africa'];
+  var REGION_KEYS = { 'East Asia': 'eastAsia', 'South Asia': 'southAsia', 'Southeast Asia': 'southeastAsia', 'Middle East': 'middleEast', 'Europe': 'europe', 'Africa': 'africa' };
+
+  /* Localized language names for the search index, from the browser's
+   * own CLDR data (Intl.DisplayNames) — no 41x41 name table in the
+   * dictionaries. Verified in headless Chromium 158: no code throws,
+   * but wuu / arz / apc / apd / pcm have no CLDR name in any UI
+   * language (of() returns the code itself) and pnb resolves to the
+   * odd 'lah' — so a missing/identity result is dropped and the
+   * self-name + English name already in the index still cover those
+   * rows. The index is rebuilt on every language switch. */
+  var displayNamesByUI = {};
+  function localizedLangName(code, uiLang) {
+    if (typeof Intl === 'undefined' || !Intl.DisplayNames) return null;
+    try {
+      if (!displayNamesByUI[uiLang]) displayNamesByUI[uiLang] = new Intl.DisplayNames([uiLang], { type: 'language' });
+      var v = displayNamesByUI[uiLang].of(code);
+      return (v && v !== code) ? v : null;
+    } catch (e) { return null; }
+  }
+  function searchHaystack(l, uiLang) {
+    var parts = [l.name, l.en, l.code];
+    var loc = localizedLangName(l.code, uiLang);
+    if (loc) parts.push(loc);
+    return parts.join(' ').toLowerCase();
+  }
+  function regionTitle(region) {
+    if (!initialized) return region;
+    var key = REGION_KEYS[region];
+    if (!key) return region;
+    var v = i18n.t('ui.lang.region.' + key);
+    return (typeof v === 'string' && v !== 'ui.lang.region.' + key) ? v : region;
+  }
   var SUPPORTED = {};
   LANGS.forEach(function (l) { SUPPORTED[l.code] = l; });
 
@@ -143,7 +175,7 @@
     html.setAttribute('dir', RTL[code] ? 'rtl' : 'ltr');
     var label = document.querySelector('[data-i18n-lang-label]');
     if (label) label.textContent = meta.name;
-    var menu = document.querySelector('[data-i18n-switcher] .lang-menu');
+    var menu = document.querySelector('[data-i18n-switcher] .lang-menu') || document.querySelector('body > .lang-menu');
     if (menu) {
       Array.prototype.forEach.call(menu.querySelectorAll('[data-lang]'), function (btn) {
         if (btn.getAttribute('data-lang') === code) btn.setAttribute('aria-current', 'true');
@@ -159,14 +191,15 @@
   function buildMenu() {
     var host = document.querySelector('[data-i18n-lang-groups]');
     if (!host) return;
+    var uiLang = currentCode();
     var out = '';
     REGIONS.forEach(function (region) {
       var items = LANGS.filter(function (l) { return l.region === region; });
       if (!items.length) return;
-      out += '<div class="lang-group"><p class="lang-group-title">' + region + '</p><ul>';
+      out += '<div class="lang-group"><p class="lang-group-title">' + esc(regionTitle(region)) + '</p><ul>';
       items.forEach(function (l) {
         out += '<li><button type="button" role="menuitem" data-lang="' + l.code +
-          '" data-search="' + esc((l.name + ' ' + l.en).toLowerCase()) + '">' +
+          '" data-search="' + esc(searchHaystack(l, uiLang)) + '">' +
           '<span class="lang-name">' + esc(l.name) + '</span>' +
           (l.en !== l.name ? '<span class="lang-en">' + esc(l.en) + '</span>' : '') +
           '<svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>' +
@@ -175,6 +208,40 @@
       out += '</ul></div>';
     });
     host.innerHTML = out;
+  }
+
+  /* Filter the built menu by query; module-level (not inside
+   * wireSwitcher) so a language switch can rebuild the menu and then
+   * re-apply the query that is still in the search box. Shows the
+   * localized empty state when nothing matches. */
+  function filterLangMenu(q) {
+    var menu = document.querySelector('.lang-menu');
+    if (!menu) return;
+    q = (q || '').trim().toLowerCase();
+    var anyVisible = false;
+    Array.prototype.forEach.call(menu.querySelectorAll('.lang-group'), function (group) {
+      var any = false;
+      Array.prototype.forEach.call(group.querySelectorAll('li'), function (li) {
+        var btnEl = li.querySelector('[data-lang]');
+        var hit = !q || (btnEl.getAttribute('data-search') || '').indexOf(q) !== -1;
+        li.style.display = hit ? '' : 'none';
+        if (hit) any = true;
+      });
+      group.style.display = any ? '' : 'none';
+      if (any) anyVisible = true;
+    });
+    var empty = menu.querySelector('.lang-empty');
+    if (empty) empty.hidden = !(q && !anyVisible);
+  }
+  /* Rebuild the menu (translated group titles + search index in the new
+   * UI language) and re-apply the query still in the search box. */
+  function refreshLangMenu() {
+    buildMenu();
+    var search = document.querySelector('.lang-search-input');
+    filterLangMenu(search ? search.value : '');
+    /* Re-apply the current-language check: buildMenu replaced the
+       buttons, so aria-current must be set again on the fresh nodes. */
+    updateChrome();
   }
 
   /* Mobile bottom sheet (≤560px): the menu is portaled to <body> while
@@ -232,7 +299,7 @@
       }
       menu.hidden = false;
       btn.setAttribute('aria-expanded', 'true');
-      if (search) { search.value = ''; filter(''); search.focus(); }
+      if (search) { search.value = ''; filterLangMenu(''); search.focus(); }
     }
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
@@ -266,20 +333,14 @@
       if (mq.addEventListener) mq.addEventListener('change', onViewportChange);
       else if (mq.addListener) mq.addListener(onViewportChange);
     }
-    function filter(q) {
-      q = (q || '').trim().toLowerCase();
-      Array.prototype.forEach.call(menu.querySelectorAll('.lang-group'), function (group) {
-        var any = false;
-        Array.prototype.forEach.call(group.querySelectorAll('li'), function (li) {
-          var btnEl = li.querySelector('[data-lang]');
-          var hit = !q || (btnEl.getAttribute('data-search') || '').indexOf(q) !== -1;
-          li.style.display = hit ? '' : 'none';
-          if (hit) any = true;
-        });
-        group.style.display = any ? '' : 'none';
-      });
-    }
-    if (search) search.addEventListener('input', function () { filter(search.value); });
+    if (search) search.addEventListener('input', function () { filterLangMenu(search.value); });
+    /* Empty-state clear button: clears the query, restores all groups,
+       and returns focus to the search box. */
+    var clearBtn = menu.querySelector('.lang-clear');
+    if (clearBtn) clearBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (search) { search.value = ''; filterLangMenu(''); search.focus(); }
+    });
     menu.addEventListener('click', function (e) {
       var target = e.target.closest ? e.target.closest('[data-lang]') : null;
       if (!target) return;
@@ -349,10 +410,11 @@
       i18n.isInitialized = true;
       try { localStorage.setItem(STORAGE_KEY, FALLBACK); } catch (e) {}
       apply(document);
+      refreshLangMenu();
       fireListeners(FALLBACK);
       return Promise.resolve();
     }
-    return fetch('i18n/locales/' + code + '.json?v=6').then(function (r) {
+    return fetch('i18n/locales/' + code + '.json?v=7').then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (json) {
@@ -361,6 +423,7 @@
       i18n.isInitialized = true;
       try { localStorage.setItem(STORAGE_KEY, code); } catch (e) {}
       apply(document);
+      refreshLangMenu();
       fireListeners(code);
     }).catch(function () {
       degradedDict = null;
@@ -421,7 +484,7 @@
     options.resources = global.LYRA_I18N_RESOURCES;
   } else {
     chain = chain.use(global.i18nextHttpBackend);
-    options.backend = { loadPath: 'i18n/locales/{{lng}}.json?v=6' };
+    options.backend = { loadPath: 'i18n/locales/{{lng}}.json?v=7' };
   }
   try {
     chain.init(options, function (err) {
@@ -433,7 +496,7 @@
     degradedInit();
   }
   }
-  i18n.on('languageChanged', function () { apply(document); });
+  i18n.on('languageChanged', function () { apply(document); refreshLangMenu(); });
 
   /* API-rendered cards (and any later DOM) translate automatically. */
   if ('MutationObserver' in global) {
