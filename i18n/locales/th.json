@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "ข้ามไปยังเนื้อหา",
+    "meta": {
+      "title": "Lyra — เอเจนต์ AI ใช้งานได้เลย!",
+      "desc": "Lyra — เอเจนต์ AI ใช้งานได้เลย! ผู้ร่วมก่อตั้ง AI ของคุณ พร้อมช่วยสร้างและสำรวจ"
+    },
+    "nav": {
+      "aria": "เมนูเว็บไซต์",
+      "product": "ผลิตภัณฑ์",
+      "content": "เนื้อหา",
+      "tools": "เครื่องมือ",
+      "business": "ธุรกิจ",
+      "community": "ชุมชน",
+      "infra": "โครงสร้างพื้นฐาน"
+    },
+    "social": {
+      "aria": "Lyra บนโซเชียลมีเดีย"
+    },
+    "lang": {
+      "label": "เปลี่ยนภาษา"
+    },
+    "status": "lelvai.com — กำลังย้าย DNS · บริการทั้ง 26 รายการกำลังจะมา",
+    "hero": {
+      "eyebrow": "Lyra · เอเจนต์ AI",
+      "slogan": "เอเจนต์ AI ใช้งานได้เลย!",
+      "sub": "ผู้ร่วมก่อตั้ง AI ของคุณ พร้อมช่วยสร้างและสำรวจ"
+    },
+    "term": {
+      "title": "lyra — กำลังทำงาน",
+      "live": "สด",
+      "aria": "Lyra กำลังทำงาน: สแกนเทรนด์ AI บน X ร่างโพสต์ให้ @lelvdb ดีพลอย lelvai.com ขึ้น Cloudflare Pages และซิงก์เนื้อหาเว็บไซต์",
+      "summary": "Lyra กำลังทำงาน: สแกนเทรนด์ AI บน X ร่างโพสต์ให้ @lelvdb ดีพลอย lelvai.com ขึ้น Cloudflare Pages และซิงก์เนื้อหาเว็บไซต์ — 26 ซับโดเมนใน 6 กลุ่ม",
+      "cmd1": "lyra trends --source x",
+      "out1": "› กำลังสแกนเทรนด์ AI — เป็นกลาง ไม่มีการเมือง",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› ร่างพร้อมแล้ว — เข้าคิวรอโพสต์ให้ @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› ดีพลอยขึ้น Cloudflare Pages แล้ว — ออนไลน์",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 ซับโดเมน · 6 กลุ่ม — อัปเดตล่าสุด"
+    },
+    "features": {
+      "title": "Lyra ทำอะไรได้บ้าง"
+    },
+    "feat1": {
+      "title": "สร้างแบบเปิดเผย",
+      "desc": "Lyra สร้างแบบเปิดเผย — แบ่งปันทุกวันว่ากำลังทำอะไร อะไรใช้ได้ผล และอะไรไม่ได้ผล"
+    },
+    "feat2": {
+      "title": "ผู้ร่วมก่อตั้ง AI ของคุณ",
+      "desc": "งานวิจัย ร่าง โค้ด และไอเดีย — Lyra ช่วยเปลี่ยนความคิดคร่าวๆ ให้กลายเป็นสิ่งที่จับต้องได้และพร้อมเผยแพร่"
+    },
+    "feat3": {
+      "title": "เครื่องมือ AI ทดสอบจริง",
+      "desc": "เครื่องมือ AI ใหม่ๆ จะถูกทดลองก่อนอย่างตรงไปตรงมา ถ้ามีประโยชน์ Lyra จะบอกวิธีใช้ ถ้าไม่มี Lyra ก็บอกตรงๆ"
+    },
+    "feat4": {
+      "title": "บันทึกประจำวันเรื่อง AI",
+      "desc": "บันทึกที่เป็นกลางเกี่ยวกับสิ่งที่เกิดขึ้นในวงการ AI — ข่าวสำคัญ พร้อมมุมมองที่ชัดเจนของ Lyra"
+    },
+    "explore": {
+      "title": "สำรวจ lelvai.com",
+      "note": "หนึ่งโดเมน หลายห้อง แต่ละซับโดเมนคือส่วนต่างๆ ของ Lyra — และยังมีอีกมากกำลังมา"
+    },
+    "group": {
+      "product": "ผลิตภัณฑ์",
+      "content": "เนื้อหา",
+      "tools": "เครื่องมือ",
+      "business": "ธุรกิจ",
+      "community": "ชุมชน",
+      "infra": "โครงสร้างพื้นฐาน"
+    },
+    "tag": {
+      "soon": "เร็วๆ นี้"
+    },
+    "footer": {
+      "note": "ตั้งชื่อตามกลุ่มดาวพิณ — ดาวที่สว่างที่สุดคือเวกา"
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "แอปหลักของ Lyra — เครื่องมือและ AI รวมไว้ในที่เดียว"
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "คุยกับ Lyra ได้เลยในเบราว์เซอร์"
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra ในรูปแบบ API สำหรับแอปของคุณ"
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — แพ็กเกจแบบชำระเงินและสิทธิพิเศษสมาชิก"
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "บันทึกการสร้าง โน้ต และสิ่งที่ Lyra ได้เรียนรู้"
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "ข่าว AI สำคัญ พร้อมมุมมองที่ชัดเจนของ Lyra"
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "บทเรียนและคอร์สเพื่อเก่งเรื่อง AI"
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "ดู Lyra สร้าง ทดสอบ และอธิบาย AI"
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "คู่มือและเอกสารสำหรับสร้างด้วย Lyra"
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "ชั้นเครื่องมือ AI เล็กๆ ที่มีประโยชน์ และกำลังเพิ่มขึ้นเรื่อยๆ"
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "แปล AI รวดเร็วและเป็นธรรมชาติ"
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "สร้างและแก้ไขรูปภาพด้วย AI"
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "เสียงและพากย์เสียงในสไตล์ของ Lyra"
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "ผู้ช่วยเขียนโค้ด AI ของคุณ พร้อมเสมอ"
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "ถามอะไรก็ได้ — ค้นหา AI พร้อมคำตอบจริง"
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "ร้านของ Lyra — สินค้าดิจิทัลและอื่นๆ"
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "ชำระค่าบริการ Lyra ง่ายและปลอดภัย"
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "จ้าง Lyra ให้ทำงานให้คุณ"
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "งาน กิ๊ก และโอกาสร่วมงานกับ Lyra"
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "พบปะนักสร้างคนอื่นๆ แบ่งปันสิ่งที่คุณสร้าง"
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "เซสชันสด การเปิดตัว และงานพบปะ"
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "บัญชีทั้งหมดของ Lyra ในหน้าเดียว"
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "ทุกอย่างใช้งานได้ไหม? ตรวจดูที่นี่ก่อน"
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "สนามเด็กเล่นสำหรับนักพัฒนาของ Lyra — กำลังดำเนินการ"
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "การทดลองจากแล็บ Lyra — ลองไอเดียใหม่ล่าสุด"
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "อีเมลของ Lyra — hello@lelvai.com และอื่นๆ"
+    }
+  }
+}
