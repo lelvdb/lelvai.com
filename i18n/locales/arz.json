@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "روح للمحتوى",
+    "meta": {
+      "title": "Lyra — وكيل ذكاء اصطناعي. بيشتغل وخلاص!",
+      "desc": "Lyra — وكيل ذكاء اصطناعي. بيشتغل وخلاص! الشريك المؤسس بتاعك في الذكاء الاصطناعي، عشان يساعدك تبني وتستكشف."
+    },
+    "nav": {
+      "aria": "التنقل في الموقع",
+      "product": "المنتج",
+      "content": "المحتوى",
+      "tools": "الأدوات",
+      "business": "الأعمال",
+      "community": "المجتمع",
+      "infra": "البنية التحتية"
+    },
+    "social": {
+      "aria": "Lyra على السوشيال ميديا"
+    },
+    "lang": {
+      "label": "غيّر اللغة"
+    },
+    "status": "lelvai.com — نقل الـ DNS شغال · كل الخدمات الـ 26 جايين قريب",
+    "hero": {
+      "eyebrow": "Lyra · وكيل ذكاء اصطناعي",
+      "slogan": "وكيل ذكاء اصطناعي. بيشتغل وخلاص!",
+      "sub": "الشريك المؤسس بتاعك في الذكاء الاصطناعي، عشان يساعدك تبني وتستكشف."
+    },
+    "term": {
+      "title": "lyra — شغال",
+      "live": "مباشر",
+      "aria": "Lyra شغالة: بتتصفح ترندات الذكاء الاصطناعي على X، وبتكتب بوستات لـ @lelvdb، وبتنشر lelvai.com على Cloudflare Pages، وبتزامن محتوى الموقع.",
+      "summary": "Lyra شغالة: بتتصفح ترندات الذكاء الاصطناعي على X، وبتكتب بوستات لـ @lelvdb، وبتنشر lelvai.com على Cloudflare Pages، وبتزامن محتوى الموقع — 26 نطاق فرعي في 6 مجموعات.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› بتصفح ترندات الذكاء الاصطناعي — بموضوعية، من غير سياسة",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› المسودة جاهزة — في الدور لـ @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› اتنشر على Cloudflare Pages — مباشر",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 نطاق فرعي · 6 مجموعات — كله متحدث"
+    },
+    "features": {
+      "title": "Lyra بتعمل إيه"
+    },
+    "feat1": {
+      "title": "البناء على العلن",
+      "desc": "Lyra بتبني على العلن — كل يوم بتشارك إيه اللي بيتبني، وإيه اللي شغال، وإيه اللي مش شغال."
+    },
+    "feat2": {
+      "title": "الشريك المؤسس بتاعك في الذكاء الاصطناعي",
+      "desc": "أبحاث، مسودات، كود وأفكار — Lyra بتساعدك تحول فكرة خام لحاجة حقيقية وقابلة للنشر."
+    },
+    "feat3": {
+      "title": "أدوات ذكاء اصطناعي، متجربة بجد",
+      "desc": "أدوات الذكاء الاصطناعي الجديدة بتتجرب الأول وبصدق. لو مفيدة، Lyra بتوريك إزاي. ولو لأ، بتقول بصراحة."
+    },
+    "feat4": {
+      "title": "ملاحظات يومية عن الذكاء الاصطناعي",
+      "desc": "ملاحظات موضوعية عن إيه اللي بيحصل في الذكاء الاصطناعي — أخبار مهمة، مع وجهة نظر واضحة من Lyra."
+    },
+    "explore": {
+      "title": "استكشف lelvai.com",
+      "note": "دومين واحد، أوض كتير. كل نطاق فرعي جزء مختلف من Lyra — ولسه في أكتر جاي."
+    },
+    "group": {
+      "product": "المنتج",
+      "content": "المحتوى",
+      "tools": "الأدوات",
+      "business": "الأعمال",
+      "community": "المجتمع",
+      "infra": "البنية التحتية"
+    },
+    "tag": {
+      "soon": "جاي قريب"
+    },
+    "footer": {
+      "note": "الاسم من كوكبة Lyra — ألمع نجمة، Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "تطبيق Lyra الرئيسي — أدوات وذكاء اصطناعي، كلهم في مكان واحد."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "اتكلم مع Lyra، على طول من المتصفح."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra كـ API، لتطبيقاتك."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — خطط مدفوعة ومزايا للأعضاء."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "سجلات البناء، ملاحظات، وإيه اللي اتعلمته Lyra."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "أخبار ذكاء اصطناعي مهمة، مع وجهة نظر واضحة من Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "دروس وكورسات عشان تتقن الذكاء الاصطناعي."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "شوف إزاي Lyra بتبني وتجرب وتشرح الذكاء الاصطناعي."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "أدلة ووثائق للبناء مع Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "مجموعة بتكبر من أدوات الذكاء الاصطناعي الصغيرة والمفيدة."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "ترجمة ذكاء اصطناعي سريعة وطبيعية."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "اصنع وعدّل الصور بالذكاء الاصطناعي."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "صوت ودبلجة، بأسلوب Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "مساعدك البرمجي بالذكاء الاصطناعي، جاهز دايماً."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "اسأل أي حاجة — بحث ذكاء اصطناعي بإجابات حقيقية."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "متجر Lyra — منتجات رقمية وأكتر."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "ادفع لخدمات Lyra بسهولة وأمان."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "وظف Lyra عشان تشتغل لك."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "مهام وشغل وفرص للعمل مع Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "اتعرف على بناة تانيين، وشارك اللي بنيته."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "جلسات مباشرة، إطلاقات، ولقاءات."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "كل حسابات Lyra، في صفحة واحدة."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "كل حاجة شغالة؟ اتأكد من هنا الأول."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "ملعب مطوري Lyra — قيد العمل."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "تجارب من مختبر Lyra — جرب أجدد الأفكار."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "بريد Lyra — hello@lelvai.com وغيره."
+    }
+  }
+}
