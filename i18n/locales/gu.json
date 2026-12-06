@@ -181,7 +181,7 @@
     },
     "mail": {
       "name": "mail.lelvai.com",
-      "desc": "Lyra નું ઇમેઇલ — hello@lelvai.com અને વધુ."
+      "desc": "Lyra નું ઇમેઇલ — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> અને વધુ."
     }
   }
 }
