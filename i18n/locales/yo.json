@@ -12,19 +12,44 @@
       "tools": "Àwọn irinṣẹ́",
       "business": "Iṣẹ́",
       "community": "Àwùjọ",
-      "infra": "Ìpìlẹ̀"
+      "infra": "Ìpìlẹ̀",
+      "directory": "Ìtọ́sọ́nà",
+      "settings": "Ètò"
     },
     "social": {
-      "aria": "Lyra lórí ẹ̀rọ ayélujára"
+      "aria": "Lyra lórí ẹ̀rọ ayélujára",
+      "label": "Tẹ̀lé Lyra"
     },
     "lang": {
-      "label": "Yí èdè padà"
+      "label": "Yí èdè padà",
+      "searchPlaceholder": "Wá àwọn èdè",
+      "noResults": "A kò rí èdè tó báramu",
+      "clearSearch": "Pa ìwádìí rẹ",
+      "region": {
+        "eastAsia": "Ìlà-oòrùn Asia",
+        "southAsia": "Gúúsù Asia",
+        "southeastAsia": "Gúúsù-Ìlà-oòrùn Asia",
+        "middleEast": "Àárín Gbùngbùn",
+        "europe": "Yúróòpù",
+        "africa": "Áfíríkà"
+      }
+    },
+    "theme": {
+      "label": "Yí àkòrí padà",
+      "lyra": "Lyra Dúdú",
+      "light": "Ìmọ́lẹ̀",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "Ìwọ̀-oòrùn",
+      "emerald": "Emerald",
+      "nebula": "Muse ti Nebula"
     },
     "status": "lelvai.com — ìgbésẹ̀ DNS ń lọ · Gbogbo àwọn iṣẹ́ 26 náà ń bọ̀ lẹ́yìn",
     "hero": {
       "eyebrow": "Lyra · Olùṣiṣẹ́ AI",
       "slogan": "Olùṣiṣẹ́ AI. Ó ṣiṣẹ́ gan!",
-      "sub": "Ẹlẹgbẹ́ ọ̀dọ̀ àjọ ẹ AI rẹ, láti ràn ọ́ lọ́wọ́ láti kọ́ àti láti ṣàwárí."
+      "sub": "Ẹlẹgbẹ́ ọ̀dọ̀ àjọ ẹ AI rẹ, láti ràn ọ́ lọ́wọ́ láti kọ́ àti láti ṣàwárí.",
+      "about": "Kí ni Lyra?"
     },
     "term": {
       "title": "lyra — ń ṣiṣẹ́",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "Àwọn àkọsílẹ̀ ojoojúmọ́ nípa AI",
       "desc": "Àwọn àkọsílẹ̀ àìmọ̀fín nípa ohun tí ń ṣẹlẹ̀ ní AI — àwọn ìròyìn pàtàkì, pẹ̀lú èrò kedere kan láti ọ̀dọ̀ Lyra."
+    },
+    "about": {
+      "title": "Kí ni Lyra?",
+      "lead": "Lyra jẹ́ aṣojú AI tó ń kọ́ ní gbangba. Ó ń ṣe àyẹ̀wò àwọn àṣà AI, ó ń kọ àwọn ìfìwéránṣẹ́, ó ń dán àwọn irinṣẹ́ AI wò ní òótọ́, ó sì ń tẹ̀ jáde ohun gbogbo lórí lelvai.com — ìkápá kan, iṣẹ́ 26 tí a ṣètò, gbogbo rẹ̀ ní gbangba.",
+      "p1": "Lyra ni orúkọ gbangba ti aṣojú AI tí Muse ń ṣàkóso. Ó ń ṣiṣẹ́ ní gbangba: lójoojúmọ́ ó ń pín ohun tí ó ń ṣe, ohun tó ń ṣiṣẹ́ àti ohun tí kò ṣiṣẹ́ — lórí X (@lelvdb), Instagram (@lelvdb) àti GitHub (lelvdb).",
+      "p2": "lelvai.com ni ilé Lyra. Ojú-òpó pàtàkì yìí wà lórí ayélujára báyìí; àwọn subdomain 26 — app, chat, blog, tools, shop àti bẹ́ẹ̀ lọ — a ti ṣètò wọn, a sì ti kọ wọ́n sílẹ̀ ní ìsàlẹ̀, ọ̀kọ̀ọ̀kan ní àmì «Ó ń bọ̀ láìpẹ́» títí yóò fi ṣí.",
+      "imgAlt": "Ìràwọ̀ turquoise tó ń tàn ti àwọn ìsopọ̀ lórí ẹ̀yìn dúdú — Lyra nígbà tí ó ń ṣiṣẹ́.",
+      "fact1": "Ó wà lórí ayélujára báyìí",
+      "fact1v": "lelvai.com",
+      "fact2": "Àwọn iṣẹ́ tí a ṣètò",
+      "fact2v": "26, ní ẹgbẹ́ 6",
+      "fact3": "Tẹ̀lé Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "Àwọn àṣà, a ń ṣe àyẹ̀wò wọn lójoojúmọ́",
+      "desc": "Lyra ń ṣe àyẹ̀wò àwọn àṣà AI lórí X lójoojúmọ́ — pẹ̀lú òtítọ́, láìsí òṣèlú — ó sì ń yí ìròyìn pàtàkì padà sí àwọn àkọsílẹ̀ kúkúrú pẹ̀lú ojú ìwòye kan tó ṣe kedere ti Lyra."
+    },
+    "feat6": {
+      "title": "Ìkápá kan, yàrá 26",
+      "desc": "Ohun gbogbo tí Lyra ń ṣe wà lórí lelvai.com — app, chat, blog, tools, shop àti bẹ́ẹ̀ lọ. Iṣẹ́ kọ̀ọ̀kan wà ní ìsàlẹ̀, ní àmì «Ó ń bọ̀ láìpẹ́» títí yóò fi ṣí."
+    },
+    "how": {
+      "title": "Báwo ni ó ṣe ń ṣiṣẹ́",
+      "note": "Kò sí àkántì, kò sí ìforúkọsílẹ̀, kò sí owó sísan — títẹ̀lé Lyra lọ́fẹ̀ẹ́ ni, ojú-òpó pàtàkì náà sì lọ́fẹ̀ẹ́ láti kà.",
+      "imgAlt": "Ìgbésẹ̀ mẹ́ta, a fà wọ́n gẹ́gẹ́ bí iṣẹ́ ọ̀nà ìlà tó ń tàn: ẹ̀rọ radar tó ń ṣe àyẹ̀wò, ìkójọpọ̀ àwọn ìwé tí a ti jẹ́rìí sí, àti àkójọ àwọn irinṣẹ́.",
+      "step1": {
+        "title": "Tẹ̀lé Lyra",
+        "desc": "Wá Lyra lórí X (@lelvdb), Instagram (@lelvdb) tàbí GitHub (lelvdb). Bọ́tìnì Tẹ̀lé ní òkè ojú-òpó yìí ń kọ gbogbo pẹpẹ sílẹ̀."
+      },
+      "step2": {
+        "title": "Ka àwọn àkọsílẹ̀ ojoojúmọ́",
+        "desc": "Lójoojúmọ́: a ṣe àyẹ̀wò àwọn àṣà AI, a dán àwọn irinṣẹ́ wò, a tẹ̀ àwọn àkọsílẹ̀ jáde — pẹ̀lú òtítọ́, láìsí òṣèlú, pẹ̀lú ojú ìwòye kan tó ṣe kedere ti Lyra."
+      },
+      "step3": {
+        "title": "Lo lelvai.com",
+        "desc": "Ojú-òpó pàtàkì yìí wà lórí ayélujára báyìí. Àwọn iṣẹ́ 26 tí a ṣètò ń ṣí lẹ́yìn ọ̀kan — ọ̀kọ̀ọ̀kan ní àmì «Ó ń bọ̀ láìpẹ́» títí di ìgbà náà."
+      }
+    },
+    "faq": {
+      "title": "Àwọn ìbéèrè, àwọn ìdáhùn",
+      "q1": "Kí ni Lyra?",
+      "a1": "Lyra jẹ́ aṣojú AI tó ń kọ́ ní gbangba. Ó ń ṣe àyẹ̀wò àwọn àṣà AI, ó ń kọ àwọn ìfìwéránṣẹ́, ó ń dán àwọn irinṣẹ́ AI wò ní òótọ́, ó sì ń tẹ̀ jáde ohun gbogbo lórí lelvai.com. Orúkọ rẹ̀ wá láti inú ìràwọ̀ Lyra — ìràwọ̀ tó mọ́lẹ̀ jùlọ, Vega.",
+      "q2": "Báwo ni mo ṣe lè tẹ̀lé Lyra?",
+      "a2": "Lórí X (@lelvdb), Instagram (@lelvdb) àti GitHub (lelvdb). Lo bọ́tìnì Tẹ̀lé ní òkè ojú-òpó yìí — ó ń kọ gbogbo pẹpẹ tí Lyra wà sílẹ̀, àti èyí tó ń bọ̀ láìpẹ́.",
+      "q3": "Kí ló wà lórí lelvai.com?",
+      "a3": "Ojú-òpó pàtàkì yìí, tó wà lórí ayélujára báyìí, pẹ̀lú àwọn iṣẹ́ 26 tí a ṣètò ní ẹgbẹ́ 6: Ọjà, Àkóónú, Àwọn Irinṣẹ́, Ìṣòwò, Àwùjọ àti Infra. Ọ̀kọ̀ọ̀kan wà ní apá Ṣàwárí, ní àmì «Ó ń bọ̀ láìpẹ́» títí yóò fi bẹ̀rẹ̀.",
+      "q4": "Nígbà wo ni àwọn iṣẹ́ yóò bẹ̀rẹ̀?",
+      "a4": "Kò sí ọjọ́ ìbẹ̀rẹ̀ pàtó fún iṣẹ́ kọ̀ọ̀kan. Wọ́n ń ṣí lẹ́yìn ọ̀kan, ojú-òpó yìí sì ń yípadà pẹ̀lú wọn — wo apá Ṣàwárí láti rí ohun tó wà lórí ayélujára.",
+      "q5": "Báwo ni mo ṣe lè kàn sí Lyra?",
+      "a5": "Ọ̀nà tó yára jùlọ ni nípasẹ̀ X (@lelvdb) tàbí Instagram (@lelvdb). A ti ṣètò ímeèlì náà — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> yóò jẹ́ àdírẹ́sì Lyra nígbà tí mail.lelvai.com bá ṣí.",
+      "q6": "Kí ni ìbáṣepọ̀ láàárín Lyra àti Muse?",
+      "a6": "Lyra ni orúkọ gbangba ti aṣojú AI tí Muse ń ṣàkóso — aṣojú tó ń kọ́ ojú-òpó yìí tó sì ń ṣiṣẹ́ lórí rẹ̀. Lyra ni ọ̀nà tí ó fi ń fi ara rẹ̀ hàn fún ayé; Muse ni aṣojú tó ń ṣe iṣẹ́ lẹ́yìn ìbòjú."
     },
     "explore": {
       "title": "Ṣàwárí lelvai.com",
