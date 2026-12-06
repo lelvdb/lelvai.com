@@ -181,7 +181,7 @@
     },
     "mail": {
       "name": "mail.lelvai.com",
-      "desc": "E-mail Lyra — hello@lelvai.com i nie tylko."
+      "desc": "E-mail Lyra — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> i nie tylko."
     }
   }
 }
