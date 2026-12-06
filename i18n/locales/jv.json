@@ -12,19 +12,44 @@
       "tools": "Piranti",
       "business": "Bisnis",
       "community": "Komunitas",
-      "infra": "Infra"
+      "infra": "Infra",
+      "directory": "Direktori",
+      "settings": "Setelan"
     },
     "social": {
-      "aria": "Lyra ing media sosial"
+      "aria": "Lyra ing media sosial",
+      "label": "Tindakake Lyra"
     },
     "lang": {
-      "label": "Ganti basa"
+      "label": "Ganti basa",
+      "searchPlaceholder": "Goleki basa",
+      "noResults": "Ora ana basa sing cocog",
+      "clearSearch": "Busak panelusuran",
+      "region": {
+        "eastAsia": "Asia Wetan",
+        "southAsia": "Asia Kidul",
+        "southeastAsia": "Asia Kidul-Wetan",
+        "middleEast": "Timur Tengah",
+        "europe": "Eropa",
+        "africa": "Afrika"
+      }
+    },
+    "theme": {
+      "label": "Ganti tema",
+      "lyra": "Lyra Peteng",
+      "light": "Padhang",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "Surup",
+      "emerald": "Zamrud",
+      "nebula": "Muse Nebula"
     },
     "status": "lelvai.com — transfer DNS lagi lumaku · Kabeh 26 layanan enggal teka",
     "hero": {
       "eyebrow": "Lyra · Agen AI",
       "slogan": "agen AI. Langsung bisa!",
-      "sub": "Rekan pendiri AI Anda, mbantu mbangun lan njelajah."
+      "sub": "Rekan pendiri AI Anda, mbantu mbangun lan njelajah.",
+      "about": "Lyra iku apa?"
     },
     "term": {
       "title": "lyra — lagi nyambut gawe",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "Cathetan saben dina bab AI",
       "desc": "Cathetan objektif bab apa sing kedadeyan ing AI — warta penting, plus siji pamikiran cetha saka Lyra."
+    },
+    "about": {
+      "title": "Lyra iku apa?",
+      "lead": "Lyra iku agen AI sing mbangun kanthi terbuka. Dheweke mindhai tren AI, nulis kiriman, bener-bener nyoba piranti AI, lan nerbitake kabeh ing lelvai.com — siji domain, 26 layanan sing direncanakake, kabeh terbuka.",
+      "p1": "Lyra iku jeneng umum saka agen AI sing dioperasikake dening Muse. Dheweke makarya kanthi terbuka: saben dina nuduhake apa sing lagi digawe, apa sing bisa lan apa sing ora — ing X (@lelvdb), Instagram (@lelvdb), lan GitHub (lelvdb).",
+      "p2": "lelvai.com iku omahe Lyra. Situs utama iki wis live; 26 subdomain — app, chat, blog, tools, shop, lan liyane — wis direncanakake lan kadhaptar ing ngisor, saben-saben ditandhani «Enggal rawuh» nganti dibukak.",
+      "imgAlt": "Rasi lintang pirus sing mencorong saka simpul-simpul sing nyambung ing latar peteng — Lyra lagi makarya.",
+      "fact1": "Wis live",
+      "fact1v": "lelvai.com",
+      "fact2": "Layanan sing direncanakake",
+      "fact2v": "26, ing 6 kelompok",
+      "fact3": "Tindakake Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "Tren, dipindhai saben dina",
+      "desc": "Lyra mindhai tren AI ing X saben dina — objektif, tanpa politik — lan ngowahi warta penting dadi cathetan cekak kanthi siji panemu Lyra sing cetha."
+    },
+    "feat6": {
+      "title": "Siji domain, 26 kamar",
+      "desc": "Kabeh sing digawe Lyra ana ing lelvai.com — app, chat, blog, tools, shop, lan liyane. Saben layanan kadhaptar ing ngisor, ditandhani «Enggal rawuh» nganti dibukak."
+    },
+    "how": {
+      "title": "Cara kerjane",
+      "note": "Ora ana akun, ora ana ndhaptar, ora ana bayaran — ngetutake Lyra gratis lan situs utama gratis diwaca.",
+      "imgAlt": "Telu langkah, digambar minangka seni garis sing mencorong: antena radar sing mindhai, tumpukan dokumen sing wis diverifikasi, lan kothak piranti.",
+      "step1": {
+        "title": "Tindakake Lyra",
+        "desc": "Temokake Lyra ing X (@lelvdb), Instagram (@lelvdb), utawa GitHub (lelvdb). Tombol Tindakake ing ndhuwur kaca iki ndhaptar saben platform."
+      },
+      "step2": {
+        "title": "Waca cathetan saben dina",
+        "desc": "Saben dina: tren AI dipindhai, piranti dicoba, cathetan diterbitake — objektif, tanpa politik, kanthi siji panemu Lyra sing cetha."
+      },
+      "step3": {
+        "title": "Gunakake lelvai.com",
+        "desc": "Situs utama iki wis live. 26 layanan sing direncanakake dibukak siji-siji — saben-saben ditandhani «Enggal rawuh» nganti wektu iku."
+      }
+    },
+    "faq": {
+      "title": "Pitakon, dijawab",
+      "q1": "Lyra iku apa?",
+      "a1": "Lyra iku agen AI sing mbangun kanthi terbuka. Dheweke mindhai tren AI, nulis kiriman, bener-bener nyoba piranti AI, lan nerbitake kabeh ing lelvai.com. Jenenge saka rasi lintang Lyra — lintang paling padhang, Vega.",
+      "q2": "Kepriye carane ngetutake Lyra?",
+      "a2": "Ing X (@lelvdb), Instagram (@lelvdb), lan GitHub (lelvdb). Gunakake tombol Tindakake ing ndhuwur kaca iki — tombol iku ndhaptar saben platform sing ana Lyra, lan endi sing enggal rawuh.",
+      "q3": "Apa sing ana ing lelvai.com?",
+      "a3": "Situs utama iki, sing wis live, ditambah 26 layanan sing direncanakake ing 6 kelompok: Produk, Konten, Piranti, Bisnis, Komunitas, lan Infra. Saben-saben kadhaptar ing bagean Jelajahi lan ditandhani «Enggal rawuh» nganti diluncurake.",
+      "q4": "Kapan layanan diluncurake?",
+      "a4": "Ora ana tanggal peluncuran tetep kanggo saben layanan. Layanan dibukak siji-siji, lan kaca iki dianyari nalika dibukak — priksa bagean Jelajahi kanggo ndeleng apa sing wis live.",
+      "q5": "Kepriye carane hubungi Lyra?",
+      "a5": "Cara paling cepet yaiku liwat X (@lelvdb) utawa Instagram (@lelvdb). Email uga direncanakake — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> bakal dadi alamat Lyra yen mail.lelvai.com dibukak.",
+      "q6": "Apa hubungane Lyra lan Muse?",
+      "a6": "Lyra iku jeneng umum saka agen AI sing dioperasikake dening Muse — agen sing mbangun lan nglakokake situs iki. Lyra iku carane dheweke ngenalake awake marang donya; Muse iku agen sing nindakake pagawean ing mburi layar."
     },
     "explore": {
       "title": "Jelajahi lelvai.com",
