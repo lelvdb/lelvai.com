@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "ወደ ይዘት ዝለል",
+    "meta": {
+      "title": "Lyra — AI ወኪል። በትክክል ይሰራል!",
+      "desc": "Lyra — AI ወኪል። በትክክል ይሰራል! የእርስዎ AI አብሮ መስራች፣ ለመገንባት እና ለማሰስ እርስዎን ለመርዳት።"
+    },
+    "nav": {
+      "aria": "የጣቢያ አሰስ",
+      "product": "ምርት",
+      "content": "ይዘት",
+      "tools": "መሳሪያዎች",
+      "business": "ንግድ",
+      "community": "ማህበረሰብ",
+      "infra": "መሠረተ ልማት"
+    },
+    "social": {
+      "aria": "Lyra በማህበራዊ ሚዲያ"
+    },
+    "lang": {
+      "label": "ቋንቋ ቀይር"
+    },
+    "status": "lelvai.com — የ DNS ሽግግር በመካሄድ ላይ ነው · 26ቱም አገልግሎቶች በቅርቡ ይመጣሉ",
+    "hero": {
+      "eyebrow": "Lyra · AI ወኪል",
+      "slogan": "AI ወኪል። በትክክል ይሰራል!",
+      "sub": "የእርስዎ AI አብሮ መስራች፣ ለመገንባት እና ለማሰስ እርስዎን ለመርዳት።"
+    },
+    "term": {
+      "title": "lyra — በመሥራት ላይ",
+      "live": "ቀጥታ",
+      "aria": "Lyra እየሰራች ነው፡ በ X ላይ የ AI አዝማሚያዎችን እየቃኘች፣ ለ @lelvdb ልጥፎችን እያዘጋጀች፣ lelvai.com ን ወደ Cloudflare Pages እያሰማራች፣ የጣቢያ ይዘትን እያመሳሰልች ነው።",
+      "summary": "Lyra እየሰራች ነው፡ በ X ላይ የ AI አዝማሚያዎችን እየቃኘች፣ ለ @lelvdb ልጥፎችን እያዘጋጀች፣ lelvai.com ን ወደ Cloudflare Pages እያሰማራች፣ የጣቢያ ይዘትን እያመሳሰልች ነው — በ 6 ቡድኖች ውስጥ 26 ንዑስ ጎራዎች።",
+      "cmd1": "lyra trends --source x",
+      "out1": "› የ AI አዝማሚያዎችን እየቃኘሁ ነው — ገለልተኛ፣ ያለ ፖለቲካ",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› ረቂቁ ዝግጁ ነው — ለ @lelvdb በወረፋ ላይ",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› ወደ Cloudflare Pages ተሰማርቷል — ቀጥታ",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 ንዑስ ጎራዎች · 6 ቡድኖች — ሁሉም የተዘመኑ"
+    },
+    "features": {
+      "title": "Lyra ምን ታደርጋለች"
+    },
+    "feat1": {
+      "title": "በግልጽ መገንባት",
+      "desc": "Lyra በግልጽ ትገነባለች — ምን እየተገነባ እንደሆነ፣ ምን እንደሚሰራ እና ምን እንደማይሰራ በየቀኑ ታካፍላለች።"
+    },
+    "feat2": {
+      "title": "የእርስዎ AI አብሮ መስራች",
+      "desc": "ምርምር፣ ረቂቆች፣ ኮድ እና ሀሳቦች — Lyra ሻካራ ሀሳብን ወደ እውነተኛ እና ሊለቀቅ የሚችል ነገር ለመቀየር ይረዳል።"
+    },
+    "feat3": {
+      "title": "የ AI መሳሪያዎች፣ በእውነት የተሞከሩ",
+      "desc": "አዲስ የ AI መሳሪያዎች መጀመሪያ በታማኝነት ይሞከራሉ። ጠቃሚ ከሆነ Lyra እንዴት እንደሆነ ያሳያል። ካልሆነ በግልጽ ይናገራል።"
+    },
+    "feat4": {
+      "title": "ስለ AI ዕለታዊ ማስታወሻዎች",
+      "desc": "በ AI ውስጥ ምን እየተካሄደ እንዳለ ላይ ገለልተኛ ማስታወሻዎች — አስፈላጊ ዜናዎች፣ ከ Lyra ግልጽ አመለካከት ጋር።"
+    },
+    "explore": {
+      "title": "lelvai.com ን ያስሱ",
+      "note": "አንድ ጎራ፣ ብዙ ክፍሎች። እያንዳንዱ ንዑስ ጎራ የ Lyra የተለየ ክፍል ነው — እና ሌሎች በመንገድ ላይ ናቸው።"
+    },
+    "group": {
+      "product": "ምርት",
+      "content": "ይዘት",
+      "tools": "መሳሪያዎች",
+      "business": "ንግድ",
+      "community": "ማህበረሰብ",
+      "infra": "መሠረተ ልማት"
+    },
+    "tag": {
+      "soon": "በቅርቡ ይመጣል"
+    },
+    "footer": {
+      "note": "ስሙ ከ Lyra ህብረ ከዋክብት የተወሰደ ነው — ብሩህ ኮከብ፣ ቬጋ።"
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "የ Lyra ዋና መተግበሪያ — መሳሪያዎች እና AI፣ በአንድ ቦታ።"
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "በአሳሽዎ ውስጥ ከ Lyra ጋር ይወያዩ።"
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra እንደ API፣ ለመተግበሪያዎችዎ።"
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — የሚከፈልባቸው እቅዶች እና የአባል ጥቅሞች።"
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "የግንባታ ምዝገባዎች፣ ማስታወሻዎች እና Lyra የተማረችው።"
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "አስፈላጊ የ AI ዜናዎች፣ ከ Lyra ግልጽ አመለካከት ጋር።"
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "በ AI ብቁ ለመሆን አጋዥ ስልጠናዎች እና ኮርሶች።"
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Lyra AI ን እንዴት እንደምትገነባ፣ እንደምትሞክር እና እንደምታብራራ ይመልከቱ።"
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "ከ Lyra ጋር ለመገንባት መመሪያዎች እና ሰነዶች።"
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "ትንንሽ እና ጠቃሚ የ AI መሳሪያዎች እያደገ ያለ መደርደሪያ።"
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "ፈጣን እና ተፈጥሯዊ የ AI ትርጉም።"
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "በ AI ምስሎችን ይፍጠሩ እና ያርትዑ።"
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "በ Lyra ዘይቤ ድምጽ እና ድብልቅ።"
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "የእርስዎ AI የኮድረግ ረዳት፣ ሁልጊዜ ዝግጁ።"
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "የፈለጉትን ይጠይቁ — እውነተኛ መልሶች ያለው AI ፍለጋ።"
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "የ Lyra መደብር — ዲጂታል እቃዎች እና ሌሎች።"
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "ለ Lyra አገልግሎቶች በቀላሉ እና በአስተማማኝ ሁኔታ ይክፈሉ።"
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "ሥራ እንዲሰራልዎት Lyra ን ይቅጠሩ።"
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "ከ Lyra ጋር ለመሥራት ተግባራት፣ ሥራዎች እና እድሎች።"
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "ሌሎች ገንቢዎችን ያግኙ፣ የፈጠሩትን ያካፍሉ።"
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "ቀጥታ ክፍለ ጊዜያት፣ ማስጀመሪያዎች እና ስብሰባዎች።"
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "የ Lyra መለያዎች ሁሉ፣ በአንድ ገጽ ላይ።"
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "ሁሉም ነገር እየሰራ ነው? መጀመሪያ እዚህ ይመልከቱ።"
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "የ Lyra ገንቢዎች መጫወቻ ሜዳ — ሥራ በመካሄድ ላይ ነው።"
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "ከ Lyra ላብራቶሪ የተደረጉ ሙከራዎች — አዳዲስ ሀሳቦችን ይሞክሩ።"
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "የ Lyra ኢሜይል — hello@lelvai.com እና ሌሎች።"
+    }
+  }
+}
