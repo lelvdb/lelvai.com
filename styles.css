@@ -65,7 +65,7 @@
   --bg: #ffffff; --bg-elev: #f8f8f8;
   --surface: #f7f7f7; --surface-hover: #efefef;
   --border: #eaeaea; --border-strong: #d5d5d6;
-  --text: #18181b; --muted: #626264; --faint: #79797b;
+  --text: #18181b; --muted: #626264; --faint: #747476;
   --accent: #422ad5; --accent-bright: #6d5df0; --accent-dim: rgba(66, 42, 213, 0.12);
   --bg-rgb: 255, 255, 255; --text-rgb: 24, 24, 27;
   --accent-rgb: 66, 42, 213; --accent-bright-rgb: 109, 93, 240;
@@ -87,7 +87,7 @@
   --bg: #eceff4; --bg-elev: #e5e9f0;
   --surface: #e5e8ee; --surface-hover: #dfe2e7;
   --border: #dbdee4; --border-strong: #cacdd4;
-  --text: #2e3440; --muted: #6b707a; --faint: #7e838c;
+  --text: #2e3440; --muted: #626771; --faint: #666b75;
   --accent: #5e81ac; --accent-bright: #4a749f; --accent-dim: rgba(94, 129, 172, 0.12);
   --bg-rgb: 236, 239, 244; --text-rgb: 46, 52, 64;
   --accent-rgb: 94, 129, 172; --accent-bright-rgb: 74, 116, 159;
@@ -98,7 +98,7 @@
   --bg: #121c22; --bg-elev: #0e171e;
   --surface: #172128; --surface-hover: #1c272e;
   --border: #1f2a32; --border-strong: #2b3841;
-  --text: #9fb9d0; --muted: #728798; --faint: #647787;
+  --text: #9fb9d0; --muted: #768c9e; --faint: #738899;
   --accent: #ff865b; --accent-bright: #ffa07a; --accent-dim: rgba(255, 134, 91, 0.12);
   --bg-rgb: 18, 28, 34; --text-rgb: 159, 185, 208;
   --accent-rgb: 255, 134, 91; --accent-bright-rgb: 255, 160, 122;
@@ -109,7 +109,7 @@
   --bg: #ffffff; --bg-elev: #e8e8e8;
   --surface: #f8f8f9; --surface-hover: #f1f1f3;
   --border: #ededef; --border-strong: #dadcdf;
-  --text: #333c4d; --muted: #747a86; --faint: #898e98;
+  --text: #333c4d; --muted: #6a717d; --faint: #6f7582;
   --accent: #53a570; --accent-bright: #3a8a5c; --accent-dim: rgba(83, 165, 112, 0.12);
   --bg-rgb: 255, 255, 255; --text-rgb: 51, 60, 77;
   --accent-rgb: 83, 165, 112; --accent-bright-rgb: 58, 138, 92;
@@ -891,7 +891,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .sub--wide .sub-arrow { position: absolute; }
   section { padding: 56px 0 4px; }
   .social { gap: 10px; }
-  .btn { padding: 10px 18px; font-size: 0.92rem; }
+  .btn { padding: 10px 18px; font-size: 0.92rem; min-height: 44px; }
   .nav { gap: 12px; padding: 0 14px; }
   .brand span { display: none; }
   .terminal { margin-top: 36px; }
