@@ -181,7 +181,7 @@
     },
     "mail": {
       "name": "mail.lelvai.com",
-      "desc": "የ Lyra ኢሜይል — hello@lelvai.com እና ሌሎች።"
+      "desc": "የ Lyra ኢሜይል — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> እና ሌሎች።"
     }
   }
 }
