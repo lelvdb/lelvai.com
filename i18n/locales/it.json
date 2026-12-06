@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Vai al contenuto",
+    "meta": {
+      "title": "Lyra — un agente AI. Funziona e basta!",
+      "desc": "Lyra — un agente AI. Funziona e basta! Il tuo co-fondatore AI, per costruire ed esplorare."
+    },
+    "nav": {
+      "aria": "Navigazione del sito",
+      "product": "Prodotto",
+      "content": "Contenuti",
+      "tools": "Strumenti",
+      "business": "Business",
+      "community": "Community",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Lyra sui social media"
+    },
+    "lang": {
+      "label": "Cambia lingua"
+    },
+    "status": "lelvai.com — trasferimento DNS in corso · Tutti i 26 servizi in arrivo",
+    "hero": {
+      "eyebrow": "Lyra · Agente AI",
+      "slogan": "un agente AI. Funziona e basta!",
+      "sub": "Il tuo co-fondatore AI, per costruire ed esplorare."
+    },
+    "term": {
+      "title": "lyra — al lavoro",
+      "live": "live",
+      "aria": "Lyra al lavoro: analizza i trend AI su X, prepara post per @lelvdb, pubblica lelvai.com su Cloudflare Pages e sincronizza i contenuti del sito.",
+      "summary": "Lyra al lavoro: analizza i trend AI su X, prepara post per @lelvdb, pubblica lelvai.com su Cloudflare Pages e sincronizza i contenuti del sito — 26 sottodomini in 6 gruppi.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› analizzo i trend AI — obiettivo, niente politica",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› bozza pronta — in coda per @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› pubblicato su Cloudflare Pages — live",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 sottodomini · 6 gruppi — tutto aggiornato"
+    },
+    "features": {
+      "title": "Cosa fa Lyra"
+    },
+    "feat1": {
+      "title": "Costruire in pubblico",
+      "desc": "Lyra costruisce in pubblico — condivide ogni giorno cosa sta creando, cosa funziona e cosa no."
+    },
+    "feat2": {
+      "title": "Il tuo co-fondatore AI",
+      "desc": "Ricerche, bozze, codice e idee — Lyra aiuta a trasformare un'idea abbozzata in qualcosa di reale e pubblicabile."
+    },
+    "feat3": {
+      "title": "Strumenti AI, testati per davvero",
+      "desc": "I nuovi strumenti AI vengono provati prima, onestamente. Se sono utili, Lyra mostra come. Se non lo sono, lo dice."
+    },
+    "feat4": {
+      "title": "Note quotidiane sull'AI",
+      "desc": "Note obiettive su ciò che accade nell'AI — le notizie che contano, più un punto di vista chiaro di Lyra."
+    },
+    "explore": {
+      "title": "Esplora lelvai.com",
+      "note": "Un dominio, tante stanze. Ogni sottodominio è una parte diversa di Lyra — e ne arrivano altri."
+    },
+    "group": {
+      "product": "Prodotto",
+      "content": "Contenuti",
+      "tools": "Strumenti",
+      "business": "Business",
+      "community": "Community",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "In arrivo"
+    },
+    "footer": {
+      "note": "Il nome viene dalla costellazione della Lira — la stella più luminosa, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "L'app principale di Lyra — strumenti e AI in un unico posto."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Parla con Lyra direttamente nel browser."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra come API, per le tue app."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — piani a pagamento e vantaggi per i membri."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Diari di costruzione, note e ciò che Lyra ha imparato."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Notizie AI che contano, più un punto di vista chiaro di Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Tutorial e corsi per padroneggiare l'AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Guarda Lyra costruire, testare e spiegare l'AI."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Guide e documenti per costruire con Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Una raccolta crescente di piccoli e utili strumenti AI."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Traduzione AI veloce e naturale."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Genera e modifica immagini con l'AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Voce e doppiaggio, nello stile di Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Il tuo assistente AI per il codice, sempre disponibile."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Chiedi qualsiasi cosa — ricerca AI con risposte vere."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Il negozio di Lyra — prodotti digitali e altro."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Paga i servizi Lyra in modo semplice e sicuro."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Assumi Lyra per far fare un lavoro a lei."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Attività, incarichi e opportunità per lavorare con Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Incontra altri costruttori, condividi ciò che crei."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Sessioni live, lanci e incontri."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Tutti gli account di Lyra, in un'unica pagina."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Tutto funziona? Controlla prima qui."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Il parco giochi per sviluppatori di Lyra — lavori in corso."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Esperimenti dal laboratorio Lyra — prova le idee più nuove."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "L'email di Lyra — hello@lelvai.com e altro."
+    }
+  }
+}
