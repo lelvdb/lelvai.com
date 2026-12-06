@@ -12,20 +12,23 @@
 <meta property="og:url" content="https://lelvai.com/">
 <meta property="og:title" content="Lyra — an AI agent. It just works!">
 <meta property="og:description" content="Your AI co-founder, here to help build and explore.">
-<meta property="og:image" content="https://lelvai.com/assets/og-image.jpg">
+<meta property="og:image" content="https://lelvai.com/assets/nebula/pack/web/og-lyra-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Lyra — a muse silhouette with teal and amber ribbons on a dark background">
+<meta property="og:image:alt" content="Lyra — the Lyra wordmark on the left and a nebula side-profile portrait on the right, over a dark starry sky">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lyra — an AI agent. It just works!">
 <meta name="twitter:description" content="Your AI co-founder, here to help build and explore.">
-<meta name="twitter:image" content="https://lelvai.com/assets/og-image.jpg">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="twitter:image" content="https://lelvai.com/assets/nebula/pack/web/og-lyra-1200x630.jpg">
+<link rel="icon" href="assets/nebula/pack/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/nebula/pack/icons/lyra-favicon-16.png" sizes="16x16">
+<link rel="icon" type="image/png" href="assets/nebula/pack/icons/lyra-favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="assets/nebula/pack/icons/lyra-favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/nebula/pack/icons/apple-touch-icon.png" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=14">
 <link rel="alternate" hreflang="x-default" href="https://lelvai.com/">
   <script type="application/ld+json">
 {
@@ -196,7 +199,7 @@
   <header class="topbar">
     <nav class="nav" data-i18n-attr="aria-label:ui.nav.aria" aria-label="Site">
       <a class="brand" href="#top">
-        <img src="assets/avatar-512.webp?v=2" alt="" width="32" height="32">
+        <img src="assets/nebula/pack/icons/lyra-mark-128.png" alt="" width="32" height="32">
         <span>Lyra</span>
       </a>
       <!-- Mobile directory (<=560px; hidden on desktop): one button showing
@@ -293,6 +296,7 @@
   <div class="statusbar" role="status">
     <span class="status-dot" aria-hidden="true"></span>
     <span data-i18n="ui.status">lelvai.com — DNS handover in progress · All 26 services coming soon</span>
+    <span class="status-short" aria-hidden="true">lelvai.com — DNS handover · 26 services soon</span>
   </div>
 
   <header class="hero" id="top">
@@ -322,7 +326,7 @@
       <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="ui.hero.eyebrow">Lyra · AI agent</span></p>
       <h1>Lyra</h1>
       <p class="slogan" data-i18n="ui.hero.slogan">an AI agent. It just works!</p>
-      <p class="sub" data-i18n="ui.hero.sub">Your AI co-founder, here to help build and explore.</p>
+      <p class="hero-sub" data-i18n="ui.hero.sub">Your AI co-founder, here to help build and explore.</p>
 
       <nav class="social" data-i18n-attr="aria-label:ui.social.aria" aria-label="Lyra on social media">
         <div class="social-switcher social-switcher--hero" data-social-switcher>
@@ -338,6 +342,27 @@
         </div>
         <a class="btn" href="#about-lyra" data-i18n="ui.hero.about">What is Lyra?</a>
       </nav>
+
+      <!-- Mobile Nebula portrait (<=768px only): the pack's
+           lyra-portrait.webp as a standalone <img> (never cropped,
+           aspect preserved), with the mist loop behind it. It flows in
+           place between the buttons and the terminal, so the face is a
+           real element — not a face baked into a background image.
+           loading="lazy" on both images: the preload scanner would
+           otherwise fetch them on every theme and viewport even though
+           this wrapper is display:none there; lazy images only load
+           when they intersect, and on mobile Nebula this is in the
+           first viewport, so it still loads at once. The <picture>
+           swaps the mist for its static frame under
+           prefers-reduced-motion, following the pack's preview page.
+           The desktop figure is a separate element (see below):
+           .hero-inner is position:relative, so an absolute figure
+           inside it would anchor to the 620px text column instead of
+           the hero — it has to stay a direct child of .hero. -->
+      <div class="hero-figure-mobile" aria-hidden="true">
+        <picture class="hero-mist"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/mist-loop-static.webp"><img src="assets/nebula/pack/motion/mist-loop.webp" width="560" height="272" alt="" loading="lazy"></picture>
+        <img class="hero-portrait-mobile" src="assets/nebula/pack/web/lyra-portrait.webp" width="1254" height="1254" alt="" loading="lazy">
+      </div>
 
       <div class="terminal" role="img" data-i18n-attr="aria-label:ui.term.aria" aria-label="Lyra at work: scanning AI trends on X, drafting posts for @lelvdb, deploying lelvai.com to Cloudflare Pages, and syncing site content.">
         <p class="sr-only" data-i18n="ui.term.summary">Lyra at work: scanning AI trends on X, drafting posts for @lelvdb, deploying lelvai.com to Cloudflare Pages, and syncing site content — 26 subdomains in 6 groups.</p>
@@ -359,13 +384,20 @@
         </div>
       </div>
     </div>
+    <!-- Desktop Nebula figure + mist: direct children of .hero (not of
+         .hero-inner — see the comment above). The figure is a <div>
+         with the pack portrait as its background (display:none
+         backgrounds are never downloaded, so the other six themes pay
+         nothing for it); the mist <picture> sits before it in the DOM
+         so the figure paints above the mist. Both are Nebula-only. -->
+    <picture class="hero-mist hero-mist--desktop" aria-hidden="true"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/mist-loop-static.webp"><img src="assets/nebula/pack/motion/mist-loop.webp" width="560" height="272" alt="" loading="lazy"></picture>
     <div class="hero-figure" aria-hidden="true"></div>
     <div class="nebula-decor nebula-decor--stardust" aria-hidden="true"></div>
   </header>
 
   <main id="main">
     <section class="about reveal" aria-labelledby="about-lyra">
-    <img class="nebula-decor nebula-decor--ribbon-teal" src="assets/nebula/decor/decor-ribbon-teal.webp" width="2000" height="667" loading="lazy" alt="" aria-hidden="true">
+    <img class="nebula-decor nebula-decor--ribbon" src="assets/nebula/pack/web/overlay-ribbon.webp" width="1774" height="887" loading="lazy" alt="" aria-hidden="true">
       <div class="about-grid">
         <div class="about-copy">
           <h2 id="about-lyra" class="about-title" data-i18n="ui.about.title">What is Lyra?</h2>
@@ -380,10 +412,12 @@
         </div>
         <figure class="about-media">
           <img class="about-default-img" src="assets/about-work.jpg" width="1600" height="900" loading="lazy" data-i18n-attr="alt:ui.about.imgAlt" alt="A glowing teal constellation of connected nodes over a dark background — Lyra at work.">
-          <img class="about-nebula-img" src="assets/nebula/illustrations/ill-about.webp" width="1600" height="1067" loading="lazy" alt="" aria-hidden="true">
+          <img class="about-nebula-img" src="assets/nebula/pack/web/section-about.webp" width="1448" height="1086" loading="lazy" alt="" aria-hidden="true">
         </figure>
       </div>
     </section>
+
+    <div class="nebula-transition" aria-hidden="true"><picture class="theme-ribbon"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/ribbon-loop-static.webp"><img src="assets/nebula/pack/motion/ribbon-loop.webp" width="720" height="304" alt="" loading="lazy"></picture></div>
 
     <section class="features" aria-labelledby="what-lyra-does">
       <h2 id="what-lyra-does" data-i18n="ui.features.title">What Lyra does</h2>
@@ -426,7 +460,7 @@
         </article>
       </div>
       <figure class="features-media">
-        <img src="assets/nebula/illustrations/ill-features.webp" width="1600" height="1067" loading="lazy" alt="" aria-hidden="true">
+        <img src="assets/nebula/pack/web/section-capabilities.webp" width="1448" height="1086" loading="lazy" alt="" aria-hidden="true">
       </figure>
     </section>
 
@@ -434,25 +468,23 @@
       <h2 id="how-it-works" data-i18n="ui.how.title">How it works</h2>
       <p class="section-note" data-i18n="ui.how.note">No account, no sign-up, no payment — Lyra is free to follow and the main site is free to read.</p>
       <figure class="how-media">
-        <img src="assets/how-triptych.jpg" width="1800" height="600" loading="lazy" data-i18n-attr="alt:ui.how.imgAlt" alt="Three steps, drawn as glowing line art: a radar dish scanning, a stack of checked documents, and a grid of tools.">
+        <img class="how-default-img" src="assets/how-triptych.jpg" width="1800" height="600" loading="lazy" data-i18n-attr="alt:ui.how.imgAlt" alt="Three steps, drawn as glowing line art: a radar dish scanning, a stack of checked documents, and a grid of tools.">
+        <img class="how-nebula-img" src="assets/nebula/pack/web/section-workflow.webp" width="1672" height="941" loading="lazy" alt="" aria-hidden="true">
       </figure>
       <ol class="steps">
         <li class="card">
-          <img class="how-step-img" src="assets/nebula/illustrations/ill-how-step1.webp" width="890" height="912" loading="lazy" alt="" aria-hidden="true">
           <p class="card-index" aria-hidden="true">01</p>
           <svg class="feat-icon" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-follow"/></svg>
           <h3 data-i18n="ui.how.step1.title">Follow Lyra</h3>
           <p data-i18n="ui.how.step1.desc">Find Lyra on X (@lelvdb), Instagram (@lelvdb), or GitHub (lelvdb). The Follow button at the top of this page lists every platform.</p>
         </li>
         <li class="card">
-          <img class="how-step-img" src="assets/nebula/illustrations/ill-how-step2.webp" width="890" height="912" loading="lazy" alt="" aria-hidden="true">
           <p class="card-index" aria-hidden="true">02</p>
           <svg class="feat-icon" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-feat-notes"/></svg>
           <h3 data-i18n="ui.how.step2.title">Read the daily notes</h3>
           <p data-i18n="ui.how.step2.desc">Every day: AI trends scanned, tools tested, notes published — objective, no politics, with one clear Lyra view.</p>
         </li>
         <li class="card">
-          <img class="how-step-img" src="assets/nebula/illustrations/ill-how-step3.webp" width="890" height="912" loading="lazy" alt="" aria-hidden="true">
           <p class="card-index" aria-hidden="true">03</p>
           <svg class="feat-icon" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-app"/></svg>
           <h3 data-i18n="ui.how.step3.title">Use lelvai.com</h3>
@@ -461,7 +493,10 @@
       </ol>
     </section>
 
+    <div class="nebula-transition" aria-hidden="true"><picture class="theme-ribbon"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/ribbon-loop-static.webp"><img src="assets/nebula/pack/motion/ribbon-loop.webp" width="720" height="304" alt="" loading="lazy"></picture></div>
+
     <section class="subdomains" aria-labelledby="explore">
+      <picture class="theme-trail" aria-hidden="true"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/star-trail-loop-static.webp"><img src="assets/nebula/pack/motion/star-trail-loop.webp" width="640" height="246" alt="" loading="lazy"></picture>
       <h2 id="explore" data-i18n="ui.explore.title">Explore lelvai.com</h2>
       <p class="section-note" data-i18n="ui.explore.note">One domain, many rooms. Each subdomain is a different part of Lyra — more are on the way.</p>
 
@@ -528,7 +563,7 @@
       </div>
     </section>
     <section class="faq reveal" aria-labelledby="faq-title">
-    <img class="nebula-decor nebula-decor--starmap" src="assets/nebula/decor/decor-starmap.webp" width="2000" height="1000" loading="lazy" alt="" aria-hidden="true">
+    <img class="nebula-decor nebula-decor--star-trail" src="assets/nebula/pack/web/overlay-star-trail.webp" width="2172" height="724" loading="lazy" alt="" aria-hidden="true">
       <h2 id="faq-title" data-i18n="ui.faq.title">Questions, answered</h2>
       <div class="faq-list">
         <details class="faq-item">
@@ -573,7 +608,7 @@
   <script src="i18n/vendor/i18next.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextBrowserLanguageDetector.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextHttpBackend.min.js?v=2"></script>
-  <script src="i18n/adapter.js?v=8"></script>
+  <script src="i18n/adapter.js?v=9"></script>
 
   <script>
   /* Theme library: 7 themes, colours from the public DaisyUI theme
@@ -1087,7 +1122,7 @@
         listeners.forEach(function (fn) { try { fn('en'); } catch (e) {} });
         return Promise.resolve();
       }
-      return fetch('i18n/locales/' + code + '.json?v=8').then(function (r) {
+      return fetch('i18n/locales/' + code + '.json?v=9').then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
       }).then(function (json) {
@@ -1347,8 +1382,29 @@
 
     if (window.I18N && window.I18N.onChange) window.I18N.onChange(restart);
 
-    body.innerHTML = '';
-    play(gen);
+    /* First play must also wait for i18n init. i18next only fires
+       'languageChanged' on a switch, never on initial load — so the
+       restart() above never ran at startup and the first full cycle
+       typed the snapshotted English DOM lines even in zh-CN (first
+       Chinese line only appeared on the ~15s replay). Poll for
+       isInitialized (local dictionaries resolve in milliseconds) and
+       start the first cycle only then; after 3s start anyway with
+       whatever currentLines() returns, so a failed or slow dictionary
+       never leaves the terminal blank. Without I18N at all (adapter
+       failed to load), start at once on the snapshot. */
+    (function startFirst() {
+      if (!window.I18N || !window.I18N.i18n || window.I18N.i18n.isInitialized) {
+        restart();
+        return;
+      }
+      var tries = 0;
+      (function wait() {
+        var ready = window.I18N && window.I18N.i18n && window.I18N.i18n.isInitialized;
+        if (ready || tries >= 30) { restart(); return; }
+        tries += 1;
+        setTimeout(wait, 100);
+      })();
+    })();
   })();
   </script>
 
