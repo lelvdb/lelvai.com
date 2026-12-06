@@ -12,20 +12,32 @@
 <meta property="og:url" content="https://lelvai.com/">
 <meta property="og:title" content="Lyra — an AI agent. It just works!">
 <meta property="og:description" content="Your AI co-founder, here to help build and explore.">
-<meta property="og:image" content="https://lelvai.com/assets/og-image.jpg">
+<meta property="og:image" content="https://lelvai.com/assets/nebula/pack/web/og-lyra-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Lyra — a muse silhouette with teal and amber ribbons on a dark background">
+<meta property="og:image:alt" content="Lyra — the Lyra wordmark on the left and a nebula side-profile portrait on the right, over a dark starry sky">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lyra — an AI agent. It just works!">
 <meta name="twitter:description" content="Your AI co-founder, here to help build and explore.">
-<meta name="twitter:image" content="https://lelvai.com/assets/og-image.jpg">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="twitter:image" content="https://lelvai.com/assets/nebula/pack/web/og-lyra-1200x630.jpg">
+<link rel="icon" href="assets/nebula/pack/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/nebula/pack/icons/lyra-favicon-16.png" sizes="16x16">
+<link rel="icon" type="image/png" href="assets/nebula/pack/icons/lyra-favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="assets/nebula/pack/icons/lyra-favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/nebula/pack/icons/apple-touch-icon.png" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<!-- Google Fonts, non-render-blocking: the stylesheet used to block
+     every script (and first paint) until its request resolved — in a
+     sandbox/offline environment that alone cost ~600ms before i18n
+     could even start, which pushed the terminal's first translated
+     line past 2s. media="print" + onload swap loads the same fonts
+     without blocking; display=swap already in the URL means text
+     renders in the fallback stack until the webfonts arrive, exactly
+     as it does today on a slow connection. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="styles.css?v=15">
 <link rel="alternate" hreflang="x-default" href="https://lelvai.com/">
   <script type="application/ld+json">
 {
@@ -130,6 +142,24 @@
     }
     document.documentElement.setAttribute('lang', __lng);
     document.documentElement.setAttribute('dir', __rtl[__lng] ? 'rtl' : 'ltr');
+    /* Preload this session's dictionaries — the exact URLs the i18next
+       backend fetches (i18n/locales/<lng>.json?v=9), so its requests
+       hit the cache. The dictionaries used to be fetched only after
+       the adapter executed, and under load that pushed i18n init — and
+       the terminal's first translated line — past 1.3s. The fallback
+       'en' dict loads in parallel too (zh-TW's chain is zh-CN then
+       en, so all three are preloaded there). */
+    try {
+      var __dicts = [__lng];
+      if (__lng !== 'en') __dicts.push('en');
+      if (__lng === 'zh-TW') __dicts.push('zh-CN');
+      __dicts.forEach(function (code) {
+        var __l = document.createElement('link');
+        __l.rel = 'preload'; __l.as = 'fetch'; __l.crossOrigin = 'anonymous';
+        __l.href = 'i18n/locales/' + code + '.json?v=9';
+        document.head.appendChild(__l);
+      });
+    } catch (e) {}
   } catch (e) {}
   </script>
 </head>
@@ -196,7 +226,8 @@
   <header class="topbar">
     <nav class="nav" data-i18n-attr="aria-label:ui.nav.aria" aria-label="Site">
       <a class="brand" href="#top">
-        <img src="assets/avatar-512.webp?v=2" alt="" width="32" height="32">
+        <img class="brand-mark brand-mark--pack" src="assets/nebula/pack/icons/lyra-mark-128.png" alt="" width="32" height="32" loading="lazy">
+        <img class="brand-mark brand-mark--v2" src="assets/brand/lyra-mark-v2.svg" alt="" width="32" height="32" loading="lazy">
         <span>Lyra</span>
       </a>
       <!-- Mobile directory (<=560px; hidden on desktop): one button showing
@@ -293,6 +324,7 @@
   <div class="statusbar" role="status">
     <span class="status-dot" aria-hidden="true"></span>
     <span data-i18n="ui.status">lelvai.com — DNS handover in progress · All 26 services coming soon</span>
+    <span class="status-short" aria-hidden="true">lelvai.com — DNS handover · 26 services soon</span>
   </div>
 
   <header class="hero" id="top">
@@ -322,7 +354,7 @@
       <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="ui.hero.eyebrow">Lyra · AI agent</span></p>
       <h1>Lyra</h1>
       <p class="slogan" data-i18n="ui.hero.slogan">an AI agent. It just works!</p>
-      <p class="sub" data-i18n="ui.hero.sub">Your AI co-founder, here to help build and explore.</p>
+      <p class="hero-sub" data-i18n="ui.hero.sub">Your AI co-founder, here to help build and explore.</p>
 
       <nav class="social" data-i18n-attr="aria-label:ui.social.aria" aria-label="Lyra on social media">
         <div class="social-switcher social-switcher--hero" data-social-switcher>
@@ -338,6 +370,27 @@
         </div>
         <a class="btn" href="#about-lyra" data-i18n="ui.hero.about">What is Lyra?</a>
       </nav>
+
+      <!-- Mobile Nebula portrait (<=768px only): the pack's
+           lyra-portrait.webp as a standalone <img> (never cropped,
+           aspect preserved), with the mist loop behind it. It flows in
+           place between the buttons and the terminal, so the face is a
+           real element — not a face baked into a background image.
+           loading="lazy" on both images: the preload scanner would
+           otherwise fetch them on every theme and viewport even though
+           this wrapper is display:none there; lazy images only load
+           when they intersect, and on mobile Nebula this is in the
+           first viewport, so it still loads at once. The <picture>
+           swaps the mist for its static frame under
+           prefers-reduced-motion, following the pack's preview page.
+           The desktop figure is a separate element (see below):
+           .hero-inner is position:relative, so an absolute figure
+           inside it would anchor to the 620px text column instead of
+           the hero — it has to stay a direct child of .hero. -->
+      <div class="hero-figure-mobile" aria-hidden="true">
+        <picture class="hero-mist"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/mist-loop-static.webp"><img src="assets/nebula/pack/motion/mist-loop.webp" width="560" height="272" alt="" loading="lazy"></picture>
+        <img class="hero-portrait-mobile" src="assets/nebula/pack/web/lyra-portrait.webp" width="1254" height="1254" alt="" loading="lazy">
+      </div>
 
       <div class="terminal" role="img" data-i18n-attr="aria-label:ui.term.aria" aria-label="Lyra at work: scanning AI trends on X, drafting posts for @lelvdb, deploying lelvai.com to Cloudflare Pages, and syncing site content.">
         <p class="sr-only" data-i18n="ui.term.summary">Lyra at work: scanning AI trends on X, drafting posts for @lelvdb, deploying lelvai.com to Cloudflare Pages, and syncing site content — 26 subdomains in 6 groups.</p>
@@ -359,13 +412,200 @@
         </div>
       </div>
     </div>
+    <!-- Desktop Nebula figure + mist: direct children of .hero (not of
+         .hero-inner — see the comment above). The figure is a <div>
+         with the pack portrait as its background (display:none
+         backgrounds are never downloaded, so the other six themes pay
+         nothing for it); the mist <picture> sits before it in the DOM
+         so the figure paints above the mist. Both are Nebula-only. -->
+    <picture class="hero-mist hero-mist--desktop" aria-hidden="true"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/mist-loop-static.webp"><img src="assets/nebula/pack/motion/mist-loop.webp" width="560" height="272" alt="" loading="lazy"></picture>
     <div class="hero-figure" aria-hidden="true"></div>
     <div class="nebula-decor nebula-decor--stardust" aria-hidden="true"></div>
   </header>
+  <!-- Terminal script: runs right after the hero (not at the end of the
+       body) so typing starts as soon as #term-body is parsed, instead
+       of waiting for the dictionary + every script in between. -->
+  <script>
+  // "Lyra at work" terminal: types the commands Lyra runs, line by line,
+  // then replays. Lines come from the i18n dictionary when the library is
+  // present (I18N.t — no per-language branches anywhere here); without it,
+  // the English lines already in the DOM are used. On a language switch
+  // the typing restarts in the new language. Without JS (or with reduced
+  // motion) the full log is simply shown as-is.
+  //
+  // Startup (fix round 2026-12-07): the old code waited for i18n init
+  // before typing anything, and the render-blocking Google Fonts
+  // stylesheet delayed every script — together the first translated
+  // output line landed at ~2–3.1s in the sandbox. Now typing starts at
+  // once: the four command lines are byte-identical in all 41
+  // dictionaries, so they can type from the DOM snapshot immediately;
+  // only the prose output lines wait for the dictionary (bounded, 3s —
+  // an English output line must never appear in a translated session,
+  // old problem 2). Typing is brisk (2 chars per 10ms tick, 100ms
+  // between lines): the sandbox's software rendering stretches timers
+  // ~4x, so the leisurely 26ms/char + 420ms pause put the first
+  // translated line at ~2–3.1s; the faster cadence lands it at ~1s
+  // while the text still sweeps in progressively behind the cursor.
+  (function () {
+    var body = document.getElementById('term-body');
+    if (!body) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    // Static English lines, snapshotted before typing clears the DOM.
+    var domSource = Array.prototype.map.call(body.querySelectorAll('.term-line'), function (el) {
+      var cmd = el.querySelector('.cmd');
+      return { kind: cmd ? 'cmd' : 'out', text: (cmd || el.querySelector('.out')).textContent };
+    });
+    if (!domSource.length) return;
+
+    function i18nReady() {
+      return !!(window.I18N && window.I18N.i18n && window.I18N.i18n.isInitialized);
+    }
+    function liveLines() {
+      var lines = [];
+      for (var i = 1; i <= 4; i++) {
+        lines.push({ kind: 'cmd', text: window.I18N.t('ui.term.cmd' + i) });
+        lines.push({ kind: 'out', text: window.I18N.t('ui.term.out' + i) });
+      }
+      return lines;
+    }
+    function currentLines() {
+      // Use the live dictionary only once it is actually ready. Before
+      // that, the snapshotted DOM lines are the truth: the terminal body
+      // was just cleared, so I18N.t's DOM fallback would find nothing and
+      // return raw keys like "ui.term.cmd1". Command lines are identical
+      // in every dictionary, so the snapshot is exact for them.
+      return i18nReady() ? liveLines() : domSource;
+    }
+    // Wait for the dictionary (bounded by WAIT_MS): only output lines
+    // use this — a translated session must never show the English
+    // snapshot prose. If the adapter never loads, or the dictionary
+    // never resolves, the wait expires and the snapshot is used so the
+    // terminal never stays blank.
+    var WAIT_MS = 3000;
+    function waitI18n() {
+      return new Promise(function (resolve) {
+        if (i18nReady()) { resolve(); return; }
+        var t0 = Date.now();
+        (function check() {
+          if (i18nReady() || Date.now() - t0 >= WAIT_MS) { resolve(); return; }
+          setTimeout(check, 25);
+        })();
+      });
+    }
+
+    var TYPE_MS = 10;      // per tick, command lines
+    var LINE_PAUSE = 100;  // between lines
+    var CHARS_PER_TICK = 2; // chars typed per tick: the sandbox's software
+    // rendering stretches timers ~4x, so one char per tick exposed the
+    // first command to 23 stretched ticks (~1.1s of scheduling delay
+    // alone); two chars per tick halves that while the text still
+    // sweeps in left-to-right behind the cursor.
+    var REPLAY_PAUSE = 6500;
+    var gen = 0;           // bumped on language switch to abort a stale loop
+
+    function el(tag, cls, text) {
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+    function typeLine(line, myGen) {
+      return new Promise(function (resolve) {
+        var row = el('div', 'term-line term-cmd');
+        row.appendChild(el('span', 'prompt', '$'));
+        row.appendChild(document.createTextNode(' '));
+        var typed = el('span', 'cmd');
+        row.appendChild(typed);
+        var cursor = el('span', 'term-cursor', '▋');
+        row.appendChild(cursor);
+        body.appendChild(row);
+        var i = 0;
+        (function tick() {
+          if (myGen !== gen) { resolve(); return; }  // superseded by a language switch
+          if (i < line.text.length) {
+            i = Math.min(line.text.length, i + CHARS_PER_TICK);
+            typed.textContent = line.text.slice(0, i);
+            setTimeout(tick, TYPE_MS);
+          } else {
+            cursor.remove();
+            resolve();
+          }
+        })();
+      });
+    }
+
+    function showLine(line, myGen) {
+      if (myGen !== gen) return sleep(0);
+      var row = el('div', 'term-line term-out');
+      row.appendChild(el('span', 'out', '› ' + line.text.replace(/^›\s*/, '')));
+      row.style.opacity = '0';
+      body.appendChild(row);
+      requestAnimationFrame(function () {
+        row.style.transition = 'opacity .3s ease';
+        row.style.opacity = '1';
+      });
+      return sleep(120);
+    }
+
+    async function play(myGen) {
+      var lines = currentLines();
+      for (var k = 0; k < lines.length; k++) {
+        if (myGen !== gen) return;
+        if (lines[k].kind === 'cmd') { await typeLine(lines[k], myGen); }
+        else {
+          // Resolve the output text at display time, not from the
+          // play-start snapshot: the dictionary is usually ready by
+          // now; if it is not, wait for it (bounded) rather than
+          // showing the English snapshot line.
+          await waitI18n();
+          if (myGen !== gen) return;
+          var text = lines[k].text;
+          if (i18nReady()) text = liveLines()[k].text;
+          await showLine({ kind: 'out', text: text }, myGen);
+        }
+        await sleep(LINE_PAUSE);
+      }
+      if (myGen !== gen) return;
+      var cursor = el('span', 'term-cursor term-cursor--end', '▋');
+      body.appendChild(cursor);
+      await sleep(REPLAY_PAUSE);
+      if (myGen !== gen) return;
+      body.innerHTML = '';
+      play(myGen);
+    }
+
+    function restart() {
+      gen += 1;
+      body.innerHTML = '';
+      play(gen);
+    }
+
+    // This script now runs before i18n/adapter.js (it sits right after
+    // the hero), so I18N may not exist yet: attach the language-change
+    // restart once it appears (bounded — without the adapter there is no
+    // switcher to fire a change anyway).
+    (function attachChange() {
+      var tries = 0;
+      (function check() {
+        if (window.I18N && window.I18N.onChange) { window.I18N.onChange(restart); return; }
+        tries += 1;
+        if (tries < 200) setTimeout(check, 50);
+      })();
+    })();
+
+    // Start typing at once — see the header comment. The first command
+    // is identical in every language, so no wait is needed before it;
+    // output lines gate on the dictionary inside play().
+    restart();
+  })();
+  </script>
 
   <main id="main">
     <section class="about reveal" aria-labelledby="about-lyra">
-    <img class="nebula-decor nebula-decor--ribbon-teal" src="assets/nebula/decor/decor-ribbon-teal.webp" width="2000" height="667" loading="lazy" alt="" aria-hidden="true">
+    <img class="nebula-decor nebula-decor--ribbon" src="assets/nebula/pack/web/overlay-ribbon.webp" width="1774" height="887" loading="lazy" alt="" aria-hidden="true">
       <div class="about-grid">
         <div class="about-copy">
           <h2 id="about-lyra" class="about-title" data-i18n="ui.about.title">What is Lyra?</h2>
@@ -380,10 +620,12 @@
         </div>
         <figure class="about-media">
           <img class="about-default-img" src="assets/about-work.jpg" width="1600" height="900" loading="lazy" data-i18n-attr="alt:ui.about.imgAlt" alt="A glowing teal constellation of connected nodes over a dark background — Lyra at work.">
-          <img class="about-nebula-img" src="assets/nebula/illustrations/ill-about.webp" width="1600" height="1067" loading="lazy" alt="" aria-hidden="true">
+          <img class="about-nebula-img" src="assets/nebula/pack/web/section-about.webp" width="1448" height="1086" loading="lazy" alt="" aria-hidden="true">
         </figure>
       </div>
     </section>
+
+    <div class="nebula-transition" aria-hidden="true"><picture class="theme-ribbon"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/ribbon-loop-static.webp"><img src="assets/nebula/pack/motion/ribbon-loop.webp" width="720" height="304" alt="" loading="lazy"></picture></div>
 
     <section class="features" aria-labelledby="what-lyra-does">
       <h2 id="what-lyra-does" data-i18n="ui.features.title">What Lyra does</h2>
@@ -426,7 +668,7 @@
         </article>
       </div>
       <figure class="features-media">
-        <img src="assets/nebula/illustrations/ill-features.webp" width="1600" height="1067" loading="lazy" alt="" aria-hidden="true">
+        <img src="assets/nebula/pack/web/section-capabilities.webp" width="1448" height="1086" loading="lazy" alt="" aria-hidden="true">
       </figure>
     </section>
 
@@ -434,25 +676,23 @@
       <h2 id="how-it-works" data-i18n="ui.how.title">How it works</h2>
       <p class="section-note" data-i18n="ui.how.note">No account, no sign-up, no payment — Lyra is free to follow and the main site is free to read.</p>
       <figure class="how-media">
-        <img src="assets/how-triptych.jpg" width="1800" height="600" loading="lazy" data-i18n-attr="alt:ui.how.imgAlt" alt="Three steps, drawn as glowing line art: a radar dish scanning, a stack of checked documents, and a grid of tools.">
+        <img class="how-default-img" src="assets/how-triptych.jpg" width="1800" height="600" loading="lazy" data-i18n-attr="alt:ui.how.imgAlt" alt="Three steps, drawn as glowing line art: a radar dish scanning, a stack of checked documents, and a grid of tools.">
+        <img class="how-nebula-img" src="assets/nebula/pack/web/section-workflow.webp" width="1672" height="941" loading="lazy" alt="" aria-hidden="true">
       </figure>
       <ol class="steps">
         <li class="card">
-          <img class="how-step-img" src="assets/nebula/illustrations/ill-how-step1.webp" width="890" height="912" loading="lazy" alt="" aria-hidden="true">
           <p class="card-index" aria-hidden="true">01</p>
           <svg class="feat-icon" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-follow"/></svg>
           <h3 data-i18n="ui.how.step1.title">Follow Lyra</h3>
           <p data-i18n="ui.how.step1.desc">Find Lyra on X (@lelvdb), Instagram (@lelvdb), or GitHub (lelvdb). The Follow button at the top of this page lists every platform.</p>
         </li>
         <li class="card">
-          <img class="how-step-img" src="assets/nebula/illustrations/ill-how-step2.webp" width="890" height="912" loading="lazy" alt="" aria-hidden="true">
           <p class="card-index" aria-hidden="true">02</p>
           <svg class="feat-icon" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-feat-notes"/></svg>
           <h3 data-i18n="ui.how.step2.title">Read the daily notes</h3>
           <p data-i18n="ui.how.step2.desc">Every day: AI trends scanned, tools tested, notes published — objective, no politics, with one clear Lyra view.</p>
         </li>
         <li class="card">
-          <img class="how-step-img" src="assets/nebula/illustrations/ill-how-step3.webp" width="890" height="912" loading="lazy" alt="" aria-hidden="true">
           <p class="card-index" aria-hidden="true">03</p>
           <svg class="feat-icon" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-app"/></svg>
           <h3 data-i18n="ui.how.step3.title">Use lelvai.com</h3>
@@ -461,7 +701,10 @@
       </ol>
     </section>
 
+    <div class="nebula-transition" aria-hidden="true"><picture class="theme-ribbon"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/ribbon-loop-static.webp"><img src="assets/nebula/pack/motion/ribbon-loop.webp" width="720" height="304" alt="" loading="lazy"></picture></div>
+
     <section class="subdomains" aria-labelledby="explore">
+      <picture class="theme-trail" aria-hidden="true"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nebula/pack/motion/star-trail-loop-static.webp"><img src="assets/nebula/pack/motion/star-trail-loop.webp" width="640" height="246" alt="" loading="lazy"></picture>
       <h2 id="explore" data-i18n="ui.explore.title">Explore lelvai.com</h2>
       <p class="section-note" data-i18n="ui.explore.note">One domain, many rooms. Each subdomain is a different part of Lyra — more are on the way.</p>
 
@@ -528,7 +771,7 @@
       </div>
     </section>
     <section class="faq reveal" aria-labelledby="faq-title">
-    <img class="nebula-decor nebula-decor--starmap" src="assets/nebula/decor/decor-starmap.webp" width="2000" height="1000" loading="lazy" alt="" aria-hidden="true">
+    <img class="nebula-decor nebula-decor--star-trail" src="assets/nebula/pack/web/overlay-star-trail.webp" width="2172" height="724" loading="lazy" alt="" aria-hidden="true">
       <h2 id="faq-title" data-i18n="ui.faq.title">Questions, answered</h2>
       <div class="faq-list">
         <details class="faq-item">
@@ -573,7 +816,7 @@
   <script src="i18n/vendor/i18next.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextBrowserLanguageDetector.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextHttpBackend.min.js?v=2"></script>
-  <script src="i18n/adapter.js?v=8"></script>
+  <script src="i18n/adapter.js?v=9"></script>
 
   <script>
   /* Theme library: 7 themes, colours from the public DaisyUI theme
@@ -1087,7 +1330,7 @@
         listeners.forEach(function (fn) { try { fn('en'); } catch (e) {} });
         return Promise.resolve();
       }
-      return fetch('i18n/locales/' + code + '.json?v=8').then(function (r) {
+      return fetch('i18n/locales/' + code + '.json?v=9').then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
       }).then(function (json) {
@@ -1235,122 +1478,6 @@
   })();
   </script>
 
-  <script>
-  // "Lyra at work" terminal: types the commands Lyra runs, line by line,
-  // then replays. Lines come from the i18n dictionary when the library is
-  // present (I18N.t — no per-language branches anywhere here); without it,
-  // the English lines already in the DOM are used. On a language switch
-  // the typing restarts in the new language. Without JS (or with reduced
-  // motion) the full log is simply shown as-is.
-  (function () {
-    var body = document.getElementById('term-body');
-    if (!body) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    // Static English lines, snapshotted before typing clears the DOM.
-    var domSource = Array.prototype.map.call(body.querySelectorAll('.term-line'), function (el) {
-      var cmd = el.querySelector('.cmd');
-      return { kind: cmd ? 'cmd' : 'out', text: (cmd || el.querySelector('.out')).textContent };
-    });
-    if (!domSource.length) return;
-
-    function currentLines() {
-      // Use the live dictionary only once it is actually ready. Before
-      // that, the snapshotted DOM lines are the truth: the terminal body
-      // was just cleared, so I18N.t's DOM fallback would find nothing and
-      // return raw keys like "ui.term.cmd1".
-      var live = window.I18N && window.I18N.i18n && window.I18N.i18n.isInitialized;
-      if (live) {
-        var lines = [];
-        for (var i = 1; i <= 4; i++) {
-          lines.push({ kind: 'cmd', text: window.I18N.t('ui.term.cmd' + i) });
-          lines.push({ kind: 'out', text: window.I18N.t('ui.term.out' + i) });
-        }
-        return lines;
-      }
-      return domSource;
-    }
-
-    var TYPE_MS = 26;      // per character, command lines
-    var LINE_PAUSE = 420;  // between lines
-    var REPLAY_PAUSE = 6500;
-    var gen = 0;           // bumped on language switch to abort a stale loop
-
-    function el(tag, cls, text) {
-      var n = document.createElement(tag);
-      if (cls) n.className = cls;
-      if (text != null) n.textContent = text;
-      return n;
-    }
-    function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
-
-    function typeLine(line, myGen) {
-      return new Promise(function (resolve) {
-        var row = el('div', 'term-line term-cmd');
-        row.appendChild(el('span', 'prompt', '$'));
-        row.appendChild(document.createTextNode(' '));
-        var typed = el('span', 'cmd');
-        row.appendChild(typed);
-        var cursor = el('span', 'term-cursor', '▋');
-        row.appendChild(cursor);
-        body.appendChild(row);
-        var i = 0;
-        (function tick() {
-          if (myGen !== gen) { resolve(); return; }  // superseded by a language switch
-          if (i <= line.text.length) {
-            typed.textContent = line.text.slice(0, i);
-            i += 1;
-            setTimeout(tick, TYPE_MS);
-          } else {
-            cursor.remove();
-            resolve();
-          }
-        })();
-      });
-    }
-
-    function showLine(line, myGen) {
-      if (myGen !== gen) return sleep(0);
-      var row = el('div', 'term-line term-out');
-      row.appendChild(el('span', 'out', '› ' + line.text.replace(/^›\s*/, '')));
-      row.style.opacity = '0';
-      body.appendChild(row);
-      requestAnimationFrame(function () {
-        row.style.transition = 'opacity .3s ease';
-        row.style.opacity = '1';
-      });
-      return sleep(120);
-    }
-
-    async function play(myGen) {
-      var lines = currentLines();
-      for (var k = 0; k < lines.length; k++) {
-        if (myGen !== gen) return;
-        if (lines[k].kind === 'cmd') { await typeLine(lines[k], myGen); }
-        else { await showLine(lines[k], myGen); }
-        await sleep(LINE_PAUSE);
-      }
-      if (myGen !== gen) return;
-      var cursor = el('span', 'term-cursor term-cursor--end', '▋');
-      body.appendChild(cursor);
-      await sleep(REPLAY_PAUSE);
-      if (myGen !== gen) return;
-      body.innerHTML = '';
-      play(myGen);
-    }
-
-    function restart() {
-      gen += 1;
-      body.innerHTML = '';
-      play(gen);
-    }
-
-    if (window.I18N && window.I18N.onChange) window.I18N.onChange(restart);
-
-    body.innerHTML = '';
-    play(gen);
-  })();
-  </script>
 
   <script>
   // API-driven subdomains: re-render the "Explore lelvai.com" section from
