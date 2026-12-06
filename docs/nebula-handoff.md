@@ -8,7 +8,7 @@ Live site: https://lelvai.com/ (also https://lelvai.pages.dev/).
 - **Branch:** `muse/nebula-handoff` — https://github.com/lelvdb/lelvai.com/tree/muse/nebula-handoff
 - **Code HEAD on branch (fix round):** `016141bbc978b5418caf0709d2199ce36e448e4d`
   ("site: fix round — B1 RTL, terminal, 320px status, Light logo, preview offline (deploy 822b299b)")
-- **Draft PR:** see PR link in the final report / PR description (opened after this doc was pushed).
+- **Draft PR:** https://github.com/lelvdb/lelvai.com/pull/1 (Draft, #1)
 - **Current live version:** deploy **`822b299b`** (2026-12-07 02:07 CST, 86 files, production),
   deployment ID `822b299b-36a2-4f99-be20-dc063df9598a`, https://822b299b.lelvai.pages.dev
 - **Versions live:** styles.css **v15**, i18n/adapter.js **v9**, locales **v9**
@@ -173,6 +173,9 @@ decor-ribbon-teal / decor-starmap) remain in the repo and branch but are NOT dep
 
 ## Repo sync
 
-- Branch `muse/nebula-handoff` HEAD after the fix-round push: `016141bb…` (see Pointers).
-  This doc was pushed after it; final branch HEAD is in the PR description / final report.
-- Main synced to deploy `822b299b` (86 files + this doc) — HEAD recorded in the final report.
+- Branch `muse/nebula-handoff` HEAD after the fix-round push: `016141bbc978b5418caf0709d2199ce36e448e4d`.
+  This doc was pushed after it (`462ca7de1f70e975ae8798de4e228e2817e7993c`); this final link
+  update is the last commit on the branch — the branch HEAD after it is in the PR description.
+- Main synced to deploy `822b299b` (86 files): HEAD `8c501a3f1c975b4d3e305d7bbcafc63caba90882`
+  (2026-12-07 02:19 CST), verified blob-by-blob against the local deploy set (0 mismatches).
+  Main has 102 blobs (86 deploy + old nebula assets + README + workers).
