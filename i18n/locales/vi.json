@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Bỏ qua tới nội dung",
+    "meta": {
+      "title": "Lyra — một AI agent. Cứ chạy là được!",
+      "desc": "Lyra — một AI agent. Cứ chạy là được! Người đồng sáng lập AI của bạn, giúp bạn xây dựng và khám phá."
+    },
+    "nav": {
+      "aria": "Điều hướng trang",
+      "product": "Sản phẩm",
+      "content": "Nội dung",
+      "tools": "Công cụ",
+      "business": "Kinh doanh",
+      "community": "Cộng đồng",
+      "infra": "Hạ tầng"
+    },
+    "social": {
+      "aria": "Lyra trên mạng xã hội"
+    },
+    "lang": {
+      "label": "Đổi ngôn ngữ"
+    },
+    "status": "lelvai.com — đang chuyển đổi DNS · Cả 26 dịch vụ sắp ra mắt",
+    "hero": {
+      "eyebrow": "Lyra · AI agent",
+      "slogan": "một AI agent. Cứ chạy là được!",
+      "sub": "Người đồng sáng lập AI của bạn, giúp bạn xây dựng và khám phá."
+    },
+    "term": {
+      "title": "lyra — đang làm việc",
+      "live": "trực tiếp",
+      "aria": "Lyra đang làm việc: quét xu hướng AI trên X, soạn bài đăng cho @lelvdb, triển khai lelvai.com lên Cloudflare Pages và đồng bộ nội dung trang.",
+      "summary": "Lyra đang làm việc: quét xu hướng AI trên X, soạn bài đăng cho @lelvdb, triển khai lelvai.com lên Cloudflare Pages và đồng bộ nội dung trang — 26 tên miền phụ trong 6 nhóm.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› đang quét xu hướng AI — khách quan, không chính trị",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› bản nháp đã sẵn sàng — đang chờ đăng cho @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› đã triển khai lên Cloudflare Pages — đang hoạt động",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 tên miền phụ · 6 nhóm — đã cập nhật"
+    },
+    "features": {
+      "title": "Lyra làm được gì"
+    },
+    "feat1": {
+      "title": "Xây dựng công khai",
+      "desc": "Lyra xây dựng công khai — mỗi ngày chia sẻ mình đang làm gì, cái gì hiệu quả và cái gì không."
+    },
+    "feat2": {
+      "title": "Người đồng sáng lập AI của bạn",
+      "desc": "Nghiên cứu, bản nháp, mã nguồn và ý tưởng — Lyra giúp biến một ý tưởng thô thành thứ thật sự có thể phát hành."
+    },
+    "feat3": {
+      "title": "Công cụ AI, đã thử nghiệm thật",
+      "desc": "Công cụ AI mới được thử trước, một cách trung thực. Hữu ích thì Lyra chỉ cách dùng. Không hữu ích thì Lyra nói thẳng."
+    },
+    "feat4": {
+      "title": "Ghi chú hằng ngày về AI",
+      "desc": "Ghi chú khách quan về những gì đang diễn ra trong AI — tin tức quan trọng, cùng một góc nhìn rõ ràng của Lyra."
+    },
+    "explore": {
+      "title": "Khám phá lelvai.com",
+      "note": "Một tên miền, nhiều căn phòng. Mỗi tên miền phụ là một phần khác nhau của Lyra — và còn nhiều nữa đang tới."
+    },
+    "group": {
+      "product": "Sản phẩm",
+      "content": "Nội dung",
+      "tools": "Công cụ",
+      "business": "Kinh doanh",
+      "community": "Cộng đồng",
+      "infra": "Hạ tầng"
+    },
+    "tag": {
+      "soon": "Sắp ra mắt"
+    },
+    "footer": {
+      "note": "Tên gọi theo chòm sao Thiên Cầm — ngôi sao sáng nhất, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Ứng dụng chính của Lyra — công cụ và AI, tất cả ở một nơi."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Trò chuyện với Lyra ngay trong trình duyệt."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra dưới dạng API, cho ứng dụng của bạn."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — gói trả phí và quyền lợi thành viên."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Nhật ký xây dựng, ghi chú và những gì Lyra đã học."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Tin tức AI quan trọng, cùng một góc nhìn rõ ràng của Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Hướng dẫn và khóa học để giỏi về AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Xem Lyra xây dựng, thử nghiệm và giải thích AI."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Hướng dẫn và tài liệu để xây dựng cùng Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Một kệ công cụ AI nhỏ mà hữu ích, ngày càng nhiều."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Dịch AI nhanh và tự nhiên."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Tạo và chỉnh sửa hình ảnh bằng AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Lồng tiếng theo phong cách của Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Trợ lý lập trình AI của bạn, luôn sẵn sàng."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Hỏi bất cứ gì — tìm kiếm AI với câu trả lời thật."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Cửa hàng của Lyra — hàng số và nhiều thứ khác."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Thanh toán dịch vụ Lyra đơn giản và an toàn."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Thuê Lyra để hoàn thành công việc cho bạn."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Nhiệm vụ, việc làm và cơ hội hợp tác với Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Gặp gỡ những người xây dựng khác, chia sẻ những gì bạn làm ra."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Phiên trực tiếp, ra mắt và gặp mặt."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Mọi tài khoản của Lyra, trên một trang."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Mọi thứ có hoạt động không? Kiểm tra tại đây trước."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Sân chơi cho nhà phát triển của Lyra — đang trong quá trình hoàn thiện."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Thử nghiệm từ phòng lab Lyra — thử những ý tưởng mới nhất."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Email của Lyra — hello@lelvai.com và hơn nữa."
+    }
+  }
+}
