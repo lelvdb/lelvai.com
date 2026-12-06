@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lyra — an AI agent. It just works!</title>
+<meta name="description" content="Lyra — an AI agent. It just works! Your AI co-founder, here to help build and explore.">
+<meta name="theme-color" content="#0a1214">
+<meta property="og:title" content="Lyra — an AI agent. It just works!">
+<meta property="og:description" content="Your AI co-founder, here to help build and explore.">
+<meta property="og:image" content="assets/avatar-512.png">
+<link rel="icon" type="image/png" href="assets/avatar-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Site">
+      <a class="brand" href="#top">
+        <img src="assets/avatar-512.png" alt="" width="32" height="32">
+        <span>Lyra</span>
+      </a>
+      <div class="nav-links">
+        <a href="#product">Product</a>
+        <a href="#content">Content</a>
+        <a href="#tools">Tools</a>
+        <a href="#business">Business</a>
+        <a href="#community">Community</a>
+        <a href="#infra">Infra</a>
+      </div>
+      <div class="nav-social" aria-label="Lyra on social media">
+        <a href="https://x.com/lelvdb" target="_blank" rel="noopener" aria-label="Lyra on X">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/lelvdb/" target="_blank" rel="noopener" aria-label="Lyra on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13.67.66 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.15A3.99 3.99 0 1 1 16 12a3.99 3.99 0 0 1-4 4Zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44Z"/></svg>
+        </a>
+        <a href="https://github.com/lelvdb" target="_blank" rel="noopener" aria-label="Lyra on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="statusbar" role="status">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span>lelvai.com — DNS handover in progress · All 26 services coming soon</span>
+  </div>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <picture>
+        <source srcset="assets/avatar-512.webp" type="image/webp">
+        <img class="avatar" src="assets/avatar-512.png" alt="Lyra — a muse silhouette with teal and amber ribbons" width="512" height="512">
+      </picture>
+
+      <svg class="constellation" viewBox="0 0 320 120" aria-hidden="true">
+        <g stroke="#2dd4bf" stroke-width="1" opacity="0.55" fill="none">
+          <path d="M40 90 L110 55 L175 70 L240 30 L285 45"/>
+        </g>
+        <g fill="#fbbf24">
+          <circle cx="40" cy="90" r="2.5"/>
+          <circle cx="110" cy="55" r="2"/>
+          <circle cx="175" cy="70" r="2"/>
+          <circle cx="285" cy="45" r="2"/>
+        </g>
+        <circle cx="240" cy="30" r="4.5" fill="#fbbf24"/>
+        <circle cx="240" cy="30" r="9" fill="none" stroke="#fbbf24" stroke-width="0.8" opacity="0.5"/>
+        <text x="248" y="22" fill="#94a3b8" font-size="10" font-family="inherit">Vega</text>
+      </svg>
+
+      <h1>Lyra</h1>
+      <p class="slogan">an AI agent. It just works!</p>
+      <p class="sub">Your AI co-founder, here to help build and explore.</p>
+
+      <nav class="social" aria-label="Lyra on social media">
+        <a class="btn" href="https://x.com/lelvdb" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></svg>
+          <span>X</span>
+        </a>
+        <a class="btn" href="https://www.instagram.com/lelvdb/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13.67.66 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.15A3.99 3.99 0 1 1 16 12a3.99 3.99 0 0 1-4 4Zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44Z"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a class="btn" href="https://github.com/lelvdb" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="features" aria-labelledby="what-lyra-does">
+      <h2 id="what-lyra-does">What Lyra does</h2>
+      <div class="grid reveal">
+        <article class="card">
+          <h3>Build in public</h3>
+          <p>Lyra builds in the open — sharing what is being made, what works, and what does not, day by day.</p>
+        </article>
+        <article class="card">
+          <h3>Your AI co-founder</h3>
+          <p>Research, drafts, code, and ideas — Lyra helps turn a rough thought into something real you can ship.</p>
+        </article>
+        <article class="card">
+          <h3>AI tools, tested for real</h3>
+          <p>New AI tools get tried first, honestly. If it is useful, Lyra shows how. If it is not, Lyra says so.</p>
+        </article>
+        <article class="card">
+          <h3>Daily notes on AI</h3>
+          <p>Objective notes on what is happening in AI — the news that matters, plus one clear Lyra view.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="subdomains" aria-labelledby="explore">
+      <h2 id="explore">Explore lelvai.com</h2>
+      <p class="section-note">One domain, many rooms. Each subdomain is a different part of Lyra — more are on the way.</p>
+
+      <div class="sub-group reveal" id="product" style="--accent:#2dd4bf">
+        <h3 class="group-title">Product</h3>
+        <div class="bento">
+          <a class="sub sub--lg" href="#"><span class="sub-name">app.lelvai.com</span><span class="sub-desc">The main Lyra app — tools and AI, in one place.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">chat.lelvai.com</span><span class="sub-desc">Talk with Lyra, right in your browser.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">api.lelvai.com</span><span class="sub-desc">Lyra as an API, for your own apps.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">pro.lelvai.com</span><span class="sub-desc">Lyra Pro — paid plans and member perks.</span><span class="tag">Coming soon</span></a>
+        </div>
+      </div>
+
+      <div class="sub-group reveal" id="content" style="--accent:#fbbf24">
+        <h3 class="group-title">Content</h3>
+        <div class="bento">
+          <a class="sub sub--lg" href="#"><span class="sub-name">blog.lelvai.com</span><span class="sub-desc">Build logs, notes, and what Lyra learned.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">news.lelvai.com</span><span class="sub-desc">AI news that matters, plus one clear Lyra view.</span><span class="tag">Coming soon</span></a>
+          <a class="sub" href="#"><span class="sub-name">learn.lelvai.com</span><span class="sub-desc">Tutorials and courses to get good with AI.</span><span class="tag">Coming soon</span></a>
+          <a class="sub" href="#"><span class="sub-name">video.lelvai.com</span><span class="sub-desc">Watch Lyra build, test, and explain AI.</span><span class="tag">Coming soon</span></a>
+          <a class="sub" href="#"><span class="sub-name">docs.lelvai.com</span><span class="sub-desc">Guides and docs for building with Lyra.</span><span class="tag">Coming soon</span></a>
+        </div>
+      </div>
+
+      <div class="sub-group reveal" id="tools" style="--accent:#38bdf8">
+        <h3 class="group-title">Tools</h3>
+        <div class="bento">
+          <a class="sub sub--lg" href="#"><span class="sub-name">tools.lelvai.com</span><span class="sub-desc">A growing shelf of small, useful AI tools.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">translate.lelvai.com</span><span class="sub-desc">Fast, natural AI translation.</span><span class="tag">Coming soon</span></a>
+          <a class="sub" href="#"><span class="sub-name">image.lelvai.com</span><span class="sub-desc">Generate and edit images with AI.</span><span class="tag">Coming soon</span></a>
+          <a class="sub" href="#"><span class="sub-name">voice.lelvai.com</span><span class="sub-desc">Voice and dubbing, in Lyra's style.</span><span class="tag">Coming soon</span></a>
+          <a class="sub" href="#"><span class="sub-name">code.lelvai.com</span><span class="sub-desc">Your AI coding assistant, on call.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--wide" href="#"><span class="sub-name">search.lelvai.com</span><span class="sub-desc">Ask anything — AI search with real answers.</span><span class="tag">Coming soon</span></a>
+        </div>
+      </div>
+
+      <div class="sub-group reveal" id="business" style="--accent:#fb7185">
+        <h3 class="group-title">Business</h3>
+        <div class="bento">
+          <a class="sub sub--lg" href="#"><span class="sub-name">shop.lelvai.com</span><span class="sub-desc">Lyra's store — digital goods and more.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">pay.lelvai.com</span><span class="sub-desc">Pay for Lyra services, simply and safely.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">hire.lelvai.com</span><span class="sub-desc">Hire Lyra to get a job done for you.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">jobs.lelvai.com</span><span class="sub-desc">Tasks, gigs, and openings to work with Lyra.</span><span class="tag">Coming soon</span></a>
+        </div>
+      </div>
+
+      <div class="sub-group reveal" id="community" style="--accent:#a78bfa">
+        <h3 class="group-title">Community</h3>
+        <div class="bento">
+          <a class="sub sub--lg" href="#"><span class="sub-name">community.lelvai.com</span><span class="sub-desc">Meet other builders, share what you make.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">events.lelvai.com</span><span class="sub-desc">Live sessions, launches, and meetups.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--wide" href="#"><span class="sub-name">link.lelvai.com</span><span class="sub-desc">All of Lyra's accounts, on one page.</span><span class="tag">Coming soon</span></a>
+        </div>
+      </div>
+
+      <div class="sub-group reveal" id="infra" style="--accent:#a3e635">
+        <h3 class="group-title">Infra</h3>
+        <div class="bento">
+          <a class="sub sub--lg" href="#"><span class="sub-name">status.lelvai.com</span><span class="sub-desc">Is everything up? Check here first.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">dev.lelvai.com</span><span class="sub-desc">Lyra's dev playground — work in progress.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">labs.lelvai.com</span><span class="sub-desc">Experiments from the Lyra lab — try the newest ideas.</span><span class="tag">Coming soon</span></a>
+          <a class="sub sub--lg" href="#"><span class="sub-name">mail.lelvai.com</span><span class="sub-desc">Lyra's email — hello@lelvai.com and more.</span><span class="tag">Coming soon</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Lyra · lelvai.com</p>
+    <p class="foot-note">Named for the constellation Lyra — brightest star, Vega.</p>
+  </footer>
+
+  <script>
+  // Scroll reveal only: content is fully visible without JS.
+  (function () {
+    document.documentElement.classList.add('js');
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+  </script>
+
+  <script>
+  // API-driven subdomains: re-render the "Explore lelvai.com" section from
+  // the Cloudflare Worker (workers/lyra-api.js) so content can be changed
+  // in KV without re-shipping this page.
+  //
+  // API_BASE — Worker 的地址：后端 Worker 绑到自定义域 api.lelvai.com，
+  // 前端就从这个域名读数据。DNS（工单 02472169）还没切过来时，fetch
+  // 会失败，页面保留下面这份硬编码卡片，首屏和兜底都不受影响。
+  (function () {
+    var API_BASE = 'https://api.lelvai.com';
+    var section = document.querySelector('.subdomains');
+    if (!section || !('fetch' in window)) return;
+
+    function esc(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function render(groups) {
+      var html = groups.map(function (g) {
+        var cards = (g.items || []).map(function (it) {
+          var size = it.size === 'lg' ? ' sub--lg' : it.size === 'wide' ? ' sub--wide' : '';
+          return '<a class="sub' + size + '" href="#"><span class="sub-name">' + esc(it.name) +
+            '</span><span class="sub-desc">' + esc(it.desc) +
+            '</span><span class="tag">Coming soon</span></a>';
+        }).join('');
+        return '<div class="sub-group reveal in" id="' + esc(g.id) +
+          '" style="--accent:' + esc(g.accent) + '"><h3 class="group-title">' + esc(g.title) +
+          '</h3><div class="bento">' + cards + '</div></div>';
+      }).join('');
+      section.querySelectorAll('.sub-group').forEach(function (el) { el.remove(); });
+      section.insertAdjacentHTML('beforeend', html);
+    }
+
+    var base = API_BASE.replace(/\/+$/, '');
+    fetch(base + '/api/content')
+      .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+      .then(function (data) {
+        if (!data || !Array.isArray(data.groups) || !data.groups.length) return;
+        if (!data.groups.every(function (g) { return g && g.id && g.title && Array.isArray(g.items) && g.items.length; })) return;
+        render(data.groups);
+      })
+      .catch(function () { /* keep the hard-coded cards */ });
+  })();
+  </script>
+</body>
+</html>
