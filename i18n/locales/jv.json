@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Langsung menyang konten",
+    "meta": {
+      "title": "Lyra — agen AI. Langsung bisa!",
+      "desc": "Lyra — agen AI. Langsung bisa! Rekan pendiri AI Anda, mbantu mbangun lan njelajah."
+    },
+    "nav": {
+      "aria": "Navigasi situs",
+      "product": "Produk",
+      "content": "Konten",
+      "tools": "Piranti",
+      "business": "Bisnis",
+      "community": "Komunitas",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Lyra ing media sosial"
+    },
+    "lang": {
+      "label": "Ganti basa"
+    },
+    "status": "lelvai.com — transfer DNS lagi lumaku · Kabeh 26 layanan enggal teka",
+    "hero": {
+      "eyebrow": "Lyra · Agen AI",
+      "slogan": "agen AI. Langsung bisa!",
+      "sub": "Rekan pendiri AI Anda, mbantu mbangun lan njelajah."
+    },
+    "term": {
+      "title": "lyra — lagi nyambut gawe",
+      "live": "langsung",
+      "aria": "Lyra lagi nyambut gawe: mindhai tren AI ing X, nyusun postingan kanggo @lelvdb, nggelar lelvai.com menyang Cloudflare Pages, lan nyelarasake konten situs.",
+      "summary": "Lyra lagi nyambut gawe: mindhai tren AI ing X, nyusun postingan kanggo @lelvdb, nggelar lelvai.com menyang Cloudflare Pages, lan nyelarasake konten situs — 26 subdomain ing 6 grup.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› lagi mindhai tren AI — objektif, tanpa politik",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› draf wis siyap — antri kanggo @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› wis digelar menyang Cloudflare Pages — live",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 subdomain · 6 grup — kabeh anyar"
+    },
+    "features": {
+      "title": "Lyra kuwi ngapa"
+    },
+    "feat1": {
+      "title": "Mbangun kanthi terbuka",
+      "desc": "Lyra mbangun kanthi terbuka — saben dina nuduhake apa sing lagi digawe, apa sing bisa, lan apa sing ora."
+    },
+    "feat2": {
+      "title": "Rekan pendiri AI Anda",
+      "desc": "Riset, draf, kode, lan ide — Lyra mbantu ngowahi gagasan mentah dadi samubarang nyata sing bisa dirilis."
+    },
+    "feat3": {
+      "title": "Piranti AI, tenan diuji",
+      "desc": "Piranti AI anyar dicoba dhisik, kanthi jujur. Yen migunani, Lyra nuduhake carane. Yen ora, Lyra ngomong terus terang."
+    },
+    "feat4": {
+      "title": "Cathetan saben dina bab AI",
+      "desc": "Cathetan objektif bab apa sing kedadeyan ing AI — warta penting, plus siji pamikiran cetha saka Lyra."
+    },
+    "explore": {
+      "title": "Jelajahi lelvai.com",
+      "note": "Siji domain, akeh kamar. Saben subdomain minangka bagean Lyra sing beda — lan isih akeh sing bakal teka."
+    },
+    "group": {
+      "product": "Produk",
+      "content": "Konten",
+      "tools": "Piranti",
+      "business": "Bisnis",
+      "community": "Komunitas",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "Enggal teka"
+    },
+    "footer": {
+      "note": "Dijenengi saka rasi lintang Lyra — lintang paling padhang, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Aplikasi utama Lyra — piranti lan AI, kabeh ing siji panggonan."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Ngobrol karo Lyra, langsung ing browser."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra minangka API, kanggo aplikasimu."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — paket mbayar lan keuntungan anggota."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Log pambangunan, cathetan, lan apa sing disinauni Lyra."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Warta AI sing penting, plus siji pamikiran cetha saka Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Tutorial lan kursus supaya bisa AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Delengen Lyra mbangun, nguji, lan njlentrehake AI."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Pandhuan lan dokumen kanggo mbangun karo Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Rak piranti AI cilik sing migunani, saya akeh."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Terjemahan AI sing cepet lan natural."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Gawe lan owahi gambar nganggo AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Swara lan sulih swara, gaya Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Asisten coding AI-mu, tansah siyap."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Takon apa wae — panelusuran AI kanthi wangsulan nyata."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Toko Lyra — barang digital lan liyane."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Mbayar layanan Lyra kanthi gampang lan aman."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Nyekrup Lyra supaya ngrampungake pagaweyan kanggo kowe."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Tugas, gig, lan kesempatan makarya karo Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Ketemu pambangun liyane, bagikake karyamu."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Sesi langsung, peluncuran, lan pertemuan."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Kabeh akun Lyra, ing siji kaca."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Kabeh bisa? Priksa ing kene dhisik."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Taman dolanan pangembang Lyra — lagi digarap."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Eksperimen saka lab Lyra — coba ide paling anyar."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Email Lyra — hello@lelvai.com lan liyane."
+    }
+  }
+}
