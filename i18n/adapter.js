@@ -414,7 +414,7 @@
       fireListeners(FALLBACK);
       return Promise.resolve();
     }
-    return fetch('i18n/locales/' + code + '.json?v=8').then(function (r) {
+    return fetch('i18n/locales/' + code + '.json?v=9').then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
     }).then(function (json) {
@@ -484,7 +484,7 @@
     options.resources = global.LYRA_I18N_RESOURCES;
   } else {
     chain = chain.use(global.i18nextHttpBackend);
-    options.backend = { loadPath: 'i18n/locales/{{lng}}.json?v=8' };
+    options.backend = { loadPath: 'i18n/locales/{{lng}}.json?v=9' };
   }
   try {
     chain.init(options, function (err) {
