@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "مواد تے جاؤ",
+    "meta": {
+      "title": "Lyra — اک AI ایجنٹ۔ بس کم کردا اے!",
+      "desc": "Lyra — اک AI ایجنٹ۔ بس کم کردا اے! تواڈا AI شریک بانی، بناؤن تے کھوجن وچ مدد لئی۔"
+    },
+    "nav": {
+      "aria": "سائٹ نیویگیشن",
+      "product": "مصنوعات",
+      "content": "مواد",
+      "tools": "اوزار",
+      "business": "کاروبار",
+      "community": "کمیونٹی",
+      "infra": "انفرا"
+    },
+    "social": {
+      "aria": "سوشل میڈیا تے Lyra"
+    },
+    "lang": {
+      "label": "زبان بدلو"
+    },
+    "status": "lelvai.com — DNS منتقلی جاری اے · ساریاں 26 خدمتاں جلد آ رہیاں نیں",
+    "hero": {
+      "eyebrow": "Lyra · AI ایجنٹ",
+      "slogan": "اک AI ایجنٹ۔ بس کم کردا اے!",
+      "sub": "تواڈا AI شریک بانی، بناؤن تے کھوجن وچ مدد لئی۔"
+    },
+    "term": {
+      "title": "lyra — کم کر رہیا اے",
+      "live": "لائیو",
+      "aria": "Lyra کم کر رہیا اے: X تے AI رجحان ویکھ رہیا اے، @lelvdb لئی پوسٹاں لکھ رہیا اے، lelvai.com نوں Cloudflare Pages تے ڈیپلائے کر رہیا اے، تے سائٹ دا مواد ہم آہنگ کر رہیا اے۔",
+      "summary": "Lyra کم کر رہیا اے: X تے AI رجحان ویکھ رہیا اے، @lelvdb لئی پوسٹاں لکھ رہیا اے، lelvai.com نوں Cloudflare Pages تے ڈیپلائے کر رہیا اے، تے سائٹ دا مواد ہم آہنگ کر رہیا اے — 6 گروپاں وچ 26 سب ڈومین۔",
+      "cmd1": "lyra trends --source x",
+      "out1": "› AI رجحان ویکھ رہیا اے — غیر جانبدار، سیاست نئیں",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› مسودہ تیار — @lelvdb لئی قطار وچ",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› Cloudflare Pages تے ڈیپلائے ہو گیا — لائیو",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 سب ڈومین · 6 گروپ — سب تازہ ترین"
+    },
+    "features": {
+      "title": "Lyra کی کردا اے"
+    },
+    "feat1": {
+      "title": "کھلے عام بناؤنا",
+      "desc": "Lyra کھلے عام بناؤندا اے — ہر دن دسدا اے کی بن رہیا اے، کی کم کردا اے تے کی نئیں۔"
+    },
+    "feat2": {
+      "title": "تواڈا AI شریک بانی",
+      "desc": "تحقیق، مسودے، کوڈ تے خیال — Lyra اک ادھورے خیال نوں کجھ حقیقی تے قابل اشاعت بناؤن وچ مدد کردا اے۔"
+    },
+    "feat3": {
+      "title": "AI اوزار، واقعی آزمائے ہوئے",
+      "desc": "نویں AI اوزار پہلاں ایمانداری نال آزمائے جاندے نیں۔ مفید ہووے تے Lyra دسدا اے کیویں۔ نہ ہووے تے صاف کہہ دیندا اے۔"
+    },
+    "feat4": {
+      "title": "AI تے روزانہ نوٹس",
+      "desc": "AI وچ کی ہو رہیا اے، اس تے غیر جانبدار نوٹس — اہم خبراں، نال Lyra دا اک واضح نقطہ نظر۔"
+    },
+    "explore": {
+      "title": "lelvai.com دریافت کرو",
+      "note": "اک ڈومین، بہت سارے کمرے۔ ہر سب ڈومین Lyra دا اک وکھرا حصہ اے — تے ہور آ رہے نیں۔"
+    },
+    "group": {
+      "product": "مصنوعات",
+      "content": "مواد",
+      "tools": "اوزار",
+      "business": "کاروبار",
+      "community": "کمیونٹی",
+      "infra": "انفرا"
+    },
+    "tag": {
+      "soon": "جلد آ رہیا اے"
+    },
+    "footer": {
+      "note": "ناں Lyra جھرمٹ توں لیا گیا اے — سب توں روشن ستارہ، ویگا۔"
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Lyra دی مرکزی ایپ — اوزار تے AI، سب اک جگہ۔"
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "براؤزر وچ ہی Lyra نال گل کرو۔"
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "API دے طور تے Lyra، تواڈیاں ایپس لئی۔"
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — ادا شدہ منصوبے تے رکن فوائد۔"
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "تعمیر دی لاگ، نوٹس، تے Lyra نے کی سکھیا۔"
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "اہم AI خبراں، نال Lyra دا اک واضح نقطہ نظر۔"
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "AI وچ ماہر بنن لئی سبق تے کورس۔"
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "ویکھو Lyra کیویں AI بناؤندا، آزماؤندا تے سمجھاؤندا اے۔"
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Lyra نال بناؤن لئی رہنما تے دستاویزات۔"
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "چھوٹے، مفید AI اوزاراں دی ودھدی فہرست۔"
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "تیز، فطری AI ترجمہ۔"
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "AI نال تصویراں بناؤ تے ایڈٹ کرو۔"
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Lyra دے انداز وچ آواز تے ڈبنگ۔"
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "تواڈا AI کوڈنگ معاون، ہمیشہ تیار۔"
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "کجھ وی پوچھو — حقیقی جواباں والی AI تلاش۔"
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Lyra دی دکان — ڈیجیٹل سامان تے بہت کجھ۔"
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Lyra خدمتاں دی ادائیگی آسان تے محفوظ طریقے نال کرو۔"
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "کم کرواؤن لئی Lyra نوں رکھو۔"
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Lyra نال کم دے کم، گگ تے موقعے۔"
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "دوجے بناؤن والیاں نال ملو، اپنی تخلیقاں ونڈو۔"
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "لائیو سیشن، لانچ تے ملاقاتاں۔"
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Lyra دے سارے اکاؤنٹس، اک صفحے تے۔"
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "سب کجھ چل رہیا اے؟ پہلاں ایتھے ویکھو۔"
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Lyra دا ڈویلپر کھیل دا میدان — کم جاری اے۔"
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Lyra لیب دے تجربے — نویں خیال آزماؤ۔"
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Lyra دا ای میل — hello@lelvai.com تے ہور۔"
+    }
+  }
+}
