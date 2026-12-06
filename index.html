@@ -25,49 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 <link rel="alternate" hreflang="x-default" href="https://lelvai.com/">
-<link rel="alternate" hreflang="zh-CN" href="https://lelvai.com/">
-<link rel="alternate" hreflang="zh-TW" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ja" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ko" href="https://lelvai.com/">
-<link rel="alternate" hreflang="yue" href="https://lelvai.com/">
-<link rel="alternate" hreflang="wuu" href="https://lelvai.com/">
-<link rel="alternate" hreflang="hi" href="https://lelvai.com/">
-<link rel="alternate" hreflang="bn" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ur" href="https://lelvai.com/">
-<link rel="alternate" hreflang="mr" href="https://lelvai.com/">
-<link rel="alternate" hreflang="te" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ta" href="https://lelvai.com/">
-<link rel="alternate" hreflang="gu" href="https://lelvai.com/">
-<link rel="alternate" hreflang="kn" href="https://lelvai.com/">
-<link rel="alternate" hreflang="pnb" href="https://lelvai.com/">
-<link rel="alternate" hreflang="bho" href="https://lelvai.com/">
-<link rel="alternate" hreflang="vi" href="https://lelvai.com/">
-<link rel="alternate" hreflang="id" href="https://lelvai.com/">
-<link rel="alternate" hreflang="th" href="https://lelvai.com/">
-<link rel="alternate" hreflang="tl" href="https://lelvai.com/">
-<link rel="alternate" hreflang="jv" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ar" href="https://lelvai.com/">
-<link rel="alternate" hreflang="fa" href="https://lelvai.com/">
-<link rel="alternate" hreflang="arz" href="https://lelvai.com/">
-<link rel="alternate" hreflang="apc" href="https://lelvai.com/">
-<link rel="alternate" hreflang="apd" href="https://lelvai.com/">
-<link rel="alternate" hreflang="en" href="https://lelvai.com/">
-<link rel="alternate" hreflang="es" href="https://lelvai.com/">
-<link rel="alternate" hreflang="fr" href="https://lelvai.com/">
-<link rel="alternate" hreflang="de" href="https://lelvai.com/">
-<link rel="alternate" hreflang="pt" href="https://lelvai.com/">
-<link rel="alternate" hreflang="it" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ru" href="https://lelvai.com/">
-<link rel="alternate" hreflang="nl" href="https://lelvai.com/">
-<link rel="alternate" hreflang="pl" href="https://lelvai.com/">
-<link rel="alternate" hreflang="tr" href="https://lelvai.com/">
-<link rel="alternate" hreflang="sw" href="https://lelvai.com/">
-<link rel="alternate" hreflang="ha" href="https://lelvai.com/">
-<link rel="alternate" hreflang="am" href="https://lelvai.com/">
-<link rel="alternate" hreflang="yo" href="https://lelvai.com/">
-<link rel="alternate" hreflang="pcm" href="https://lelvai.com/">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -151,6 +110,28 @@
   <script>
   try { var __t = localStorage.getItem('lyra-theme'); var __bg = { lyra: '#08090a', light: '#ffffff', dracula: '#282a36', nord: '#eceff4', sunset: '#121c22', emerald: '#ffffff' }; if (__t && __bg[__t]) { document.documentElement.setAttribute('data-theme', __t); var __mc = document.querySelector('meta[name="theme-color"]'); if (__mc) __mc.content = __bg[__t]; } } catch (e) {}
   </script>
+  <!-- Language before first paint: set <html lang/dir> from the saved
+       preference (localStorage lyra-lang) or the browser language, before
+       anything renders — so a Chinese first paint is never announced as
+       an English page (no Edge translate prompt for the wrong language).
+       Mirrors i18n/adapter.js detection (same aliases + RTL set); the
+       adapter takes over after load and keeps lang/dir in sync on switch. -->
+  <script>
+  try {
+    var __langs = { 'zh-CN': 1, 'zh-TW': 1, ja: 1, ko: 1, yue: 1, wuu: 1, hi: 1, bn: 1, ur: 1, mr: 1, te: 1, ta: 1, gu: 1, kn: 1, pnb: 1, bho: 1, vi: 1, id: 1, th: 1, tl: 1, jv: 1, ar: 1, fa: 1, arz: 1, apc: 1, apd: 1, en: 1, es: 1, fr: 1, de: 1, pt: 1, it: 1, ru: 1, nl: 1, pl: 1, tr: 1, sw: 1, ha: 1, am: 1, yo: 1, pcm: 1 };
+    var __rtl = { ar: 1, fa: 1, ur: 1, arz: 1, apc: 1, apd: 1 };
+    var __aliases = { 'zh-tw': 'zh-TW', 'zh-hk': 'zh-TW', 'zh-mo': 'zh-TW', 'zh-hant': 'zh-TW', 'zh-hant-tw': 'zh-TW', 'zh-hant-hk': 'zh-TW', 'zh-hant-mo': 'zh-TW', 'zh-cn': 'zh-CN', 'zh-sg': 'zh-CN', 'zh-my': 'zh-CN', 'zh-hans': 'zh-CN', 'zh-hans-cn': 'zh-CN', 'zh-hans-sg': 'zh-CN', 'zh-yue': 'yue', 'yue-hant': 'yue', 'pt-br': 'pt', 'pt-pt': 'pt' };
+    var __lng = null;
+    try { __lng = localStorage.getItem('lyra-lang'); } catch (e) {}
+    if (!__lng || !__langs[__lng]) {
+      var __nav = (navigator.language || 'en').toLowerCase().replace(/_/g, '-');
+      __lng = __aliases[__nav] || (__nav.indexOf('hant') !== -1 ? 'zh-TW' : (__nav.indexOf('hans') !== -1 ? 'zh-CN' : (navigator.language || 'en')));
+      if (!__langs[__lng]) { var __base = String(__lng).split('-')[0]; __lng = __langs[__base] ? __base : 'en'; }
+    }
+    document.documentElement.setAttribute('lang', __lng);
+    document.documentElement.setAttribute('dir', __rtl[__lng] ? 'rtl' : 'ltr');
+  } catch (e) {}
+  </script>
 </head>
 <body>
 <!-- Hand-drawn linear icon sprite: 24x24 viewBox, 1.5px stroke,
@@ -218,6 +199,38 @@
         <img src="assets/avatar-512.webp?v=2" alt="" width="32" height="32">
         <span>Lyra</span>
       </a>
+      <!-- Mobile directory (<=560px; hidden on desktop): one button showing
+           the current section, or "目录" when no section is in view. Opens
+           the six sections; the current one carries a check. -->
+      <div class="nav-dir" data-nav-dir>
+        <button type="button" class="lang-btn nav-dir-btn" aria-haspopup="true" aria-expanded="false" aria-controls="nav-dir-panel">
+          <span class="nav-dir-text" data-i18n="ui.nav.directory">Directory</span>
+          <svg class="lang-chevron" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </button>
+        <div class="nav-dir-panel" id="nav-dir-panel" role="menu" hidden>
+          <a role="menuitem" href="#product" data-nav-section="product"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-app"/></svg><span data-i18n="ui.nav.product">Product</span><svg class="nav-dir-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></a>
+          <a role="menuitem" href="#content" data-nav-section="content"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-blog"/></svg><span data-i18n="ui.nav.content">Content</span><svg class="nav-dir-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></a>
+          <a role="menuitem" href="#tools" data-nav-section="tools"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg><span data-i18n="ui.nav.tools">Tools</span><svg class="nav-dir-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></a>
+          <a role="menuitem" href="#business" data-nav-section="business"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shop"/></svg><span data-i18n="ui.nav.business">Business</span><svg class="nav-dir-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></a>
+          <a role="menuitem" href="#community" data-nav-section="community"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-community"/></svg><span data-i18n="ui.nav.community">Community</span><svg class="nav-dir-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></a>
+          <a role="menuitem" href="#infra" data-nav-section="infra"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-status"/></svg><span data-i18n="ui.nav.infra">Infra</span><svg class="nav-dir-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></a>
+        </div>
+      </div>
+      <!-- Mobile settings (<=560px; hidden on desktop): theme + language
+           live here. The nav script moves the real switchers into the
+           slots while the panel is open and restores them on close. -->
+      <div class="nav-settings" data-nav-settings>
+        <button type="button" class="lang-btn nav-settings-btn" aria-haspopup="true" aria-expanded="false" aria-controls="nav-settings-panel">
+          <span data-i18n="ui.nav.settings">Settings</span>
+          <svg class="lang-chevron" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </button>
+        <div class="nav-settings-panel" id="nav-settings-panel" hidden>
+          <p class="nav-settings-head" data-i18n="ui.theme.label">Change theme</p>
+          <div class="nav-settings-slot" data-settings-slot="theme"></div>
+          <p class="nav-settings-head" data-i18n="ui.lang.label">Change language</p>
+          <div class="nav-settings-slot" data-settings-slot="lang"></div>
+        </div>
+      </div>
       <div class="nav-links">
         <a href="#product"><svg class="nav-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-app"/></svg><span data-i18n="ui.nav.product">Product</span></a>
         <a href="#content"><svg class="nav-ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-blog"/></svg><span data-i18n="ui.nav.content">Content</span></a>
@@ -244,12 +257,12 @@
         </button>
         <div class="theme-menu" role="menu" hidden>
           <div class="theme-list">
-            <button type="button" role="menuitemradio" aria-checked="true" data-theme-value="lyra"><span class="theme-swatch" style="--sw:#2dd4bf"></span><span class="lang-name">Lyra Dark</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
-            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="light"><span class="theme-swatch" style="--sw:#422ad5"></span><span class="lang-name">Light</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
-            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="dracula"><span class="theme-swatch" style="--sw:#ff79c6"></span><span class="lang-name">Dracula</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
-            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="nord"><span class="theme-swatch" style="--sw:#5e81ac"></span><span class="lang-name">Nord</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
-            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="sunset"><span class="theme-swatch" style="--sw:#ff865b"></span><span class="lang-name">Sunset</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
-            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="emerald"><span class="theme-swatch" style="--sw:#53a570"></span><span class="lang-name">Emerald</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
+            <button type="button" role="menuitemradio" aria-checked="true" data-theme-value="lyra"><span class="theme-swatch" style="--sw:#2dd4bf"></span><span class="lang-name" data-i18n="ui.theme.lyra">Lyra Dark</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="light"><span class="theme-swatch" style="--sw:#422ad5"></span><span class="lang-name" data-i18n="ui.theme.light">Light</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="dracula"><span class="theme-swatch" style="--sw:#ff79c6"></span><span class="lang-name" data-i18n="ui.theme.dracula">Dracula</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="nord"><span class="theme-swatch" style="--sw:#5e81ac"></span><span class="lang-name" data-i18n="ui.theme.nord">Nord</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="sunset"><span class="theme-swatch" style="--sw:#ff865b"></span><span class="lang-name" data-i18n="ui.theme.sunset">Sunset</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
+            <button type="button" role="menuitemradio" aria-checked="false" data-theme-value="emerald"><span class="theme-swatch" style="--sw:#53a570"></span><span class="lang-name" data-i18n="ui.theme.emerald">Emerald</span><svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></button>
           </div>
         </div>
       </div>
@@ -262,9 +275,10 @@
         <div class="lang-menu" role="menu" hidden>
           <div class="lang-search">
             <svg class="lang-search-icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
-            <input type="search" class="lang-search-input" placeholder="Search languages" aria-label="Search languages" autocomplete="off">
+            <input type="search" class="lang-search-input" data-i18n-attr="placeholder:ui.lang.searchPlaceholder,aria-label:ui.lang.searchPlaceholder" placeholder="Search languages" aria-label="Search languages" autocomplete="off">
           </div>
           <div class="lang-groups" data-i18n-lang-groups></div>
+          <p class="lang-empty" hidden><span data-i18n="ui.lang.noResults">No matching language found</span><button type="button" class="lang-clear" data-i18n="ui.lang.clearSearch">Clear search</button></p>
         </div>
       </div>
     </nav>
@@ -321,6 +335,7 @@
           <ul class="social-list"></ul>
         </div>
         </div>
+        <a class="btn" href="#about-lyra" data-i18n="ui.hero.about">What is Lyra?</a>
       </nav>
 
       <div class="terminal" role="img" data-i18n-attr="aria-label:ui.term.aria" aria-label="Lyra at work: scanning AI trends on X, drafting posts for @lelvdb, deploying lelvai.com to Cloudflare Pages, and syncing site content.">
@@ -545,7 +560,7 @@
   <script src="i18n/vendor/i18next.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextBrowserLanguageDetector.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextHttpBackend.min.js?v=2"></script>
-  <script src="i18n/adapter.js?v=6"></script>
+  <script src="i18n/adapter.js?v=7"></script>
 
   <script>
   /* Theme library: 6 themes, colours from the public DaisyUI theme
@@ -565,12 +580,14 @@
       root.setAttribute('data-theme', theme);
       var mc = document.querySelector('meta[name="theme-color"]');
       if (mc && THEME_BG[theme]) mc.content = THEME_BG[theme];
-      var sw = document.querySelector('[data-theme-switcher]');
-      if (sw) {
-        Array.prototype.forEach.call(sw.querySelectorAll('[data-theme-value]'), function (b) {
-          b.setAttribute('aria-checked', b.getAttribute('data-theme-value') === theme ? 'true' : 'false');
-        });
-      }
+      /* Document-wide on purpose: on mobile the menu is portaled to
+         <body> while open, so a query scoped to [data-theme-switcher]
+         finds no buttons and aria-checked goes stale (theme switches
+         but the menu still ticks the old theme). There is only one
+         theme menu in the document, so the global query is exact. */
+      Array.prototype.forEach.call(document.querySelectorAll('[data-theme-value]'), function (b) {
+        b.setAttribute('aria-checked', b.getAttribute('data-theme-value') === theme ? 'true' : 'false');
+      });
       if (save) { try { localStorage.setItem(KEY, theme); } catch (e) {} }
       window.dispatchEvent(new Event('lyra:theme'));
     }
@@ -843,10 +860,45 @@
         if (!els[i].textContent) els[i].textContent = els[i].getAttribute('data-u') + '@' + els[i].getAttribute('data-d');
       }
     }
-    fill();
-    if (window.I18N && window.I18N.onChange) window.I18N.onChange(fill);
+    // Link the two @lelvdb handles in FAQ a5 (first -> X, second ->
+    // Instagram; same URLs as the Follow menu). Only the handle text is
+    // wrapped, so the paragraph's textContent stays identical to the
+    // dictionary and to the JSON-LD FAQ. Re-runs like fill() above:
+    // i18n re-renders the paragraph's innerHTML on language change,
+    // which wipes the links, and the observer below restores them.
+    // Idempotent: once both links exist it changes nothing, so the
+    // observer cannot loop on its own mutations.
+    var FAQ_SOCIAL = ['https://x.com/lelvdb', 'https://www.instagram.com/lelvdb/'];
+    function linkFaqA5() {
+      var p = document.querySelector('[data-i18n-html="ui.faq.a5"]');
+      if (!p || p.querySelectorAll('a[data-faq-social]').length >= 2) return;
+      var walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, null);
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      var idx = 0;
+      nodes.forEach(function (node) {
+        var t = node;
+        while (idx < 2 && t && t.nodeType === 3) {
+          var pos = t.nodeValue.indexOf('@lelvdb');
+          if (pos === -1) break;
+          var rest = t.splitText(pos); // rest starts with '@lelvdb'
+          var tail = rest.splitText(7); // rest is now exactly '@lelvdb'
+          var a = document.createElement('a');
+          a.href = FAQ_SOCIAL[idx++];
+          a.setAttribute('data-faq-social', '');
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = '@lelvdb';
+          rest.parentNode.replaceChild(a, rest);
+          t = tail;
+        }
+      });
+    }
+    function fillAll() { fill(); linkFaqA5(); }
+    fillAll();
+    if (window.I18N && window.I18N.onChange) window.I18N.onChange(fillAll);
     if ('MutationObserver' in window) {
-      new MutationObserver(function () { fill(); }).observe(document.body, { childList: true, subtree: true });
+      new MutationObserver(function () { fillAll(); }).observe(document.body, { childList: true, subtree: true });
     }
   })();
   </script>
@@ -904,6 +956,32 @@
       ['pcm', 'Naija', 'Nigerian Pidgin', 'Africa']
     ];
     var REGIONS = ['East Asia', 'South Asia', 'Southeast Asia', 'Middle East', 'Europe', 'Africa'];
+    var REGION_KEYS = { 'East Asia': 'eastAsia', 'South Asia': 'southAsia', 'Southeast Asia': 'southeastAsia', 'Middle East': 'middleEast', 'Europe': 'europe', 'Africa': 'africa' };
+    /* Same Intl.DisplayNames search index as the adapter (see
+       i18n/adapter.js): the localized name in the current UI language,
+       with fallback to self-name + English name when CLDR has none
+       (wuu / arz / apc / apd / pcm return the code itself). */
+    var displayNamesByUI = {};
+    function localizedLangName(code, uiLang) {
+      if (typeof Intl === 'undefined' || !Intl.DisplayNames) return null;
+      try {
+        if (!displayNamesByUI[uiLang]) displayNamesByUI[uiLang] = new Intl.DisplayNames([uiLang], { type: 'language' });
+        var v = displayNamesByUI[uiLang].of(code);
+        return (v && v !== code) ? v : null;
+      } catch (e) { return null; }
+    }
+    function searchHaystack(l, uiLang) {
+      var parts = [l[1], l[2], l[0]];
+      var loc = localizedLangName(l[0], uiLang);
+      if (loc) parts.push(loc);
+      return parts.join(' ').toLowerCase();
+    }
+    function regionTitle(region) {
+      var key = REGION_KEYS[region];
+      if (!key) return region;
+      var v = t('ui.lang.region.' + key);
+      return (typeof v === 'string' && v !== 'ui.lang.region.' + key) ? v : region;
+    }
     var RTL = { ar: 1, fa: 1, ur: 1, arz: 1, apc: 1, apd: 1 };
     var KEY = 'lyra-lang';
     var dict = null, lang = 'en', listeners = [];
@@ -944,7 +1022,7 @@
       /* Scoped to the language switcher: the theme menu sits before it in
          the DOM, so an unscoped '.lang-menu' query would pick the theme
          menu and the language checkmarks would never update. */
-      var menu = document.querySelector('[data-i18n-switcher] .lang-menu');
+      var menu = document.querySelector('[data-i18n-switcher] .lang-menu') || document.querySelector('body > .lang-menu');
       if (menu) Array.prototype.forEach.call(menu.querySelectorAll('[data-lang]'), function (b) {
         if (b.getAttribute('data-lang') === lang) b.setAttribute('aria-current', 'true');
         else b.removeAttribute('aria-current');
@@ -958,16 +1036,45 @@
       Array.prototype.forEach.call(nodes, translateNode);
       updateChrome();
     }
+    function filterMenu(q) {
+      var menu = document.querySelector('.lang-menu');
+      if (!menu) return;
+      q = (q || '').trim().toLowerCase();
+      var anyVisible = false;
+      Array.prototype.forEach.call(menu.querySelectorAll('.lang-group'), function (group) {
+        var any = false;
+        Array.prototype.forEach.call(group.querySelectorAll('li'), function (li) {
+          var b = li.querySelector('[data-lang]');
+          var hit = !q || (b.getAttribute('data-search') || '').indexOf(q) !== -1;
+          li.style.display = hit ? '' : 'none';
+          if (hit) any = true;
+        });
+        group.style.display = any ? '' : 'none';
+        if (any) anyVisible = true;
+      });
+      var empty = menu.querySelector('.lang-empty');
+      if (empty) empty.hidden = !(q && !anyVisible);
+    }
+    /* Rebuild the menu (group titles + search index in the new UI
+       language), re-apply the query in the search box, and restore the
+       current-language check on the fresh buttons. */
+    function refreshMenu() {
+      buildMenu();
+      var search = document.querySelector('.lang-search-input');
+      filterMenu(search ? search.value : '');
+      updateChrome();
+    }
     function load(code) {
       if (code === 'en') {
         dict = null; lang = 'en';
         fallbackI18n.isInitialized = true;
         try { localStorage.setItem(KEY, 'en'); } catch (e) {}
         updateChrome();
+        refreshMenu();
         listeners.forEach(function (fn) { try { fn('en'); } catch (e) {} });
         return Promise.resolve();
       }
-      return fetch('i18n/locales/' + code + '.json?v=6').then(function (r) {
+      return fetch('i18n/locales/' + code + '.json?v=7').then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
       }).then(function (json) {
@@ -975,23 +1082,26 @@
         fallbackI18n.isInitialized = true;
         try { localStorage.setItem(KEY, code); } catch (e) {}
         apply(document);
+        refreshMenu();
         listeners.forEach(function (fn) { try { fn(code); } catch (e) {} });
       }).catch(function () {
         dict = null; lang = 'en'; updateChrome();
       });
     }
-    /* Menu + switcher wiring (same markup/classes as the adapter). */
-    (function buildMenu() {
+    /* Menu + switcher wiring (same markup/classes as the adapter).
+       A named declaration (not an IIFE) so refreshMenu() can rebuild
+       it after a language switch. */
+    function buildMenu() {
       var host = document.querySelector('[data-i18n-lang-groups]');
       if (!host) return;
       var out = '';
       REGIONS.forEach(function (region) {
         var items = LANGS.filter(function (l) { return l[3] === region; });
         if (!items.length) return;
-        out += '<div class="lang-group"><p class="lang-group-title">' + region + '</p><ul>';
+        out += '<div class="lang-group"><p class="lang-group-title">' + esc(regionTitle(region)) + '</p><ul>';
         items.forEach(function (l) {
           out += '<li><button type="button" role="menuitem" data-lang="' + l[0] +
-            '" data-search="' + esc((l[1] + ' ' + l[2]).toLowerCase()) + '">' +
+            '" data-search="' + esc(searchHaystack(l, lang)) + '">' +
             '<span class="lang-name">' + esc(l[1]) + '</span>' +
             (l[2] !== l[1] ? '<span class="lang-en">' + esc(l[2]) + '</span>' : '') +
             '<svg class="lang-check" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>' +
@@ -1000,7 +1110,8 @@
         out += '</ul></div>';
       });
       host.innerHTML = out;
-    })();
+    }
+    buildMenu();
     (function wire() {
       var sw = document.querySelector('[data-i18n-switcher]');
       if (!sw) return;
@@ -1030,28 +1141,20 @@
         }
         menu.hidden = false;
         btn.setAttribute('aria-expanded', 'true');
-        if (search) { search.value = ''; filter(''); search.focus(); }
+        if (search) { search.value = ''; filterMenu(''); search.focus(); }
       }
-      function filter(q) {
-        q = (q || '').trim().toLowerCase();
-        Array.prototype.forEach.call(menu.querySelectorAll('.lang-group'), function (group) {
-          var any = false;
-          Array.prototype.forEach.call(group.querySelectorAll('li'), function (li) {
-            var b = li.querySelector('[data-lang]');
-            var hit = !q || (b.getAttribute('data-search') || '').indexOf(q) !== -1;
-            li.style.display = hit ? '' : 'none';
-            if (hit) any = true;
-          });
-          group.style.display = any ? '' : 'none';
-        });
-      }
+      var clearBtn = menu.querySelector('.lang-clear');
+      if (clearBtn) clearBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (search) { search.value = ''; filterMenu(''); search.focus(); }
+      });
       btn.addEventListener('click', function (e) { e.stopPropagation(); if (menu.hidden) open(); else close(); });
       if (backdrop) backdrop.addEventListener('click', close);
       document.addEventListener('click', function (e) {
         if (!sw.contains(e.target) && !menu.contains(e.target)) close();
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-      if (search) search.addEventListener('input', function () { filter(search.value); });
+      if (search) search.addEventListener('input', function () { filterMenu(search.value); });
       menu.addEventListener('click', function (e) {
         var target = e.target.closest ? e.target.closest('[data-lang]') : null;
         if (!target) return;
@@ -1241,11 +1344,13 @@
   // the Cloudflare Worker (workers/lyra-api.js) so content can be changed
   // in KV without re-shipping this page.
   //
-  // API_BASE — Worker 的地址：后端 Worker 绑到自定义域 api.lelvai.com，
-  // 前端就从这个域名读数据。DNS（工单 02472169）还没切过来时，fetch
-  // 会失败，页面保留下面这份硬编码卡片，首屏和兜底都不受影响。
+  // API_BASE — Worker 的直连地址：后端 Worker 绑到自定义域
+  // api.lelvai.com，但该域目前连不上（DNS 工单 02472169 未完成），
+  // 所以前端先直连已验证 live 的 workers.dev 域名。等工单完成、
+  // api.lelvai.com 生效后，把下面这行切回 'https://api.lelvai.com'。
+  // fetch 失败时页面保留下面这份硬编码卡片，首屏和兜底都不受影响。
   (function () {
-    var API_BASE = 'https://api.lelvai.com';
+    var API_BASE = 'https://lyra-api.lelv.workers.dev';
     var section = document.querySelector('.subdomains');
     if (!section || !('fetch' in window)) return;
 
@@ -1387,6 +1492,294 @@
     if ('IntersectionObserver' in window && hero) {
       new IntersectionObserver(function (en) { visible = en[0].isIntersecting; visible ? start() : stop(); }).observe(hero);
     }
+  })();
+  </script>
+
+  <script>
+  /* Nav: compact-on-scroll topbar + scrollspy + mobile directory/settings.
+     - The bar NEVER hides on scroll (no auto-hide): it only shrinks once
+       (56px -> 52px) when the hero is leaving, then stays put.
+     - Scrollspy marks exactly one of the six Explore groups with
+       aria-current="location" (desktop links + mobile directory panel);
+       About / Features / How it works / FAQ show no section ("目录").
+     - Anchor behaviour is never hijacked: links keep their default jump
+       (scroll-margin-top handles the fixed-bar offset) and the script
+       only updates the selected state. No JS smooth scrolling, so
+       prefers-reduced-motion needs no special case here. */
+  (function () {
+    var SECTIONS = ['product', 'content', 'tools', 'business', 'community', 'infra'];
+    var topbar = document.querySelector('.topbar');
+    var hero = document.querySelector('.hero');
+    if (!topbar) return;
+
+    /* ---- Compact topbar: one switch, then stable ---- */
+    var compact = null;
+    function updateCompact() {
+      if (!hero) return;
+      /* Full bar while the hero fills the screen; compact once the hero
+         bottom has risen past 75% of the viewport (reader is leaving
+         the hero for the body). Re-evaluated on every scroll tick, but
+         the class only flips when the state actually changes. */
+      var shrink = hero.getBoundingClientRect().bottom < window.innerHeight * 0.75;
+      if (shrink !== compact) {
+        compact = shrink;
+        topbar.classList.toggle('topbar--compact', shrink);
+      }
+    }
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; updateCompact(); });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', updateCompact);
+    updateCompact();
+
+    /* ---- Scrollspy state ---- */
+    var current = null; /* active section id, or null */
+    var dirBtn = document.querySelector('[data-nav-dir] .nav-dir-btn');
+    var dirLabel = document.querySelector('.nav-dir-text');
+    var dirWord = dirLabel ? dirLabel.textContent : 'Directory';
+    var suppressClearUntil = 0;
+    var pendingTarget = null;
+
+    function sectionLabel(id) {
+      var link = document.querySelector('.nav-links a[href="#' + id + '"] span');
+      return link ? link.textContent : id;
+    }
+    function setActive(id) {
+      if (id === pendingTarget) { pendingTarget = null; suppressClearUntil = 0; }
+      if (id === current) { refreshDirLabel(); return; }
+      current = id;
+      Array.prototype.forEach.call(
+        document.querySelectorAll('.nav-links a, .nav-dir-panel a'), function (a) {
+          var on = id && a.getAttribute('href') === '#' + id;
+          if (on) a.setAttribute('aria-current', 'location');
+          else a.removeAttribute('aria-current');
+        });
+      refreshDirLabel();
+    }
+    function refreshDirLabel() {
+      if (!dirLabel) return;
+      dirLabel.textContent = current ? sectionLabel(current) : dirWord;
+      if (dirBtn) dirBtn.setAttribute('aria-label', dirLabel.textContent);
+    }
+    /* Language change re-applies every [data-i18n] string (including the
+       directory label, which the adapter resets to the "目录" word) —
+       then re-apply the current section label on top of it. The
+       adapter's own listener was registered first, so this runs after
+       its apply. */
+    function onLangChange() {
+      if (dirLabel) dirWord = dirLabel.textContent;
+      refreshDirLabel();
+    }
+    if (window.I18N && window.I18N.onChange) {
+      try { window.I18N.onChange(onLangChange); } catch (e) {}
+    }
+
+    /* Groups are the scrollspy targets. tabindex lets a mobile directory
+       tap move keyboard focus to the section it just jumped to. */
+    SECTIONS.forEach(function (id) {
+      var g = document.getElementById(id);
+      if (g) g.setAttribute('tabindex', '-1');
+    });
+
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        var best = null, bestRatio = 0;
+        entries.forEach(function (en) {
+          if (en.isIntersecting && en.intersectionRatio > bestRatio) {
+            best = en.target.id; bestRatio = en.intersectionRatio;
+          }
+        });
+        if (best) { setActive(best); return; }
+        /* Nothing in the reading band: clear — unless we are mid-jump
+           to a section (nav click / hash), in which case hold the
+           target instead of flashing back to "目录" on the way there. */
+        if (Date.now() < suppressClearUntil && pendingTarget) return;
+        if (!SECTIONS.some(function (id) {
+          var el = document.getElementById(id);
+          if (!el) return false;
+          var r = el.getBoundingClientRect();
+          return r.top < window.innerHeight * 0.45 && r.bottom > window.innerHeight * 0.4;
+        })) setActive(null);
+      }, { rootMargin: '-40% 0px -55% 0px', threshold: [0, 0.25, 0.5, 0.75, 1] });
+      SECTIONS.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) observer.observe(el);
+      });
+    }
+
+    function jumpTo(id) {
+      pendingTarget = id;
+      suppressClearUntil = Date.now() + 1500;
+      setActive(id);
+    }
+    /* Direct load / back-forward / refresh with a section hash: the
+       browser does the jump, we only sync the selected state. */
+    function syncHash() {
+      var h = (location.hash || '').replace('#', '');
+      if (SECTIONS.indexOf(h) !== -1) jumpTo(h);
+      else if (!h || h === 'top' || h === 'main') setActive(null);
+    }
+    window.addEventListener('hashchange', syncHash);
+    syncHash();
+    /* Clicking a desktop link keeps its default anchor jump; just mark
+       the target at once so the state is right even before scrolling. */
+    document.querySelectorAll('.nav-links a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        jumpTo(a.getAttribute('href').replace('#', ''));
+      });
+    });
+
+    /* ---- Mobile directory panel ---- */
+    var dirWrap = document.querySelector('[data-nav-dir]');
+    var dirPanel = document.getElementById('nav-dir-panel');
+    var settingsWrap = document.querySelector('[data-nav-settings]');
+    var settingsBtn = document.querySelector('.nav-settings-btn');
+    var settingsPanel = document.getElementById('nav-settings-panel');
+    var MOBILE_MQ = '(max-width: 560px)';
+    function isMobile() {
+      return window.matchMedia && window.matchMedia(MOBILE_MQ).matches;
+    }
+    function closeDir(refocus) {
+      if (!dirPanel || dirPanel.hidden) return;
+      dirPanel.hidden = true;
+      if (dirBtn) dirBtn.setAttribute('aria-expanded', 'false');
+      if (refocus && dirBtn) dirBtn.focus({ preventScroll: true });
+    }
+    function openDir() {
+      if (!dirPanel || !dirBtn) return;
+      closeSettings(false);
+      dirPanel.hidden = false;
+      dirBtn.setAttribute('aria-expanded', 'true');
+      var cur = dirPanel.querySelector('[aria-current="location"]') || dirPanel.querySelector('a');
+      if (cur) cur.focus({ preventScroll: true });
+    }
+    if (dirBtn && dirPanel) {
+      dirBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (dirPanel.hidden) openDir(); else closeDir(false);
+      });
+      dirPanel.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+        e.preventDefault();
+        var items = Array.prototype.slice.call(dirPanel.querySelectorAll('a'));
+        var i = items.indexOf(document.activeElement);
+        var next = e.key === 'ArrowDown' ? (i + 1) % items.length : (i - 1 + items.length) % items.length;
+        items[next].focus();
+      });
+      /* Tap a section: normal anchor jump, panel closes, focus lands
+         on the section itself (not on a now-hidden panel link). */
+      dirPanel.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var id = a.getAttribute('href').replace('#', '');
+        jumpTo(id);
+        closeDir(false);
+        var target = document.getElementById(id);
+        if (target) target.focus({ preventScroll: true });
+      });
+      document.addEventListener('click', function (e) {
+        if (dirWrap && !dirWrap.contains(e.target)) closeDir(false);
+      });
+      if (window.matchMedia) {
+        var mq = window.matchMedia(MOBILE_MQ);
+        var onMq = function () { if (!mq.matches) closeDir(false); };
+        if (mq.addEventListener) mq.addEventListener('change', onMq);
+        else if (mq.addListener) mq.addListener(onMq);
+      }
+    }
+
+    /* ---- Mobile settings panel: theme + language in one place ----
+       The real switchers are MOVED into the panel while it is open and
+       restored to the nav on close — their buttons, menus, portal and
+       Escape logic are reused untouched, never copied. Opening a theme
+       or language menu first closes this panel (capture phase, before
+       the button's own handler runs), so the menu then opens from its
+       normal home as a bottom sheet, exactly as it does today. */
+    var themeSw = document.querySelector('[data-theme-switcher]');
+    var langSw = document.querySelector('[data-i18n-switcher]');
+    var themeSlot = document.querySelector('[data-settings-slot="theme"]');
+    var langSlot = document.querySelector('[data-settings-slot="lang"]');
+    var homes = {};
+    function moveIn(el, slot, key) {
+      if (!el || !slot || el.parentNode === slot) return;
+      homes[key] = { parent: el.parentNode, next: el.nextSibling };
+      slot.appendChild(el);
+    }
+    function moveOut(key, el) {
+      var h = homes[key];
+      if (h && h.parent) { h.parent.insertBefore(el, h.next); homes[key] = null; }
+    }
+    function menusOpen() {
+      /* Query globally, not under the switchers: an open menu in sheet
+         mode is portaled to <body>, so it is no longer inside its
+         switcher (same reason the social script queries panels globally). */
+      var tm = document.querySelector('.theme-menu');
+      var lm = document.querySelector('.lang-menu');
+      return (tm && !tm.hidden) || (lm && !lm.hidden);
+    }
+    function closeSettings(refocus) {
+      if (!settingsPanel || settingsPanel.hidden) return;
+      /* If a theme/language sheet is open, let its own Escape handler
+         close it first (un-portaling its menu back into the slot). */
+      if (menusOpen()) {
+        document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+      }
+      moveOut('theme', themeSw);
+      moveOut('lang', langSw);
+      settingsPanel.hidden = true;
+      if (settingsBtn) settingsBtn.setAttribute('aria-expanded', 'false');
+      if (refocus && settingsBtn) settingsBtn.focus({ preventScroll: true });
+    }
+    function openSettings() {
+      if (!settingsPanel || !settingsBtn) return;
+      closeDir(false);
+      moveIn(themeSw, themeSlot, 'theme');
+      moveIn(langSw, langSlot, 'lang');
+      settingsPanel.hidden = false;
+      settingsBtn.setAttribute('aria-expanded', 'true');
+    }
+    if (settingsBtn && settingsPanel) {
+      settingsBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (settingsPanel.hidden) openSettings(); else closeSettings(false);
+      });
+      /* Theme/language button inside the panel: close this panel first
+         (capture) so the menu opens from its normal nav home. */
+      settingsPanel.addEventListener('click', function (e) {
+        var t = e.target.closest ? e.target.closest('.theme-btn, .lang-btn') : null;
+        if (t) closeSettings(false);
+      }, true);
+      document.addEventListener('click', function (e) {
+        if (!settingsPanel.hidden && settingsWrap && !settingsWrap.contains(e.target)) {
+          /* A click inside a portaled theme/lang sheet is not inside
+             the panel, but the panel is already closed by then (see
+             the capture handler above), so this is a plain outside
+             click. */
+          if (!menusOpen()) closeSettings(false);
+        }
+      });
+      if (window.matchMedia) {
+        var mq2 = window.matchMedia(MOBILE_MQ);
+        var onMq2 = function () { if (!mq2.matches) closeSettings(false); };
+        if (mq2.addEventListener) mq2.addEventListener('change', onMq2);
+        else if (mq2.addListener) mq2.addListener(onMq2);
+      }
+    }
+
+    /* Escape (capture, so it runs before the theme/lang handlers): if a
+       theme/language menu is open, do nothing and let its own handler
+       close it; otherwise close whichever nav panel is open and return
+       focus to its trigger. */
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      if (menusOpen()) return;
+      if (dirPanel && !dirPanel.hidden) { closeDir(true); e.stopPropagation(); }
+      else if (settingsPanel && !settingsPanel.hidden) { closeSettings(true); e.stopPropagation(); }
+    }, true);
   })();
   </script>
 </body>
