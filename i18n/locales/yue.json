@@ -181,7 +181,7 @@
     },
     "mail": {
       "name": "mail.lelvai.com",
-      "desc": "Lyra 嘅電郵——hello@lelvai.com 等等。"
+      "desc": "Lyra 嘅電郵——<span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> 等等。"
     }
   }
 }
