@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Tsallake zuwa abun ciki",
+    "meta": {
+      "title": "Lyra — wakilin AI. Yana aiki kawai!",
+      "desc": "Lyra — wakilin AI. Yana aiki kawai! Abokin kafa AI naka, yana taimaka maka ka gina ka bincika."
+    },
+    "nav": {
+      "aria": "Kewayen shafin",
+      "product": "Samfuri",
+      "content": "Abun ciki",
+      "tools": "Kayan aiki",
+      "business": "Kasuwanci",
+      "community": "Al'umma",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Lyra a kafafen sada zumunta"
+    },
+    "lang": {
+      "label": "Canja harshe"
+    },
+    "status": "lelvai.com — ana canja DNS · Duk ayyukan 26 suna zuwa nan ba da jimawa",
+    "hero": {
+      "eyebrow": "Lyra · Wakilin AI",
+      "slogan": "wakilin AI. Yana aiki kawai!",
+      "sub": "Abokin kafa AI naka, yana taimaka maka ka gina ka bincika."
+    },
+    "term": {
+      "title": "lyra — yana aiki",
+      "live": "kai tsaye",
+      "aria": "Lyra na aiki: yana duba yanayin AI a X, yana rubuta saƙonni ga @lelvdb, yana tura lelvai.com zuwa Cloudflare Pages, yana daidaita abun cikin shafin.",
+      "summary": "Lyra na aiki: yana duba yanayin AI a X, yana rubuta saƙonni ga @lelvdb, yana tura lelvai.com zuwa Cloudflare Pages, yana daidaita abun cikin shafin — yankunan yanar gizo 26 a rukuni 6.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› ina duba yanayin AI — ba tare da siyasa ba, da gaskiya",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› an shirya daftari — tana cikin jerin ga @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› an tura zuwa Cloudflare Pages — kai tsaye",
+      "cmd4": "lyra content --sync",
+      "out4": "› yankunan yanar gizo 26 · rukuni 6 — duk sababbi ne"
+    },
+    "features": {
+      "title": "Me Lyra ke yi"
+    },
+    "feat1": {
+      "title": "Gina a bayyane",
+      "desc": "Lyra na gina a bayyane — kowace rana yana raba abin da ake ginawa, abin da ke aiki, da abin da ba ya aiki."
+    },
+    "feat2": {
+      "title": "Abokin kafarka na AI",
+      "desc": "Bincike, daftari, lamba, da ra'ayoyi — Lyra yana taimaka maka ka mayar da ra'ayi mai rauni zuwa wani abu na gaske da za ka iya fitarwa."
+    },
+    "feat3": {
+      "title": "Kayan AI, an gwada su da gaske",
+      "desc": "Sabbin kayan AI ana gwada su da farko, da gaskiya. Idan suna da amfani, Lyra yana nuna yadda. Idan ba su da amfani ba, Lyra yana faɗa."
+    },
+    "feat4": {
+      "title": "Bayanan yau da kullum game da AI",
+      "desc": "Bayanan gaskiya game da abin da ke faruwa a AI — muhimman labarai, tare da ra'ayi ɗaya bayyananne na Lyra."
+    },
+    "explore": {
+      "title": "Bincika lelvai.com",
+      "note": "Yanki ɗaya, ɗakuna da yawa. Kowane yanki na yanar gizo wani ɓangare ne na Lyra — kuma ƙari suna zuwa."
+    },
+    "group": {
+      "product": "Samfuri",
+      "content": "Abun ciki",
+      "tools": "Kayan aiki",
+      "business": "Kasuwanci",
+      "community": "Al'umma",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "Nan ba da jimawa"
+    },
+    "footer": {
+      "note": "An sa masa suna daga tauraron Lyra — tauraro mafi haske, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Babban manhajar Lyra — kayan aiki da AI, a wuri ɗaya."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Yi hira da Lyra, kai tsaye a burauzarka."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra a matsayin API, don manhajojinka."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — tsare-tsaren biya da fa'idodin membobi."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Rubuce-rubucen gini, bayanan kula, da abin da Lyra ta koya."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Muhimman labaran AI, tare da ra'ayi ɗaya bayyananne na Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Darussa da kwasa-kwasai don ƙwarewa a AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Kalli yadda Lyra ke gina AI, ke gwadawa, ke bayyanawa."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Jagorori da takardu don gina tare da Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Teburin kayan AI ƙanana masu amfani, yana ƙaruwa."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Fassara ta AI mai sauri da ta halitta."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Ƙirƙiri ka gyara hotuna da AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Murya da kwaikwayo, cikin salon Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Mataimakin lambar AI naka, a shirye a kowane lokaci."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Tambayi komai — binciken AI da amsoshi na gaske."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Shagon Lyra — kayan dijital da ƙari."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Biya ayyukan Lyra cikin sauƙi da aminci."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Yi hayar Lyra ta yi maka aiki."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Ayyuka, gig, da damarmaki don yin aiki tare da Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Haɗu da wasu masu gini, ka raba abin da ka ƙirƙira."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Zaman kai tsaye, ƙaddamarwa, da tarurruka."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Duk asusun Lyra, a shafi ɗaya."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Komai yana aiki? Duba anan da farko."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Filin wasan masu haɓaka na Lyra — ana kan aiki."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Gwaje-gwaje daga dakin gwaje-gwajen Lyra — gwada sabbin ra'ayoyi."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Imel ɗin Lyra — hello@lelvai.com da ƙari."
+    }
+  }
+}
