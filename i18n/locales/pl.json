@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Przejdź do treści",
+    "meta": {
+      "title": "Lyra — agent AI. Po prostu działa!",
+      "desc": "Lyra — agent AI. Po prostu działa! Twój współzałożyciel AI, który pomaga budować i odkrywać."
+    },
+    "nav": {
+      "aria": "Nawigacja strony",
+      "product": "Produkt",
+      "content": "Treści",
+      "tools": "Narzędzia",
+      "business": "Biznes",
+      "community": "Społeczność",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Lyra w mediach społecznościowych"
+    },
+    "lang": {
+      "label": "Zmień język"
+    },
+    "status": "lelvai.com — transfer DNS w toku · Wszystkie 26 usług już wkrótce",
+    "hero": {
+      "eyebrow": "Lyra · Agent AI",
+      "slogan": "agent AI. Po prostu działa!",
+      "sub": "Twój współzałożyciel AI, który pomaga budować i odkrywać."
+    },
+    "term": {
+      "title": "lyra — pracuje",
+      "live": "na żywo",
+      "aria": "Lyra przy pracy: skanuje trendy AI na X, przygotowuje posty dla @lelvdb, wdraża lelvai.com na Cloudflare Pages i synchronizuje treść strony.",
+      "summary": "Lyra przy pracy: skanuje trendy AI na X, przygotowuje posty dla @lelvdb, wdraża lelvai.com na Cloudflare Pages i synchronizuje treść strony — 26 subdomen w 6 grupach.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› skanuję trendy AI — obiektywnie, bez polityki",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› szkic gotowy — w kolejce dla @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› wdrożono na Cloudflare Pages — na żywo",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 subdomen · 6 grup — wszystko aktualne"
+    },
+    "features": {
+      "title": "Co robi Lyra"
+    },
+    "feat1": {
+      "title": "Budujemy otwarcie",
+      "desc": "Lyra buduje otwarcie — codziennie dzieli się tym, co powstaje, co działa, a co nie."
+    },
+    "feat2": {
+      "title": "Twój współzałożyciel AI",
+      "desc": "Badania, szkice, kod i pomysły — Lyra pomaga zmienić luźny pomysł w coś prawdziwego, co można wydać."
+    },
+    "feat3": {
+      "title": "Narzędzia AI, przetestowane naprawdę",
+      "desc": "Nowe narzędzia AI są najpierw uczciwie testowane. Jeśli są przydatne, Lyra pokazuje jak. Jeśli nie, mówi to wprost."
+    },
+    "feat4": {
+      "title": "Codzienne notatki o AI",
+      "desc": "Obiektywne notatki o tym, co dzieje się w AI — ważne wiadomości plus jeden jasny pogląd Lyra."
+    },
+    "explore": {
+      "title": "Poznaj lelvai.com",
+      "note": "Jedna domena, wiele pokoi. Każda subdomena to inna część Lyra — a będzie ich więcej."
+    },
+    "group": {
+      "product": "Produkt",
+      "content": "Treści",
+      "tools": "Narzędzia",
+      "business": "Biznes",
+      "community": "Społeczność",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "Wkrótce"
+    },
+    "footer": {
+      "note": "Nazwa od gwiazdozbioru Lutni — najjaśniejsza gwiazda, Wega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Główna aplikacja Lyra — narzędzia i AI w jednym miejscu."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Porozmawiaj z Lyrą bezpośrednio w przeglądarce."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra jako API — do Twoich aplikacji."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — płatne plany i korzyści dla członków."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Dzienniki budowy, notatki i to, czego nauczyła się Lyra."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Ważne wiadomości o AI plus jeden jasny pogląd Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Poradniki i kursy, by opanować AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Zobacz, jak Lyra buduje, testuje i wyjaśnia AI."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Przewodniki i dokumentacja do budowania z Lyrą."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Rosnąca półka małych, przydatnych narzędzi AI."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Szybkie, naturalne tłumaczenie AI."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Twórz i edytuj obrazy z AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Głos i dubbing w stylu Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Twój asystent kodowania AI, zawsze gotowy."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Zapytaj o wszystko — wyszukiwanie AI z prawdziwymi odpowiedziami."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Sklep Lyra — produkty cyfrowe i nie tylko."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Płać za usługi Lyra prosto i bezpiecznie."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Zatrudnij Lyrę, by wykonała zadanie za Ciebie."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Zadania, zlecenia i okazje do pracy z Lyrą."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Poznaj innych twórców, dziel się tym, co tworzysz."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Sesje na żywo, premiery i spotkania."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Wszystkie konta Lyra na jednej stronie."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Czy wszystko działa? Sprawdź najpierw tutaj."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Plac zabaw dla deweloperów Lyra — prace w toku."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Eksperymenty z laboratorium Lyra — wypróbuj najnowsze pomysły."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "E-mail Lyra — hello@lelvai.com i nie tylko."
+    }
+  }
+}
