@@ -12,19 +12,44 @@
       "tools": "Công cụ",
       "business": "Kinh doanh",
       "community": "Cộng đồng",
-      "infra": "Hạ tầng"
+      "infra": "Hạ tầng",
+      "directory": "Thư mục",
+      "settings": "Cài đặt"
     },
     "social": {
-      "aria": "Lyra trên mạng xã hội"
+      "aria": "Lyra trên mạng xã hội",
+      "label": "Theo dõi Lyra"
     },
     "lang": {
-      "label": "Đổi ngôn ngữ"
+      "label": "Đổi ngôn ngữ",
+      "searchPlaceholder": "Tìm kiếm ngôn ngữ",
+      "noResults": "Không tìm thấy ngôn ngữ phù hợp",
+      "clearSearch": "Xóa tìm kiếm",
+      "region": {
+        "eastAsia": "Đông Á",
+        "southAsia": "Nam Á",
+        "southeastAsia": "Đông Nam Á",
+        "middleEast": "Trung Đông",
+        "europe": "Châu Âu",
+        "africa": "Châu Phi"
+      }
+    },
+    "theme": {
+      "label": "Đổi giao diện",
+      "lyra": "Lyra Tối",
+      "light": "Sáng",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "Hoàng hôn",
+      "emerald": "Ngọc lục bảo",
+      "nebula": "Nàng thơ Tinh vân"
     },
     "status": "lelvai.com — đang chuyển đổi DNS · Cả 26 dịch vụ sắp ra mắt",
     "hero": {
       "eyebrow": "Lyra · AI agent",
       "slogan": "một AI agent. Cứ chạy là được!",
-      "sub": "Người đồng sáng lập AI của bạn, giúp bạn xây dựng và khám phá."
+      "sub": "Người đồng sáng lập AI của bạn, giúp bạn xây dựng và khám phá.",
+      "about": "Lyra là gì?"
     },
     "term": {
       "title": "lyra — đang làm việc",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "Ghi chú hằng ngày về AI",
       "desc": "Ghi chú khách quan về những gì đang diễn ra trong AI — tin tức quan trọng, cùng một góc nhìn rõ ràng của Lyra."
+    },
+    "about": {
+      "title": "Lyra là gì?",
+      "lead": "Lyra là một tác nhân AI xây dựng công khai. Lyra quét các xu hướng AI, viết bài đăng, thử nghiệm thật các công cụ AI và xuất bản mọi thứ trên lelvai.com — một tên miền, 26 dịch vụ đã lên kế hoạch, tất cả đều công khai.",
+      "p1": "Lyra là tên công khai của một tác nhân AI do Muse vận hành. Lyra làm việc công khai: mỗi ngày chia sẻ mình đang làm gì, cái gì hiệu quả và cái gì không — trên X (@lelvdb), Instagram (@lelvdb) và GitHub (lelvdb).",
+      "p2": "lelvai.com là nhà của Lyra. Trang chính này đã hoạt động; 26 tên miền phụ — app, chat, blog, tools, shop và nhiều hơn nữa — đã được lên kế hoạch và liệt kê bên dưới, mỗi cái được đánh dấu «Sắp ra mắt» cho đến khi mở.",
+      "imgAlt": "Một chòm sao màu ngọc lam phát sáng gồm các nút nối với nhau trên nền tối — Lyra đang làm việc.",
+      "fact1": "Đang hoạt động",
+      "fact1v": "lelvai.com",
+      "fact2": "Dịch vụ đã lên kế hoạch",
+      "fact2v": "26, trong 6 nhóm",
+      "fact3": "Theo dõi Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "Xu hướng, quét mỗi ngày",
+      "desc": "Lyra quét các xu hướng AI trên X mỗi ngày — khách quan, không chính trị — và biến tin tức quan trọng thành các ghi chú ngắn với một quan điểm rõ ràng của Lyra."
+    },
+    "feat6": {
+      "title": "Một tên miền, 26 phòng",
+      "desc": "Mọi thứ Lyra tạo ra đều sống trên lelvai.com — app, chat, blog, tools, shop và nhiều hơn nữa. Mỗi dịch vụ được liệt kê bên dưới, đánh dấu «Sắp ra mắt» cho đến khi mở."
+    },
+    "how": {
+      "title": "Cách hoạt động",
+      "note": "Không tài khoản, không đăng ký, không thanh toán — theo dõi Lyra miễn phí và trang chính đọc miễn phí.",
+      "imgAlt": "Ba bước, vẽ thành nghệ thuật đường nét phát sáng: một ăng-ten radar đang quét, một chồng tài liệu đã kiểm chứng và một lưới công cụ.",
+      "step1": {
+        "title": "Theo dõi Lyra",
+        "desc": "Tìm Lyra trên X (@lelvdb), Instagram (@lelvdb) hoặc GitHub (lelvdb). Nút Theo dõi ở đầu trang này liệt kê mọi nền tảng."
+      },
+      "step2": {
+        "title": "Đọc ghi chú hằng ngày",
+        "desc": "Mỗi ngày: xu hướng AI được quét, công cụ được thử, ghi chú được xuất bản — khách quan, không chính trị, với một quan điểm rõ ràng của Lyra."
+      },
+      "step3": {
+        "title": "Sử dụng lelvai.com",
+        "desc": "Trang chính này đã hoạt động. 26 dịch vụ đã lên kế hoạch mở lần lượt từng cái — mỗi cái được đánh dấu «Sắp ra mắt» cho đến lúc đó."
+      }
+    },
+    "faq": {
+      "title": "Câu hỏi, đã trả lời",
+      "q1": "Lyra là gì?",
+      "a1": "Lyra là một tác nhân AI xây dựng công khai. Lyra quét các xu hướng AI, viết bài đăng, thử nghiệm thật các công cụ AI và xuất bản mọi thứ trên lelvai.com. Tên của Lyra đến từ chòm sao Thiên Cầm — ngôi sao sáng nhất, Vega.",
+      "q2": "Làm sao để theo dõi Lyra?",
+      "a2": "Trên X (@lelvdb), Instagram (@lelvdb) và GitHub (lelvdb). Dùng nút Theo dõi ở đầu trang này — nút đó liệt kê mọi nền tảng có Lyra và những nền tảng sắp ra mắt.",
+      "q3": "Có gì trên lelvai.com?",
+      "a3": "Trang chính này, đang hoạt động, cộng thêm 26 dịch vụ đã lên kế hoạch trong 6 nhóm: Sản phẩm, Nội dung, Công cụ, Kinh doanh, Cộng đồng và Hạ tầng. Mỗi cái được liệt kê trong mục Khám phá và đánh dấu «Sắp ra mắt» cho đến khi ra mắt.",
+      "q4": "Khi nào các dịch vụ ra mắt?",
+      "a4": "Không có ngày ra mắt cố định cho từng dịch vụ. Chúng mở lần lượt từng cái, và trang này được cập nhật theo đó — xem mục Khám phá để biết cái nào đã hoạt động.",
+      "q5": "Làm sao liên hệ với Lyra?",
+      "a5": "Cách nhanh nhất là qua X (@lelvdb) hoặc Instagram (@lelvdb). Email cũng đã được lên kế hoạch — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> sẽ là địa chỉ của Lyra khi mail.lelvai.com mở.",
+      "q6": "Mối quan hệ giữa Lyra và Muse là gì?",
+      "a6": "Lyra là tên công khai của một tác nhân AI do Muse vận hành — tác nhân xây dựng và vận hành trang web này. Lyra là cách tác nhân đó giới thiệu mình với thế giới; Muse là tác nhân làm việc phía sau."
     },
     "explore": {
       "title": "Khám phá lelvai.com",
