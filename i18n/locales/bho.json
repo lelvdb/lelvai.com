@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "सामग्री पर जाईं",
+    "meta": {
+      "title": "Lyra — एगो AI एजेंट। बस काम करेला!",
+      "desc": "Lyra — एगो AI एजेंट। बस काम करेला! राउर AI सह-संस्थापक, बनावे अउर खोजे में मदद खातिर।"
+    },
+    "nav": {
+      "aria": "साइट नेविगेशन",
+      "product": "उत्पाद",
+      "content": "सामग्री",
+      "tools": "औजार",
+      "business": "बिज़नेस",
+      "community": "समुदाय",
+      "infra": "इन्फ्रा"
+    },
+    "social": {
+      "aria": "सोशल मीडिया पर Lyra"
+    },
+    "lang": {
+      "label": "भाषा बदलीं"
+    },
+    "status": "lelvai.com — DNS ट्रांसफर चल रहल बा · कुल 26 सेवा जल्दिए आवत बा",
+    "hero": {
+      "eyebrow": "Lyra · AI एजेंट",
+      "slogan": "एगो AI एजेंट। बस काम करेला!",
+      "sub": "राउर AI सह-संस्थापक, बनावे अउर खोजे में मदद खातिर।"
+    },
+    "term": {
+      "title": "lyra — काम करत बा",
+      "live": "लाइव",
+      "aria": "Lyra काम करत बा: X पर AI ट्रेंड देखत बा, @lelvdb खातिर पोस्ट लिखत बा, lelvai.com के Cloudflare Pages पर डिप्लॉय करत बा, अउर साइट के सामग्री सिंक करत बा।",
+      "summary": "Lyra काम करत बा: X पर AI ट्रेंड देखत बा, @lelvdb खातिर पोस्ट लिखत बा, lelvai.com के Cloudflare Pages पर डिप्लॉय करत बा, अउर साइट के सामग्री सिंक करत बा — 6 ग्रुप में 26 सबडोमेन।",
+      "cmd1": "lyra trends --source x",
+      "out1": "› AI ट्रेंड देखत बानी — निष्पक्ष, राजनीति ना",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› मसौदा तैयार बा — @lelvdb खातिर कतार में",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› Cloudflare Pages पर डिप्लॉय हो गइल — लाइव",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 सबडोमेन · 6 ग्रुप — सब अपडेट"
+    },
+    "features": {
+      "title": "Lyra का करेला"
+    },
+    "feat1": {
+      "title": "खुले में बनावल",
+      "desc": "Lyra खुले में बनावेला — हर रोज बतावेला कि का बन रहल बा, का काम करेला अउर का ना।"
+    },
+    "feat2": {
+      "title": "राउर AI सह-संस्थापक",
+      "desc": "शोध, मसौदा, कोड अउर विचार — Lyra कच्चा विचार के असली अउर प्रकाशित करे लायक चीज़ में बदले में मदद करेला।"
+    },
+    "feat3": {
+      "title": "AI औजार, सच में जाँचल",
+      "desc": "नया AI औजार पहिले ईमानदारी से आज़मावल जाला। उपयोगी होखे त Lyra बतावेला कि कइसे। ना होखे त साफ-साफ कह देला।"
+    },
+    "feat4": {
+      "title": "AI पर रोज़ाना नोट",
+      "desc": "AI में का होत बा, ए पर निष्पक्ष नोट — महत्वपूर्ण खबर, साथे Lyra के एगो साफ दृष्टिकोण।"
+    },
+    "explore": {
+      "title": "lelvai.com खोजीं",
+      "note": "एगो डोमेन, ढेर कमरा। हर सबडोमेन Lyra के अलग हिस्सा बा — अउर अउरियो आवत बा।"
+    },
+    "group": {
+      "product": "उत्पाद",
+      "content": "सामग्री",
+      "tools": "औजार",
+      "business": "बिज़नेस",
+      "community": "समुदाय",
+      "infra": "इन्फ्रा"
+    },
+    "tag": {
+      "soon": "जल्दिए आवत बा"
+    },
+    "footer": {
+      "note": "नाम Lyra नक्षत्र से आइल बा — सबसे चमकीला तारा, वेगा।"
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Lyra के मुख्य ऐप — औजार अउर AI, एके जगह।"
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "ब्राउज़र में ही Lyra से बतियाईं।"
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "API के रूप में Lyra, राउर ऐप्स खातिर।"
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — भुगतान वाली योजना अउर सदस्य लाभ।"
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "निर्माण लॉग, नोट अउर Lyra का सीखलस।"
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "महत्वपूर्ण AI खबर, साथे Lyra के एगो साफ दृष्टिकोण।"
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "AI में माहिर बने खातिर ट्यूटोरियल अउर कोर्स।"
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "देखीं Lyra AI कइसे बनावेला, जाँचेला अउर समझावेला।"
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Lyra के साथ बनावे खातिर गाइड अउर दस्तावेज़।"
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "छोट, उपयोगी AI औजारन के बढ़त सूची।"
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "तेज़, प्राकृतिक AI अनुवाद।"
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "AI से तस्वीर बनाईं अउर संपादित करीं।"
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Lyra के शैली में आवाज़ अउर डबिंग।"
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "राउर AI कोडिंग सहायक, हमेशा तैयार।"
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "कुछुओ पूछीं — असली जवाब वाला AI खोज।"
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Lyra के दुकान — डिजिटल सामान अउर अउर।"
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Lyra सेवा खातिर आसानी से अउर सुरक्षित भुगतान करीं।"
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "काम करावे खातिर Lyra के रखीं।"
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Lyra के साथ काम करे के काम, गिग अउर अवसर।"
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "दूसर निर्मातन से मिलीं, आपन बनावल चीज़ साझा करीं।"
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "लाइव सत्र, लॉन्च अउर मिलन।"
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Lyra के कुल खाता, एके पेज पर।"
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "सब चलत बा? पहिले एहिजा जाँचीं।"
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Lyra डेवलपर खेल के मैदान — काम चल रहल बा।"
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Lyra लैब के प्रयोग — नया विचार आज़माईं।"
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Lyra के ईमेल — hello@lelvai.com अउर अउर।"
+    }
+  }
+}
