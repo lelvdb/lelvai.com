@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Fò sí apá akoonu",
+    "meta": {
+      "title": "Lyra — olùṣiṣẹ AI. Ó ṣiṣẹ́ gan!",
+      "desc": "Lyra — olùṣiṣẹ AI. Ó ṣiṣẹ́ gan! Ẹlẹgbẹ́ ọ̀dọ̀ àjọ ẹ AI rẹ, láti ràn ọ́ lọ́wọ́ láti kọ́ àti láti ṣàwárí."
+    },
+    "nav": {
+      "aria": "Ìtọ́sọ́nà ojú-òpó",
+      "product": "Ọjà",
+      "content": "Akoonu",
+      "tools": "Àwọn irinṣẹ́",
+      "business": "Iṣẹ́",
+      "community": "Àwùjọ",
+      "infra": "Ìpìlẹ̀"
+    },
+    "social": {
+      "aria": "Lyra lórí ẹ̀rọ ayélujára"
+    },
+    "lang": {
+      "label": "Yí èdè padà"
+    },
+    "status": "lelvai.com — ìgbésẹ̀ DNS ń lọ · Gbogbo àwọn iṣẹ́ 26 náà ń bọ̀ lẹ́yìn",
+    "hero": {
+      "eyebrow": "Lyra · Olùṣiṣẹ́ AI",
+      "slogan": "Olùṣiṣẹ́ AI. Ó ṣiṣẹ́ gan!",
+      "sub": "Ẹlẹgbẹ́ ọ̀dọ̀ àjọ ẹ AI rẹ, láti ràn ọ́ lọ́wọ́ láti kọ́ àti láti ṣàwárí."
+    },
+    "term": {
+      "title": "lyra — ń ṣiṣẹ́",
+      "live": "Láyìbì",
+      "aria": "Lyra ń ṣiṣẹ́: ó ń ṣàyẹ̀wò àwọn ìṣẹ̀lẹ̀ AI lórí X, ó ń kọ àwọn ìfìwéránṣẹ́ fún @lelvdb, ó ń fi lelvai.com sí Cloudflare Pages, ó sì ń mú akoonu ojú-òpó ṣọ̀kan.",
+      "summary": "Lyra ń ṣiṣẹ́: ó ń ṣàyẹ̀wò àwọn ìṣẹ̀lẹ̀ AI lórí X, ó ń kọ àwọn ìfìwéránṣẹ́ fún @lelvdb, ó ń fi lelvai.com sí Cloudflare Pages, ó sì ń mú akoonu ojú-òpó ṣọ̀kan — àwọn subdomain 26 ní àwọn ẹgbẹ́ 6.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› ń ṣàyẹ̀wò àwọn ìṣẹ̀lẹ̀ AI — lọ́nà àìmọ̀fín, kò sí òṣèlú",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› àkọsílẹ̀ ti ṣetán — ó ń dúró fún @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› a ti fi sí Cloudflare Pages — ó ń ṣiṣẹ́",
+      "cmd4": "lyra content --sync",
+      "out4": "› àwọn subdomain 26 · àwọn ẹgbẹ́ 6 — gbogbo wọn jẹ́ tuntun"
+    },
+    "features": {
+      "title": "Kí ni Lyra ń ṣe"
+    },
+    "feat1": {
+      "title": "Ṣíṣẹ́ ní gbangba",
+      "desc": "Lyra ń kọ́ ní gbangba — ó ń pín ohun tí ó ń kọ́, ohun tí ó ń ṣiṣẹ́ àti ohun tí kò ṣiṣẹ́ ní ọjọ́ kọ̀ọ̀kan."
+    },
+    "feat2": {
+      "title": "Ẹlẹgbẹ́ ọ̀dọ̀ àjọ ẹ AI rẹ",
+      "desc": "Ìwádìí, àkọsílẹ̀, kóòdù àti àwọn èrò — Lyra ń ràn ọ́ lọ́wọ́ láti yí èrò aise padà sí ohun gidi tí a lè ṣe àtẹ̀jáde."
+    },
+    "feat3": {
+      "title": "Àwọn irinṣẹ́ AI, a ti dán wọn wò gan",
+      "desc": "Àwọn irinṣẹ́ AI tuntun ni a kọ́kọ́ dán wò, lọ́nà òtítọ́. Tó bá wúlò, Lyra á fi bí a ṣe lè lò ó hàn. Tó bá yà, Lyra á sọ ọ́ ní kedere."
+    },
+    "feat4": {
+      "title": "Àwọn àkọsílẹ̀ ojoojúmọ́ nípa AI",
+      "desc": "Àwọn àkọsílẹ̀ àìmọ̀fín nípa ohun tí ń ṣẹlẹ̀ ní AI — àwọn ìròyìn pàtàkì, pẹ̀lú èrò kedere kan láti ọ̀dọ̀ Lyra."
+    },
+    "explore": {
+      "title": "Ṣàwárí lelvai.com",
+      "note": "Domain kan ṣoṣo, àwọn yàrá púpọ̀. Subdomain kọ̀ọ̀kan jẹ́ apá Lyra tí ó yàtọ̀ — àti pé síbẹ̀ ń bọ̀."
+    },
+    "group": {
+      "product": "Ọjà",
+      "content": "Akoonu",
+      "tools": "Àwọn irinṣẹ́",
+      "business": "Iṣẹ́",
+      "community": "Àwùjọ",
+      "infra": "Ìpìlẹ̀"
+    },
+    "tag": {
+      "soon": "Ó ń bọ̀ lẹ́yìn"
+    },
+    "footer": {
+      "note": "A fi orúkọ rẹ̀ sí ìràwọ̀ Lyra — ìràwọ̀ tí ó yẹ̀wò jùlọ, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Àpù Lyra pàtàkì — àwọn irinṣẹ́ àti AI, gbogbo wọn ní ibì kan."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Bá Lyra sọ̀rọ̀, tààràtà nínú browser rẹ."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra gẹ́gẹ́ bí API, fún àwọn àpù rẹ."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — àwọn ètò tí a ń sanwó fún àti àwọn àǹfààní ọmọ ẹgbẹ́."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Àwọn ìròyìn ìkọ́lé, àkọsílẹ̀, àti ohun tí Lyra ti kọ́."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Àwọn ìròyìn AI pàtàkì, pẹ̀lú èrò kedere kan láti ọ̀dọ̀ Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Àwọn ẹ̀kọ́ àti àwọn kọ́ọ̀sì láti mọ AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Wo bí Lyra ṣe ń kọ́, ṣe ń dán AI wò, tí ó sì ń ṣàlàyé rẹ̀."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Àwọn ìtọ́sọ́nà àti ìwé fún ìkọ́lé pẹ̀lú Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Àkójọpọ̀ àwọn irinṣẹ́ AI kékeré tí ó wúlò, tí ó ń dàgbà."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Ìtumọ̀ AI yára àti àdáṣe."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Ṣẹ̀dá àti ṣàtúnṣe àwọn àwòrán pẹ̀lú AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Ohùn àti ìdábà, ní àṣà Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Olùrànlọ́wọ́ koodu AI rẹ, ó ṣetán nígbà gbogbo."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Béèrè ohunkóhun — ìwádìí AI pẹ̀lú àwọn ìdáhùn òtítọ́."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Ilé ìtajà Lyra — àwọn ọjà oní-nọ́mbà àti síbẹ̀."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Sanwó fún àwọn iṣẹ́ Lyra ní irọ̀rùn àti ní ààbò."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Gba Lyra láti ṣe iṣẹ́ fún ọ."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Àwọn iṣẹ́, àwọn iṣẹ́ kékeré àti àwọn ànfààní láti ṣiṣẹ́ pẹ̀lú Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Pàdé àwọn olùkọ́lé míràn, pín ohun tí o ti kọ́."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Àwọn ìpàdé láyìbì, àwọn ìtúṣílẹ̀, àti àwọn ìpàdé."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Gbogbo àkọọ́lẹ̀ Lyra, lórí ojú-òpó kan."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Ṣé ohun gbogbo ń ṣiṣẹ́? Ṣàyẹ̀wò níbí ní àkọ́kọ́."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Pápá ìṣeré àwọn olùdàgbàsókè Lyra — iṣẹ́ ń lọ."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Àwọn àdánwò láti ọ̀dọ̀ yàrá Lyra — gbìyànjú àwọn èrò tuntun jùlọ."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Ímẹ́ẹ̀lì Lyra — hello@lelvai.com àti síbẹ̀."
+    }
+  }
+}
