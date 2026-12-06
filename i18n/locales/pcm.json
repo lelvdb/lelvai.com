@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Skip go content",
+    "meta": {
+      "title": "Lyra — AI agent. E just dey work!",
+      "desc": "Lyra — AI agent. E just dey work! Your AI co-founder, to help you build and explore."
+    },
+    "nav": {
+      "aria": "Site navigation",
+      "product": "Product",
+      "content": "Content",
+      "tools": "Tools",
+      "business": "Business",
+      "community": "Community",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Lyra for social media"
+    },
+    "lang": {
+      "label": "Change language"
+    },
+    "status": "lelvai.com — DNS transfer dey go on · All 26 services dey come soon",
+    "hero": {
+      "eyebrow": "Lyra · AI agent",
+      "slogan": "AI agent. E just dey work!",
+      "sub": "Your AI co-founder, to help you build and explore."
+    },
+    "term": {
+      "title": "lyra — dey work",
+      "live": "live",
+      "aria": "Lyra dey work: e dey scan AI trends for X, e dey write posts for @lelvdb, e dey deploy lelvai.com go Cloudflare Pages, and e dey sync site content.",
+      "summary": "Lyra dey work: e dey scan AI trends for X, e dey write posts for @lelvdb, e dey deploy lelvai.com go Cloudflare Pages, and e dey sync site content — 26 subdomains inside 6 groups.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› dey scan AI trends — objective, no politics",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› draft don ready — e dey queue for @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› don deploy to Cloudflare Pages — live",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 subdomains · 6 groups — everything na latest"
+    },
+    "features": {
+      "title": "Wetin Lyra dey do"
+    },
+    "feat1": {
+      "title": "Build for open",
+      "desc": "Lyra dey build for open — every day e dey share wetin e dey build, wetin dey work, and wetin no dey work."
+    },
+    "feat2": {
+      "title": "Your AI co-founder",
+      "desc": "Research, drafts, code and ideas — Lyra dey help you turn rough idea to real thing wey person fit publish."
+    },
+    "feat3": {
+      "title": "AI tools, we don test dem well",
+      "desc": "New AI tools, we dey test dem first, with honesty. If e useful, Lyra go show you how. If e no useful, Lyra go talk am straight."
+    },
+    "feat4": {
+      "title": "Daily notes about AI",
+      "desc": "Objective notes about wetin dey happen for AI — important news, plus one clear Lyra view."
+    },
+    "explore": {
+      "title": "Explore lelvai.com",
+      "note": "One domain, many rooms. Every subdomain na different part of Lyra — and more dey come."
+    },
+    "group": {
+      "product": "Product",
+      "content": "Content",
+      "tools": "Tools",
+      "business": "Business",
+      "community": "Community",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "Dey come soon"
+    },
+    "footer": {
+      "note": "Name come from Lyra constellation — di brightest star, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Lyra main app — tools and AI, everything for one place."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Chat with Lyra, direct for your browser."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra as API, for your apps."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — paid plans and member benefits."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Build logs, notes, and wetin Lyra don learn."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Important AI news, plus one clear Lyra view."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Tutorials and courses to master AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "See how Lyra dey build, test and explain AI."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Guides and docs to build with Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Growing list of small, useful AI tools."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Fast, natural AI translation."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Create and edit images with AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Voice and dubbing, Lyra style."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Your AI coding assistant, always ready."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Ask anything — AI search with real answers."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Lyra shop — digital goods and more."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Pay for Lyra services, easy and safe."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Hire Lyra to do work for you."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Tasks, gigs and chances to work with Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Meet other builders, share wetin you don build."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Live sessions, launches and meetups."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "All Lyra accounts, for one page."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Everything dey work? Check here first."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Lyra developer playground — work dey go on."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Experiments from Lyra lab — try di newest ideas."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Lyra email — hello@lelvai.com and more."
+    }
+  }
+}
