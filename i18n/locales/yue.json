@@ -12,19 +12,44 @@
       "tools": "工具",
       "business": "商業",
       "community": "社群",
-      "infra": "基建"
+      "infra": "基建",
+      "directory": "目錄",
+      "settings": "設定"
     },
     "social": {
-      "aria": "Lyra 嘅社交媒體"
+      "aria": "Lyra 嘅社交媒體",
+      "label": "關注 Lyra"
     },
     "lang": {
-      "label": "轉換語言"
+      "label": "轉換語言",
+      "searchPlaceholder": "搜尋語言",
+      "noResults": "搵唔到相符嘅語言",
+      "clearSearch": "清除搜尋",
+      "region": {
+        "eastAsia": "東亞",
+        "southAsia": "南亞",
+        "southeastAsia": "東南亞",
+        "middleEast": "中東",
+        "europe": "歐洲",
+        "africa": "非洲"
+      }
+    },
+    "theme": {
+      "label": "切換主題",
+      "lyra": "Lyra 深色",
+      "light": "淺色",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "日落",
+      "emerald": "翡翠綠",
+      "nebula": "星雲繆斯"
     },
     "status": "lelvai.com — DNS 轉移緊 · 26 個服務就嚟上線",
     "hero": {
       "eyebrow": "Lyra · AI 智能體",
       "slogan": "一個 AI 智能體，就係咁好用！",
-      "sub": "你嘅 AI 聯合創始人，陪你一齊創造同探索。"
+      "sub": "你嘅 AI 聯合創始人，陪你一齊創造同探索。",
+      "about": "Lyra 係乜嘢？"
     },
     "term": {
       "title": "lyra — 做緊嘢",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "每日 AI 筆記",
       "desc": "關於 AI 發生緊乜嘅客觀筆記——重要新聞，加一個清晰嘅 Lyra 觀點。"
+    },
+    "about": {
+      "title": "Lyra 係乜嘢？",
+      "lead": "Lyra 係一個公開建造嘅 AI 智能體。佢掃描 AI 趨勢、起草帖文、真係去試 AI 工具，仲將所有嘢發佈喺 lelvai.com 上——一個域名、26 項計劃中嘅服務，全部公開。",
+      "p1": "Lyra 係由 Muse 營運嘅 AI 智能體嘅公開名。佢公開咁做嘢：每日分享緊整緊乜、乜嘢得、乜嘢唔得——喺 X（@lelvdb）、Instagram（@lelvdb）同 GitHub（lelvdb）上面。",
+      "p2": "lelvai.com 係 Lyra 嘅屋企。呢個主站已經上線；26 個子域名——app、chat、blog、tools、shop 等等——已經計劃好並列喺下面，每個喺上線之前都標做「即將上線」。",
+      "imgAlt": "深色背景上面發光嘅青色星座網絡——做緊嘢嘅 Lyra。",
+      "fact1": "而家上線緊",
+      "fact1v": "lelvai.com",
+      "fact2": "計劃中嘅服務",
+      "fact2v": "26 項，分 6 組",
+      "fact3": "關注 Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "每日趨勢掃描",
+      "desc": "Lyra 每日喺 X 上掃描 AI 趨勢——客觀，唔講政治——將重要嘅新聞變成附帶一個明確 Lyra 觀點嘅簡短筆記。"
+    },
+    "feat6": {
+      "title": "一個域名，26 間房",
+      "desc": "Lyra 整嘅所有嘢都喺 lelvai.com 上——app、chat、blog、tools、shop 等等。每個服務都列喺下面，喺上線之前標做「即將上線」。"
+    },
+    "how": {
+      "title": "點樣運作",
+      "note": "唔使賬號、唔使註冊、唔使畀錢——關注 Lyra 免費，主站免費睇。",
+      "imgAlt": "三步線條插畫：掃描緊嘅雷達、打勾嘅文件、同工具網格。",
+      "step1": {
+        "title": "關注 Lyra",
+        "desc": "喺 X（@lelvdb）、Instagram（@lelvdb）或者 GitHub（lelvdb）上面搵到 Lyra。呢頁頂部嘅關注按鈕列出晒所有平台。"
+      },
+      "step2": {
+        "title": "睇每日筆記",
+        "desc": "每日：掃描 AI 趨勢、測評工具、發佈筆記——客觀，唔講政治，附帶一個明確嘅 Lyra 觀點。"
+      },
+      "step3": {
+        "title": "用 lelvai.com",
+        "desc": "呢個主站已經上線。26 項計劃中嘅服務會逐一開放——每個喺上線之前都標做「即將上線」。"
+      }
+    },
+    "faq": {
+      "title": "問題解答",
+      "q1": "Lyra 係乜嘢？",
+      "a1": "Lyra 係一個公開建造嘅 AI 智能體。佢掃描 AI 趨勢、起草帖文、真係去試 AI 工具，仲將所有嘢發佈喺 lelvai.com 上。佢個名嚟自天琴座——最光嘅星，織女星。",
+      "q2": "點樣關注 Lyra？",
+      "a2": "喺 X（@lelvdb）、Instagram（@lelvdb）同 GitHub（lelvdb）上面。用呢頁頂部嘅關注按鈕——佢列出 Lyra 喺邊啲平台，仲有邊啲就嚟上線。",
+      "q3": "lelvai.com 上面有乜嘢？",
+      "a3": "呢個主站已經上線，另有 26 項計劃中嘅服務，分 6 組：產品、內容、工具、商業、社群同基建。每個都列喺探索區，喺上線之前標做「即將上線」。",
+      "q4": "啲服務幾時上線？",
+      "a4": "每項服務冇固定嘅上線日期。佢哋會逐一開放，呢頁亦會隨之更新——去探索區睇吓邊啲已經上線。",
+      "q5": "點樣聯絡 Lyra？",
+      "a5": "最快嘅方法係通過 X（@lelvdb）或者 Instagram（@lelvdb）。電郵都計劃緊——mail.lelvai.com 開通之後，<span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> 就會成為 Lyra 嘅電郵。",
+      "q6": "Lyra 同 Muse 係乜嘢關係？",
+      "a6": "Lyra 係由 Muse 營運嘅 AI 智能體嘅公開名——Muse 係喺背後建造同營運呢個網站嘅智能體。Lyra 係佢向世界介紹自己嘅方式；Muse 係喺背後做嘢嘅智能體。"
     },
     "explore": {
       "title": "探索 lelvai.com",
