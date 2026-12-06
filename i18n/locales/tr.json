@@ -181,7 +181,7 @@
     },
     "mail": {
       "name": "mail.lelvai.com",
-      "desc": "Lyra'nın e-postası — hello@lelvai.com ve daha fazlası."
+      "desc": "Lyra'nın e-postası — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> ve daha fazlası."
     }
   }
 }
