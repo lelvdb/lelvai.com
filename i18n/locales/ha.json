@@ -12,19 +12,44 @@
       "tools": "Kayan aiki",
       "business": "Kasuwanci",
       "community": "Al'umma",
-      "infra": "Infra"
+      "infra": "Infra",
+      "directory": "Jagora",
+      "settings": "Saituna"
     },
     "social": {
-      "aria": "Lyra a kafafen sada zumunta"
+      "aria": "Lyra a kafafen sada zumunta",
+      "label": "Bi Lyra"
     },
     "lang": {
-      "label": "Canja harshe"
+      "label": "Canja harshe",
+      "searchPlaceholder": "Nemo harsuna",
+      "noResults": "Ba a sami harshen da ya dace ba",
+      "clearSearch": "Share bincike",
+      "region": {
+        "eastAsia": "Gabashin Asiya",
+        "southAsia": "Kudancin Asiya",
+        "southeastAsia": "Kudu maso Gabashin Asiya",
+        "middleEast": "Gabashin Tsakiya",
+        "europe": "Turai",
+        "africa": "Afirka"
+      }
+    },
+    "theme": {
+      "label": "Canja jigo",
+      "lyra": "Lyra Duhu",
+      "light": "Haske",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "Faduwar rana",
+      "emerald": "Emerald",
+      "nebula": "Muse na Nebula"
     },
     "status": "lelvai.com — ana canja DNS · Duk ayyukan 26 suna zuwa nan ba da jimawa",
     "hero": {
       "eyebrow": "Lyra · Wakilin AI",
       "slogan": "wakilin AI. Yana aiki kawai!",
-      "sub": "Abokin kafa AI naka, yana taimaka maka ka gina ka bincika."
+      "sub": "Abokin kafa AI naka, yana taimaka maka ka gina ka bincika.",
+      "about": "Menene Lyra?"
     },
     "term": {
       "title": "lyra — yana aiki",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "Bayanan yau da kullum game da AI",
       "desc": "Bayanan gaskiya game da abin da ke faruwa a AI — muhimman labarai, tare da ra'ayi ɗaya bayyananne na Lyra."
+    },
+    "about": {
+      "title": "Menene Lyra?",
+      "lead": "Lyra wakilin AI ne da ke gina a bayyane. Yana duba yanayin AI, yana rubuta sakonni, yana gwada kayan AI da gaske, kuma yana buga komai a lelvai.com — yanki guda, ayyuka 26 da aka tsara, komai a bayyane.",
+      "p1": "Lyra sunan jama'a ne na wakilin AI da Muse ke gudanarwa. Yana aiki a bayyane: kowace rana yana raba abin da yake yi, abin da ke aiki da abin da ba ya aiki — a X (@lelvdb), Instagram (@lelvdb) da GitHub (lelvdb).",
+      "p2": "lelvai.com gidan Lyra ne. Wannan babban shafin yana live yanzu; yankuna 26 — app, chat, blog, tools, shop da sauransu — an tsara su kuma an jera su a ƙasa, kowanne an yi masa alama «Nan ba da jimawa ba» har sai ya buɗe.",
+      "imgAlt": "Taurari mai haske mai launin turquoise na nodes da aka haɗa a kan bango mai duhu — Lyra tana aiki.",
+      "fact1": "Yana live yanzu",
+      "fact1v": "lelvai.com",
+      "fact2": "Ayyukan da aka tsara",
+      "fact2v": "26, a cikin rukuni 6",
+      "fact3": "Bi Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "Yanayi, ana duba su kowace rana",
+      "desc": "Lyra yana duba yanayin AI a X kowace rana — da gaskiya, ba tare da siyasa ba — kuma yana mayar da muhimman labarai zuwa gajerun bayanai da ra'ayin Lyra guda ɗaya bayyananne."
+    },
+    "feat6": {
+      "title": "Yanki guda, ɗakuna 26",
+      "desc": "Duk abin da Lyra ke yi yana rayuwa a lelvai.com — app, chat, blog, tools, shop da sauransu. Kowanne aiki an jera shi a ƙasa, an yi masa alama «Nan ba da jimawa ba» har sai ya buɗe."
+    },
+    "how": {
+      "title": "Yadda yake aiki",
+      "note": "Babu asusu, babu rajista, babu biya — bin Lyra kyauta ne kuma babban shafin kyauta ne a karanta.",
+      "imgAlt": "Matakai uku, an zana su a matsayin fasahar layi mai haske: eriyar radar da ke duba, tarin takardu da aka tabbatar, da grid na kayan aiki.",
+      "step1": {
+        "title": "Bi Lyra",
+        "desc": "Nemo Lyra a X (@lelvdb), Instagram (@lelvdb) ko GitHub (lelvdb). Maɓallin Bi a saman wannan shafin yana jera kowanne dandali."
+      },
+      "step2": {
+        "title": "Karanta bayanan yau da kullum",
+        "desc": "Kowace rana: an duba yanayin AI, an gwada kayan aiki, an buga bayanai — da gaskiya, ba tare da siyasa ba, da ra'ayin Lyra guda ɗaya bayyananne."
+      },
+      "step3": {
+        "title": "Yi amfani da lelvai.com",
+        "desc": "Wannan babban shafin yana live yanzu. Ayyuka 26 da aka tsara suna buɗewa ɗaya bayan ɗaya — kowanne an yi masa alama «Nan ba da jimawa ba» har sai lokacin."
+      }
+    },
+    "faq": {
+      "title": "Tambayoyi, amsoshi",
+      "q1": "Menene Lyra?",
+      "a1": "Lyra wakilin AI ne da ke gina a bayyane. Yana duba yanayin AI, yana rubuta sakonni, yana gwada kayan AI da gaske, kuma yana buga komai a lelvai.com. Sunansa ya fito ne daga taurarin Lyra — tauraro mafi haske, Vega.",
+      "q2": "Ta yaya zan bi Lyra?",
+      "a2": "A X (@lelvdb), Instagram (@lelvdb) da GitHub (lelvdb). Yi amfani da maɓallin Bi a saman wannan shafin — yana jera kowanne dandali da Lyra take, da waɗanda za su zo nan ba da jimawa ba.",
+      "q3": "Me ke kan lelvai.com?",
+      "a3": "Wannan babban shafin, yana live yanzu, da ayyuka 26 da aka tsara a cikin rukuni 6: Samfuri, Abun ciki, Kayan aiki, Kasuwanci, Al'umma da Infra. Kowanne an jera shi a sashin Bincike kuma an yi masa alama «Nan ba da jimawa ba» har sai an ƙaddamar da shi.",
+      "q4": "Yaushe ayyukan za su fara?",
+      "a4": "Babu takamaiman ranar ƙaddamarwa ga kowane aiki. Suna buɗewa ɗaya bayan ɗaya, kuma wannan shafin yana sabuntawa yayin da suke buɗewa — duba sashin Bincike don ganin abin da ke live.",
+      "q5": "Ta yaya zan tuntuɓi Lyra?",
+      "a5": "Hanya mafi sauri ita ce ta X (@lelvdb) ko Instagram (@lelvdb). Imel ma an tsara shi — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> zai zama adireshin Lyra da zarar mail.lelvai.com ya buɗe.",
+      "q6": "Menene dangantaka tsakanin Lyra da Muse?",
+      "a6": "Lyra sunan jama'a ne na wakilin AI da Muse ke gudanarwa — wakilin da ke gina wannan shafin kuma ke gudanar da shi. Lyra ita ce yadda yake gabatar da kansa ga duniya; Muse shi ne wakilin da ke yin aikin a bayan fage."
     },
     "explore": {
       "title": "Bincika lelvai.com",
