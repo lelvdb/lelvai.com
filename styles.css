@@ -132,7 +132,12 @@ body {
   font-size: 16px;
   line-height: 1.6;
   min-height: 100vh;
-  overflow-x: hidden;
+  /* overflow-x: clip (not hidden): hidden forces overflow-y to compute
+     to auto, which makes <body> a scroll container and breaks the
+     sticky .topbar — it scrolled away with the page instead of sticking.
+     clip hides horizontal overflow the same way visually, without
+     creating a scroll container, so sticky keeps working. */
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -250,7 +255,108 @@ a { color: inherit; }
   display: flex;
   align-items: center;
   gap: 20px;
+  transition: height 0.25s ease;
 }
+
+/* Compact topbar once the reader is in the body: one single switch,
+   then it stays put. The bar is NEVER hidden on scroll — it only gets
+   shorter (56px -> 52px) and keeps all six sections reachable. */
+.topbar--compact .nav { height: 52px; }
+.topbar--compact .brand img { width: 26px; height: 26px; }
+
+/* Current section: text + underline, not colour alone. Synced with
+   aria-current="location" by the nav script (desktop links and the
+   mobile directory panel share this rule). */
+.nav-links a[aria-current="location"],
+.nav-dir-panel a[aria-current="location"] {
+  color: var(--accent-bright);
+  font-weight: 600;
+  box-shadow: inset 0 -2px 0 var(--accent);
+  background: transparent;
+}
+
+/* ---------- Mobile directory + settings (desktop: hidden) ---------- */
+/* Shown only at <=560px (see the media query below). The panels are
+   absolutely positioned against .topbar (nearest positioned ancestor),
+   so they drop below the bar at full width without needing a portal. */
+.nav-dir, .nav-settings { display: none; }
+.nav-dir-btn { min-width: 0; }
+.nav-dir-btn .nav-dir-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nav-dir-panel, .nav-settings-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 14px;
+  right: 14px;
+  max-height: min(70vh, 420px);
+  max-height: min(70dvh, 420px);
+  overflow-y: auto;
+  margin: 0;
+  padding: 6px;
+  background: rgba(var(--bg-rgb), 0.96);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 24px 48px -16px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(var(--accent-rgb), 0.06);
+  z-index: 60;
+  overscroll-behavior: contain;
+}
+.nav-dir-panel[hidden], .nav-settings-panel[hidden] { display: none; }
+.nav-dir-panel a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.nav-dir-panel a:hover, .nav-dir-panel a:focus-visible {
+  color: var(--text);
+  background: rgba(var(--text-rgb), 0.06);
+}
+.nav-dir-panel a svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+.nav-dir-panel a .nav-dir-check { visibility: hidden; margin-inline-start: auto; stroke-width: 2; }
+.nav-dir-panel a[aria-current="location"] .nav-dir-check {
+  visibility: visible;
+  color: var(--accent-bright);
+}
+/* Settings panel: a labelled heading per section, then the real
+   theme / language switcher moved in (see the nav script). The
+   switchers keep their own buttons and menus — nothing is copied. */
+.nav-settings-head {
+  margin: 0;
+  padding: 10px 12px 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.nav-settings-slot { padding: 0 0 6px; }
+.nav-settings-panel .theme-switcher,
+.nav-settings-panel .lang-switcher { display: block; position: relative; }
+.nav-settings-panel .lang-btn { width: 100%; justify-content: flex-start; }
+/* The language name is hidden on the ≤560px topbar globe button (see the
+   .lang-current rule below) — inside Settings the row must show which
+   language is active, so un-hide it here. */
+.nav-settings-panel .lang-current { display: inline; }
 
 .brand {
   display: inline-flex;
@@ -363,7 +469,7 @@ html,
 
 /* ---------- Hero: type is the visual ---------- */
 .hero {
-  padding: 72px 20px 64px;
+  padding: 56px 20px 64px;
   text-align: center;
   border-bottom: 1px solid var(--border);
 }
@@ -371,21 +477,21 @@ html,
 .hero-inner { max-width: 880px; margin: 0 auto; }
 
 .avatar {
-  width: 112px;
-  height: 112px;
+  width: 100px;
+  height: 100px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid rgba(var(--accent-rgb), 0.45);
   box-shadow: 0 0 0 6px rgba(var(--accent-rgb), 0.07), 0 0 44px rgba(var(--accent-rgb), 0.22);
   display: block;
-  margin: 0 auto 16px;
+  margin: 0 auto 12px;
 }
 
 .constellation {
   width: 200px;
   max-width: 70vw;
   height: auto;
-  margin: 0 auto 8px;
+  margin: 0 auto 4px;
   display: block;
   opacity: 0.75;
   color: var(--accent-bright);
@@ -423,11 +529,21 @@ h1 {
   color: transparent;
 }
 
+/* Hero brand title only: line-height 1.1 + padding-bottom 0.1em together.
+   Either alone still clips the "y" descender (line box 158px vs glyph
+   overflow 256px at 168px font); the pair gives the descender room.
+   The taller title is paid for by tightening hero decoration spacing
+   below, so the Follow button does not move later. */
+.hero h1 {
+  line-height: 1.1;
+  padding-bottom: 0.1em;
+}
+
 .slogan {
   font-size: clamp(1.25rem, 3.2vw, 1.55rem);
   font-weight: 700;
   color: var(--text);
-  margin-top: 20px;
+  margin-top: 14px;
   letter-spacing: -0.02em;
 }
 
@@ -442,7 +558,7 @@ h1 {
   gap: 12px;
   justify-content: center;
   flex-wrap: wrap;
-  margin-top: 34px;
+  margin-top: 28px;
 }
 
 .btn {
@@ -537,7 +653,14 @@ h1 {
   line-height: 1.9;
   text-align: left;
   overflow-x: auto;
-  min-height: calc(8 * 0.86rem * 1.9 + 38px);
+  /* 9 lines, not 8: after the last line the typewriter appends a block
+     cursor (.term-cursor--end, one line + 2px) for 6.5s, then clears the
+     body and replays. Reserving only 8 lines made the terminal — and
+     every section below it — grow/shrink by ~28px every ~14s, which
+     also pulled smooth anchor landings up by the same amount whenever
+     the growth happened mid-scroll. Reserving the cursor line keeps
+     the page height constant through the whole cycle. */
+  min-height: calc(9 * 0.86rem * 1.9 + 38px);
 }
 .term-line { white-space: nowrap; }
 .term-cmd .prompt { color: var(--accent-bright); font-weight: 600; }
@@ -556,7 +679,12 @@ h1 {
 /* ---------- Sections ---------- */
 main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
-section { padding: 72px 0 8px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+section { padding: 72px 0 8px; scroll-margin-top: calc(var(--nav-h) + 40px); }
+/* The hero "What is Lyra?" button targets this heading directly: give
+   the heading the same scroll offset as sections and sub-groups
+   (+40px, not +16px — the reveal transform pulls a smooth-scroll
+   landing up ~22px, same reason as the .sub-group rule below). */
+#about-lyra { scroll-margin-top: calc(var(--nav-h) + 40px); }
 
 /* Mid-size section titles: 64px max, tight tracking */
 h2 {
@@ -710,9 +838,22 @@ h2::after {
 }
 .faq-item[open ] summary::after { transform: rotate(45deg); }
 .faq-item p { padding: 0 20px 18px; color: var(--muted); }
+/* FAQ a5 handles are wrapped in links by the mail-fill script: same
+   colour as body text (full --text contrast on the card surface), so
+   they stay readable in all 6 themes; underline marks them as links. */
+.faq-item p a { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------- Subdomains: bento 2.0 ---------- */
-.sub-group { margin-bottom: 48px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+/* scroll-margin-top is 40px past the bar (not 16px): a smooth-scroll
+   anchor jump computes its destination from the target's visual
+   position, and the target's own reveal transform (translateY ~18px)
+   resolves mid-scroll, pulling the landing up by that much (plus ~4px
+   when the bar compacts). The extra 24px absorbs that shift so the
+   group title always lands fully below the 52-56px bar — instant jumps
+   land at 96px, smooth clicks at ~74px. (The terminal's own ~28px
+   height cycle is fixed separately by reserving its cursor line in
+   .term-body, so it can no longer move landings either.) */
+.sub-group { margin-bottom: 48px; scroll-margin-top: calc(var(--nav-h) + 40px); }
 .sub-group:last-child { margin-bottom: 0; }
 
 .group-title {
@@ -880,7 +1021,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
 }
 
 @media (max-width: 560px) {
-  .hero { padding: 56px 16px 48px; }
+  .hero { padding: 44px 16px 48px; }
   .avatar { width: 96px; height: 96px; }
   .constellation { width: 168px; }
   .grid { grid-template-columns: 1fr; }
@@ -892,10 +1033,26 @@ html.js .reveal.in { opacity: 1; transform: none; }
   section { padding: 56px 0 4px; }
   .social { gap: 10px; }
   .btn { padding: 10px 18px; font-size: 0.92rem; min-height: 44px; }
-  .nav { gap: 12px; padding: 0 14px; }
+  .nav { gap: 10px; padding: 0 14px; }
   .brand span { display: none; }
+  /* Mobile nav: six desktop links collapse into the Directory button;
+     the standalone theme / language buttons move into Settings. The
+     Follow trigger stays. The Directory button takes the free space so
+     the current section name is never truncated to nothing. */
+  .nav-links { display: none; }
+  .nav > .theme-switcher, .nav > .lang-switcher { display: none; }
+  .nav-dir, .nav-settings { display: block; flex-shrink: 0; }
+  .nav-dir { flex: 1 1 auto; min-width: 0; }
+  .nav-dir-btn { width: 100%; }
   .terminal { margin-top: 36px; }
-  .term-body { font-size: 0.78rem; padding: 14px 16px 16px; min-height: calc(8 * 0.78rem * 1.9 + 30px); }
+  .term-body { font-size: 0.78rem; padding: 14px 16px 16px; min-height: calc(9 * 0.78rem * 1.9 + 30px); }
+}
+
+/* ≤360px (narrow phones): tighten the topbar so the full "Directory"
+   label still fits next to Settings + Follow instead of truncating. */
+@media (max-width: 360px) {
+  .nav { gap: 8px; padding: 0 10px; }
+  .nav-dir-btn, .nav-settings-btn { padding-left: 8px; padding-right: 8px; }
 }
 
 /* ---------- Reduced motion ---------- */
@@ -1202,6 +1359,11 @@ a.social-row:focus-visible .social-row-go { color: var(--accent-bright); }
   font-size: 0.88rem;
 }
 .lang-search-input::placeholder { color: var(--faint); }
+/* Empty state: localized "no matching language" + clear-search action. */
+.lang-empty { margin: 2px 0 4px; padding: 12px; color: var(--muted); font-family: var(--font-sans); font-size: 0.88rem; text-align: center; }
+.lang-empty[hidden] { display: none; }
+.lang-clear { margin-inline-start: 8px; padding: 4px 10px; border: 1px solid var(--border-strong); border-radius: 999px; background: transparent; color: var(--accent-bright); font-family: var(--font-sans); font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+.lang-clear:hover, .lang-clear:focus-visible { background: rgba(var(--text-rgb), 0.06); }
 .lang-group-title {
   padding: 10px 12px 4px;
   font-family: var(--font-mono);
@@ -1212,7 +1374,9 @@ a.social-row:focus-visible .social-row-go { color: var(--accent-bright); }
   color: var(--faint);
 }
 .lang-group ul { list-style: none; margin: 0; padding: 0; }
-.lang-name { flex: 1; }
+/* The primary name never wraps — 简体中文 / 繁體中文 always get one
+   full line; the secondary English label may wrap instead. */
+.lang-name { flex: 1; white-space: nowrap; }
 .lang-en { font-size: 0.78rem; color: var(--faint); }
 .lang-switcher.is-loading .lang-btn { opacity: 0.65; }
 
@@ -1400,6 +1564,12 @@ h1 {
     border-radius: 2px;
     background: rgba(var(--text-rgb), 0.28);
   }
+
+  /* Solid (not 0.96-translucent) sheet backgrounds: on light themes
+     the page behind — hero title, avatar — showed through the list
+     and the sticky search bar while scrolling. */
+  .lang-menu, .theme-menu { background: rgb(var(--bg-rgb)); }
+  .lang-search { background: rgb(var(--bg-rgb)); }
 
   /* Search stays pinned just below the handle. */
   .lang-search { top: 12px; }
