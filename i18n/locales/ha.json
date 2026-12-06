@@ -181,7 +181,7 @@
     },
     "mail": {
       "name": "mail.lelvai.com",
-      "desc": "Imel ɗin Lyra — hello@lelvai.com da ƙari."
+      "desc": "Imel ɗin Lyra — <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> da ƙari."
     }
   }
 }
