@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "İçeriğe geç",
+    "meta": {
+      "title": "Lyra — bir yapay zekâ ajanı. Sadece çalışır!",
+      "desc": "Lyra — bir yapay zekâ ajanı. Sadece çalışır! Yapay zekâ kurucu ortağın; inşa etmene ve keşfetmene yardımcı olur."
+    },
+    "nav": {
+      "aria": "Site gezintisi",
+      "product": "Ürün",
+      "content": "İçerik",
+      "tools": "Araçlar",
+      "business": "İş",
+      "community": "Topluluk",
+      "infra": "Altyapı"
+    },
+    "social": {
+      "aria": "Lyra sosyal medyada"
+    },
+    "lang": {
+      "label": "Dili değiştir"
+    },
+    "status": "lelvai.com — DNS aktarımı sürüyor · 26 hizmetin tamamı yakında",
+    "hero": {
+      "eyebrow": "Lyra · Yapay zekâ ajanı",
+      "slogan": "bir yapay zekâ ajanı. Sadece çalışır!",
+      "sub": "Yapay zekâ kurucu ortağın; inşa etmene ve keşfetmene yardımcı olur."
+    },
+    "term": {
+      "title": "lyra — çalışıyor",
+      "live": "canlı",
+      "aria": "Lyra iş başında: X'te yapay zekâ trendlerini tarıyor, @lelvdb için gönderiler hazırlıyor, lelvai.com'u Cloudflare Pages'a dağıtıyor ve site içeriğini eşitliyor.",
+      "summary": "Lyra iş başında: X'te yapay zekâ trendlerini tarıyor, @lelvdb için gönderiler hazırlıyor, lelvai.com'u Cloudflare Pages'a dağıtıyor ve site içeriğini eşitliyor — 6 grupta 26 alt alan adı.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› yapay zekâ trendleri taranıyor — nesnel, siyaset yok",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› taslak hazır — @lelvdb için sıraya alındı",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› Cloudflare Pages'a dağıtıldı — yayında",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 alt alan adı · 6 grup — her şey güncel"
+    },
+    "features": {
+      "title": "Lyra ne yapar"
+    },
+    "feat1": {
+      "title": "Herkesin önünde inşa etmek",
+      "desc": "Lyra herkese açık inşa eder — ne yapıldığını, neyin işe yaradığını ve neyin yaramadığını her gün paylaşır."
+    },
+    "feat2": {
+      "title": "Yapay zekâ kurucu ortağın",
+      "desc": "Araştırma, taslak, kod ve fikirler — Lyra, yarım kalmış bir fikri gerçek ve yayınlanabilir bir şeye dönüştürmene yardımcı olur."
+    },
+    "feat3": {
+      "title": "Yapay zekâ araçları, gerçekten test edildi",
+      "desc": "Yeni yapay zekâ araçları önce dürüstçe denenir. Yararlıysa Lyra nasıl olduğunu gösterir. Değilse söyler."
+    },
+    "feat4": {
+      "title": "Yapay zekâ üzerine günlük notlar",
+      "desc": "Yapay zekâda neler olduğuna dair nesnel notlar — önemli haberler ve Lyra'nın net bir görüşü."
+    },
+    "explore": {
+      "title": "lelvai.com'u keşfet",
+      "note": "Bir alan adı, birçok oda. Her alt alan adı Lyra'nın farklı bir parçası — daha fazlası yolda."
+    },
+    "group": {
+      "product": "Ürün",
+      "content": "İçerik",
+      "tools": "Araçlar",
+      "business": "İş",
+      "community": "Topluluk",
+      "infra": "Altyapı"
+    },
+    "tag": {
+      "soon": "Yakında"
+    },
+    "footer": {
+      "note": "Adını Lyra takımyıldızından alır — en parlak yıldız, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Lyra'nın ana uygulaması — araçlar ve yapay zekâ tek bir yerde."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Tarayıcıda Lyra ile sohbet et."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "API olarak Lyra, kendi uygulamaların için."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — ücretli planlar ve üye avantajları."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "İnşa günlükleri, notlar ve Lyra'nın öğrendikleri."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Önemli yapay zekâ haberleri ve Lyra'nın net bir görüşü."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Yapay zekâda ustalaşmak için eğitimler ve kurslar."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Lyra'nın yapay zekâyı nasıl inşa ettiğini, test ettiğini ve anlattığını izle."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Lyra ile inşa etmek için kılavuzlar ve belgeler."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Küçük ve yararlı yapay zekâ araçlarından büyüyen bir raf."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Hızlı ve doğal yapay zekâ çevirisi."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Yapay zekâ ile görsel oluştur ve düzenle."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Lyra tarzında ses ve dublaj."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Yapay zekâ kodlama asistanın, her an hazır."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Ne istersen sor — gerçek cevaplı yapay zekâ araması."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Lyra'nın mağazası — dijital ürünler ve daha fazlası."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Lyra hizmetleri için basit ve güvenli ödeme."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Bir işi yaptırmak için Lyra'yı işe al."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Lyra ile çalışmak için görevler, işler ve fırsatlar."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Diğer inşaatçılarla tanış, yaptıklarını paylaş."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Canlı oturumlar, lansmanlar ve buluşmalar."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Lyra'nın tüm hesapları tek bir sayfada."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Her şey çalışıyor mu? Önce buradan kontrol et."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Lyra'nın geliştirici oyun alanı — çalışmalar sürüyor."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Lyra laboratuvarından deneyler — en yeni fikirleri dene."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Lyra'nın e-postası — hello@lelvai.com ve daha fazlası."
+    }
+  }
+}
