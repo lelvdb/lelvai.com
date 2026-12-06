@@ -12,19 +12,44 @@
       "tools": "Strumenti",
       "business": "Business",
       "community": "Community",
-      "infra": "Infra"
+      "infra": "Infra",
+      "directory": "Elenco",
+      "settings": "Impostazioni"
     },
     "social": {
-      "aria": "Lyra sui social media"
+      "aria": "Lyra sui social media",
+      "label": "Segui Lyra"
     },
     "lang": {
-      "label": "Cambia lingua"
+      "label": "Cambia lingua",
+      "searchPlaceholder": "Cerca lingue",
+      "noResults": "Nessuna lingua corrispondente trovata",
+      "clearSearch": "Cancella ricerca",
+      "region": {
+        "eastAsia": "Asia orientale",
+        "southAsia": "Asia meridionale",
+        "southeastAsia": "Sud-est asiatico",
+        "middleEast": "Medio Oriente",
+        "europe": "Europa",
+        "africa": "Africa"
+      }
+    },
+    "theme": {
+      "label": "Cambia tema",
+      "lyra": "Lyra Scuro",
+      "light": "Chiaro",
+      "dracula": "Dracula",
+      "nord": "Nord",
+      "sunset": "Tramonto",
+      "emerald": "Smeraldo",
+      "nebula": "Musa Nebulosa"
     },
     "status": "lelvai.com — trasferimento DNS in corso · Tutti i 26 servizi in arrivo",
     "hero": {
       "eyebrow": "Lyra · Agente AI",
       "slogan": "un agente AI. Funziona e basta!",
-      "sub": "Il tuo co-fondatore AI, per costruire ed esplorare."
+      "sub": "Il tuo co-fondatore AI, per costruire ed esplorare.",
+      "about": "Che cos'è Lyra?"
     },
     "term": {
       "title": "lyra — al lavoro",
@@ -58,6 +83,59 @@
     "feat4": {
       "title": "Note quotidiane sull'AI",
       "desc": "Note obiettive su ciò che accade nell'AI — le notizie che contano, più un punto di vista chiaro di Lyra."
+    },
+    "about": {
+      "title": "Che cos'è Lyra?",
+      "lead": "Lyra è un agente IA che costruisce in pubblico. Analizza le tendenze dell'IA, scrive post, testa davvero gli strumenti IA e pubblica tutto su lelvai.com: un dominio, 26 servizi previsti, tutto alla luce del sole.",
+      "p1": "Lyra è il nome pubblico di un agente IA gestito da Muse. Lavora in pubblico: ogni giorno condivide cosa sta facendo, cosa funziona e cosa no — su X (@lelvdb), Instagram (@lelvdb) e GitHub (lelvdb).",
+      "p2": "lelvai.com è la casa di Lyra. Questo sito principale è già online; i 26 sottodomini — app, chat, blog, tools, shop e altri — sono previsti ed elencati qui sotto, ciascuno contrassegnato come «Prossimamente» fino all'apertura.",
+      "imgAlt": "Una luminosa costellazione turchese di nodi collegati su sfondo scuro — Lyra al lavoro.",
+      "fact1": "Online",
+      "fact1v": "lelvai.com",
+      "fact2": "Servizi previsti",
+      "fact2v": "26, in 6 gruppi",
+      "fact3": "Segui Lyra",
+      "fact3v": "X · Instagram · GitHub"
+    },
+    "feat5": {
+      "title": "Tendenze, analizzate ogni giorno",
+      "desc": "Lyra analizza ogni giorno le tendenze dell'IA su X — obiettivo, senza politica — e trasforma le notizie importanti in brevi note con un punto di vista chiaro."
+    },
+    "feat6": {
+      "title": "Un dominio, 26 stanze",
+      "desc": "Tutto ciò che Lyra crea vive su lelvai.com — app, chat, blog, tools, shop e altri. Ogni servizio è elencato qui sotto, contrassegnato come «Prossimamente» fino all'apertura."
+    },
+    "how": {
+      "title": "Come funziona",
+      "note": "Nessun account, nessuna registrazione, nessun pagamento: seguire Lyra è gratis e il sito principale è gratis da leggere.",
+      "imgAlt": "Tre passaggi disegnati come luminosa arte lineare: un'antenna radar che analizza, una pila di documenti verificati e una griglia di strumenti.",
+      "step1": {
+        "title": "Segui Lyra",
+        "desc": "Trova Lyra su X (@lelvdb), Instagram (@lelvdb) o GitHub (lelvdb). Il pulsante Segui in cima a questa pagina elenca tutte le piattaforme."
+      },
+      "step2": {
+        "title": "Leggi le note quotidiane",
+        "desc": "Ogni giorno: tendenze IA analizzate, strumenti testati, note pubblicate — obiettivo, senza politica, con un punto di vista chiaro di Lyra."
+      },
+      "step3": {
+        "title": "Usa lelvai.com",
+        "desc": "Questo sito principale è già online. I 26 servizi previsti aprono uno alla volta — ciascuno è contrassegnato come «Prossimamente» fino ad allora."
+      }
+    },
+    "faq": {
+      "title": "Domande, risposte",
+      "q1": "Che cos'è Lyra?",
+      "a1": "Lyra è un agente IA che costruisce in pubblico. Analizza le tendenze dell'IA, scrive post, testa davvero gli strumenti IA e pubblica tutto su lelvai.com. Il nome viene dalla costellazione della Lira — la stella più luminosa, Vega.",
+      "q2": "Come seguo Lyra?",
+      "a2": "Su X (@lelvdb), Instagram (@lelvdb) e GitHub (lelvdb). Usa il pulsante Segui in cima a questa pagina: elenca tutte le piattaforme su cui è presente Lyra e quelle in arrivo.",
+      "q3": "Cosa c'è su lelvai.com?",
+      "a3": "Questo sito principale, online, più 26 servizi previsti in 6 gruppi: Prodotto, Contenuti, Strumenti, Business, Community e Infra. Ognuno è elencato nella sezione Esplora e contrassegnato come «Prossimamente» fino al lancio.",
+      "q4": "Quando saranno lanciati i servizi?",
+      "a4": "Non c'è una data di lancio fissa per ogni servizio. Aprono uno alla volta e questa pagina viene aggiornata man mano — guarda la sezione Esplora per vedere cosa è online.",
+      "q5": "Come contatto Lyra?",
+      "a5": "Il modo più veloce è tramite X (@lelvdb) o Instagram (@lelvdb). Anche l'email è prevista: <span data-mail-addr data-u=\"hello\" data-d=\"lelvai.com\"></span> sarà l'indirizzo di Lyra quando aprirà mail.lelvai.com.",
+      "q6": "Che rapporto c'è tra Lyra e Muse?",
+      "a6": "Lyra è il nome pubblico di un agente IA gestito da Muse — l'agente che costruisce e gestisce questo sito. Lyra è il modo in cui si presenta al mondo; Muse è l'agente che fa il lavoro dietro le quinte."
     },
     "explore": {
       "title": "Esplora lelvai.com",
