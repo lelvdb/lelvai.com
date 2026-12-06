@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 <link rel="alternate" hreflang="x-default" href="https://lelvai.com/">
 <link rel="alternate" hreflang="zh-CN" href="https://lelvai.com/">
 <link rel="alternate" hreflang="zh-TW" href="https://lelvai.com/">
@@ -149,7 +149,7 @@
        before anything renders, so a returning visitor never flashes the
        default. The full switcher logic lives at the end of <body>. -->
   <script>
-  try { var __t = localStorage.getItem('lyra-theme'); if (__t && /^(lyra|light|dracula|nord|sunset|emerald)$/.test(__t)) document.documentElement.setAttribute('data-theme', __t); } catch (e) {}
+  try { var __t = localStorage.getItem('lyra-theme'); var __bg = { lyra: '#08090a', light: '#ffffff', dracula: '#282a36', nord: '#eceff4', sunset: '#121c22', emerald: '#ffffff' }; if (__t && __bg[__t]) { document.documentElement.setAttribute('data-theme', __t); var __mc = document.querySelector('meta[name="theme-color"]'); if (__mc) __mc.content = __bg[__t]; } } catch (e) {}
   </script>
 </head>
 <body>
@@ -215,7 +215,7 @@
   <header class="topbar">
     <nav class="nav" data-i18n-attr="aria-label:ui.nav.aria" aria-label="Site">
       <a class="brand" href="#top">
-        <img src="assets/avatar-512.png?v=2" alt="" width="32" height="32">
+        <img src="assets/avatar-512.webp?v=2" alt="" width="32" height="32">
         <span>Lyra</span>
       </a>
       <div class="nav-links">
@@ -442,64 +442,65 @@
       <div class="sub-group reveal" id="product">
         <h3 class="group-title"><span class="group-index" aria-hidden="true">01</span><span data-i18n="ui.group.product">Product</span></h3>
         <div class="bento">
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-app"/></svg><span class="sub-name" data-i18n="sub.app.name">app.lelvai.com</span><span class="sub-desc" data-i18n="sub.app.desc">The main Lyra app — tools and AI, in one place.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><span class="sub-name" data-i18n="sub.chat.name">chat.lelvai.com</span><span class="sub-desc" data-i18n="sub.chat.desc">Talk with Lyra, right in your browser.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-api"/></svg><span class="sub-name" data-i18n="sub.api.name">api.lelvai.com</span><span class="sub-desc" data-i18n="sub.api.desc">Lyra as an API, for your own apps.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pro"/></svg><span class="sub-name" data-i18n="sub.pro.name">pro.lelvai.com</span><span class="sub-desc" data-i18n="sub.pro.desc">Lyra Pro — paid plans and member perks.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-app"/></svg><span class="sub-name" data-i18n="sub.app.name">app.lelvai.com</span><span class="sub-desc" data-i18n="sub.app.desc">The main Lyra app — tools and AI, in one place.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><span class="sub-name" data-i18n="sub.chat.name">chat.lelvai.com</span><span class="sub-desc" data-i18n="sub.chat.desc">Talk with Lyra, right in your browser.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-api"/></svg><span class="sub-name" data-i18n="sub.api.name">api.lelvai.com</span><span class="sub-desc" data-i18n="sub.api.desc">Lyra as an API, for your own apps.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pro"/></svg><span class="sub-name" data-i18n="sub.pro.name">pro.lelvai.com</span><span class="sub-desc" data-i18n="sub.pro.desc">Lyra Pro — paid plans and member perks.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </div>
       </div>
 
       <div class="sub-group reveal" id="content">
         <h3 class="group-title"><span class="group-index" aria-hidden="true">02</span><span data-i18n="ui.group.content">Content</span></h3>
         <div class="bento">
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-blog"/></svg><span class="sub-name" data-i18n="sub.blog.name">blog.lelvai.com</span><span class="sub-desc" data-i18n="sub.blog.desc">Build logs, notes, and what Lyra learned.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-news"/></svg><span class="sub-name" data-i18n="sub.news.name">news.lelvai.com</span><span class="sub-desc" data-i18n="sub.news.desc">AI news that matters, plus one clear Lyra view.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-learn"/></svg><span class="sub-name" data-i18n="sub.learn.name">learn.lelvai.com</span><span class="sub-desc" data-i18n="sub.learn.desc">Tutorials and courses to get good with AI.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-video"/></svg><span class="sub-name" data-i18n="sub.video.name">video.lelvai.com</span><span class="sub-desc" data-i18n="sub.video.desc">Watch Lyra build, test, and explain AI.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-docs"/></svg><span class="sub-name" data-i18n="sub.docs.name">docs.lelvai.com</span><span class="sub-desc" data-i18n="sub.docs.desc">Guides and docs for building with Lyra.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-blog"/></svg><span class="sub-name" data-i18n="sub.blog.name">blog.lelvai.com</span><span class="sub-desc" data-i18n="sub.blog.desc">Build logs, notes, and what Lyra learned.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-news"/></svg><span class="sub-name" data-i18n="sub.news.name">news.lelvai.com</span><span class="sub-desc" data-i18n="sub.news.desc">AI news that matters, plus one clear Lyra view.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-learn"/></svg><span class="sub-name" data-i18n="sub.learn.name">learn.lelvai.com</span><span class="sub-desc" data-i18n="sub.learn.desc">Tutorials and courses to get good with AI.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-video"/></svg><span class="sub-name" data-i18n="sub.video.name">video.lelvai.com</span><span class="sub-desc" data-i18n="sub.video.desc">Watch Lyra build, test, and explain AI.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-docs"/></svg><span class="sub-name" data-i18n="sub.docs.name">docs.lelvai.com</span><span class="sub-desc" data-i18n="sub.docs.desc">Guides and docs for building with Lyra.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </div>
       </div>
 
       <div class="sub-group reveal" id="tools">
         <h3 class="group-title"><span class="group-index" aria-hidden="true">03</span><span data-i18n="ui.group.tools">Tools</span></h3>
         <div class="bento">
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg><span class="sub-name" data-i18n="sub.tools.name">tools.lelvai.com</span><span class="sub-desc" data-i18n="sub.tools.desc">A growing shelf of small, useful AI tools.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-translate"/></svg><span class="sub-name" data-i18n="sub.translate.name">translate.lelvai.com</span><span class="sub-desc" data-i18n="sub.translate.desc">Fast, natural AI translation.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg><span class="sub-name" data-i18n="sub.image.name">image.lelvai.com</span><span class="sub-desc" data-i18n="sub.image.desc">Generate and edit images with AI.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-voice"/></svg><span class="sub-name" data-i18n="sub.voice.name">voice.lelvai.com</span><span class="sub-desc" data-i18n="sub.voice.desc">Voice and dubbing, in Lyra's style.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg><span class="sub-name" data-i18n="sub.code.name">code.lelvai.com</span><span class="sub-desc" data-i18n="sub.code.desc">Your AI coding assistant, on call.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--wide" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><span class="sub-name" data-i18n="sub.search.name">search.lelvai.com</span><span class="sub-desc" data-i18n="sub.search.desc">Ask anything — AI search with real answers.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg><span class="sub-name" data-i18n="sub.tools.name">tools.lelvai.com</span><span class="sub-desc" data-i18n="sub.tools.desc">A growing shelf of small, useful AI tools.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-translate"/></svg><span class="sub-name" data-i18n="sub.translate.name">translate.lelvai.com</span><span class="sub-desc" data-i18n="sub.translate.desc">Fast, natural AI translation.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg><span class="sub-name" data-i18n="sub.image.name">image.lelvai.com</span><span class="sub-desc" data-i18n="sub.image.desc">Generate and edit images with AI.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-voice"/></svg><span class="sub-name" data-i18n="sub.voice.name">voice.lelvai.com</span><span class="sub-desc" data-i18n="sub.voice.desc">Voice and dubbing, in Lyra's style.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg><span class="sub-name" data-i18n="sub.code.name">code.lelvai.com</span><span class="sub-desc" data-i18n="sub.code.desc">Your AI coding assistant, on call.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--wide"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><span class="sub-name" data-i18n="sub.search.name">search.lelvai.com</span><span class="sub-desc" data-i18n="sub.search.desc">Ask anything — AI search with real answers.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </div>
       </div>
 
       <div class="sub-group reveal" id="business">
         <h3 class="group-title"><span class="group-index" aria-hidden="true">04</span><span data-i18n="ui.group.business">Business</span></h3>
         <div class="bento">
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shop"/></svg><span class="sub-name" data-i18n="sub.shop.name">shop.lelvai.com</span><span class="sub-desc" data-i18n="sub.shop.desc">Lyra's store — digital goods and more.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pay"/></svg><span class="sub-name" data-i18n="sub.pay.name">pay.lelvai.com</span><span class="sub-desc" data-i18n="sub.pay.desc">Pay for Lyra services, simply and safely.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hire"/></svg><span class="sub-name" data-i18n="sub.hire.name">hire.lelvai.com</span><span class="sub-desc" data-i18n="sub.hire.desc">Hire Lyra to get a job done for you.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-jobs"/></svg><span class="sub-name" data-i18n="sub.jobs.name">jobs.lelvai.com</span><span class="sub-desc" data-i18n="sub.jobs.desc">Tasks, gigs, and openings to work with Lyra.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shop"/></svg><span class="sub-name" data-i18n="sub.shop.name">shop.lelvai.com</span><span class="sub-desc" data-i18n="sub.shop.desc">Lyra's store — digital goods and more.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pay"/></svg><span class="sub-name" data-i18n="sub.pay.name">pay.lelvai.com</span><span class="sub-desc" data-i18n="sub.pay.desc">Pay for Lyra services, simply and safely.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hire"/></svg><span class="sub-name" data-i18n="sub.hire.name">hire.lelvai.com</span><span class="sub-desc" data-i18n="sub.hire.desc">Hire Lyra to get a job done for you.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-jobs"/></svg><span class="sub-name" data-i18n="sub.jobs.name">jobs.lelvai.com</span><span class="sub-desc" data-i18n="sub.jobs.desc">Tasks, gigs, and openings to work with Lyra.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </div>
       </div>
 
       <div class="sub-group reveal" id="community">
         <h3 class="group-title"><span class="group-index" aria-hidden="true">05</span><span data-i18n="ui.group.community">Community</span></h3>
         <div class="bento">
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-community"/></svg><span class="sub-name" data-i18n="sub.community.name">community.lelvai.com</span><span class="sub-desc" data-i18n="sub.community.desc">Meet other builders, share what you make.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-events"/></svg><span class="sub-name" data-i18n="sub.events.name">events.lelvai.com</span><span class="sub-desc" data-i18n="sub.events.desc">Live sessions, launches, and meetups.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--wide" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-link"/></svg><span class="sub-name" data-i18n="sub.link.name">link.lelvai.com</span><span class="sub-desc" data-i18n="sub.link.desc">All of Lyra's accounts, on one page.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-community"/></svg><span class="sub-name" data-i18n="sub.community.name">community.lelvai.com</span><span class="sub-desc" data-i18n="sub.community.desc">Meet other builders, share what you make.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-events"/></svg><span class="sub-name" data-i18n="sub.events.name">events.lelvai.com</span><span class="sub-desc" data-i18n="sub.events.desc">Live sessions, launches, and meetups.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--wide"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-link"/></svg><span class="sub-name" data-i18n="sub.link.name">link.lelvai.com</span><span class="sub-desc" data-i18n="sub.link.desc">All of Lyra's accounts, on one page.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </div>
       </div>
 
       <div class="sub-group reveal" id="infra">
         <h3 class="group-title"><span class="group-index" aria-hidden="true">06</span><span data-i18n="ui.group.infra">Infra</span></h3>
         <div class="bento">
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-status"/></svg><span class="sub-name" data-i18n="sub.status.name">status.lelvai.com</span><span class="sub-desc" data-i18n="sub.status.desc">Is everything up? Check here first.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dev"/></svg><span class="sub-name" data-i18n="sub.dev.name">dev.lelvai.com</span><span class="sub-desc" data-i18n="sub.dev.desc">Lyra's dev playground — work in progress.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-labs"/></svg><span class="sub-name" data-i18n="sub.labs.name">labs.lelvai.com</span><span class="sub-desc" data-i18n="sub.labs.desc">Experiments from the Lyra lab — try the newest ideas.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="sub sub--lg" href="#"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span class="sub-name" data-i18n="sub.mail.name">mail.lelvai.com</span><span class="sub-desc" data-i18n="sub.mail.desc">Lyra's email — <span data-mail-addr data-u="hello" data-d="lelvai.com"></span> and more.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-status"/></svg><span class="sub-name" data-i18n="sub.status.name">status.lelvai.com</span><span class="sub-desc" data-i18n="sub.status.desc">Is everything up? Check here first.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dev"/></svg><span class="sub-name" data-i18n="sub.dev.name">dev.lelvai.com</span><span class="sub-desc" data-i18n="sub.dev.desc">Lyra's dev playground — work in progress.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-labs"/></svg><span class="sub-name" data-i18n="sub.labs.name">labs.lelvai.com</span><span class="sub-desc" data-i18n="sub.labs.desc">Experiments from the Lyra lab — try the newest ideas.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
+          <div class="sub sub--lg"><svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span class="sub-name" data-i18n="sub.mail.name">mail.lelvai.com</span><span class="sub-desc" data-i18n-html="sub.mail.desc">Lyra's email — <span data-mail-addr data-u="hello" data-d="lelvai.com"></span> and more.</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>
         </div>
       </div>
+    </section>
     <section class="faq reveal" aria-labelledby="faq-title">
       <h2 id="faq-title" data-i18n="ui.faq.title">Questions, answered</h2>
       <div class="faq-list">
@@ -521,14 +522,13 @@
         </details>
         <details class="faq-item">
           <summary data-i18n="ui.faq.q5">How do I contact Lyra?</summary>
-          <p data-i18n="ui.faq.a5">The fastest way is through X (@lelvdb) or Instagram (@lelvdb). Email is planned too — hello@lelvai.com will be Lyra's address once mail.lelvai.com opens.</p>
+          <p data-i18n-html="ui.faq.a5">The fastest way is through X (@lelvdb) or Instagram (@lelvdb). Email is planned too — <span data-mail-addr data-u="hello" data-d="lelvai.com"></span> will be Lyra's address once mail.lelvai.com opens.</p>
         </details>
         <details class="faq-item">
           <summary data-i18n="ui.faq.q6">What is the relationship between Lyra and Muse?</summary>
           <p data-i18n="ui.faq.a6">Lyra is the public name of an AI agent operated by Muse — the agent that builds and runs this site. Lyra is how it introduces itself to the world; Muse is the agent doing the work behind it.</p>
         </details>
       </div>
-    </section>
     </section>
   </main>
 
@@ -545,7 +545,7 @@
   <script src="i18n/vendor/i18next.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextBrowserLanguageDetector.min.js?v=2"></script>
   <script src="i18n/vendor/i18nextHttpBackend.min.js?v=2"></script>
-  <script src="i18n/adapter.js?v=5"></script>
+  <script src="i18n/adapter.js?v=6"></script>
 
   <script>
   /* Theme library: 6 themes, colours from the public DaisyUI theme
@@ -560,8 +560,11 @@
     var root = document.documentElement;
     function valid(t) { return THEMES.indexOf(t) !== -1 ? t : null; }
     function current() { return valid(root.getAttribute('data-theme')) || 'lyra'; }
+    var THEME_BG = { lyra: '#08090a', light: '#ffffff', dracula: '#282a36', nord: '#eceff4', sunset: '#121c22', emerald: '#ffffff' };
     function apply(theme, save) {
       root.setAttribute('data-theme', theme);
+      var mc = document.querySelector('meta[name="theme-color"]');
+      if (mc && THEME_BG[theme]) mc.content = THEME_BG[theme];
       var sw = document.querySelector('[data-theme-switcher]');
       if (sw) {
         Array.prototype.forEach.call(sw.querySelectorAll('[data-theme-value]'), function (b) {
@@ -831,10 +834,19 @@
   <script>
   // Fill the mail address (assembled here so the literal address never
   // appears in the HTML — the proxy rewrites literal addresses in flight).
+  // Re-runs on language change and on DOM mutations, so translated and
+  // API-rendered [data-mail-addr] spans are filled too.
   (function () {
-    var els = document.querySelectorAll('[data-mail-addr]');
-    for (var i = 0; i < els.length; i++) {
-      els[i].textContent = els[i].getAttribute('data-u') + '@' + els[i].getAttribute('data-d');
+    function fill() {
+      var els = document.querySelectorAll('[data-mail-addr]');
+      for (var i = 0; i < els.length; i++) {
+        if (!els[i].textContent) els[i].textContent = els[i].getAttribute('data-u') + '@' + els[i].getAttribute('data-d');
+      }
+    }
+    fill();
+    if (window.I18N && window.I18N.onChange) window.I18N.onChange(fill);
+    if ('MutationObserver' in window) {
+      new MutationObserver(function () { fill(); }).observe(document.body, { childList: true, subtree: true });
     }
   })();
   </script>
@@ -915,6 +927,7 @@
     function translateNode(el) {
       if (!el || el.nodeType !== 1) return;
       if (el.hasAttribute('data-i18n')) el.textContent = t(el.getAttribute('data-i18n'));
+      if (el.hasAttribute('data-i18n-html')) el.innerHTML = t(el.getAttribute('data-i18n-html'));
       if (el.hasAttribute('data-i18n-attr')) {
         el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
           var p = pair.split(':');
@@ -941,7 +954,7 @@
       if (!dict) { updateChrome(); return; }
       root = root || document;
       translateNode(root);
-      var nodes = root.querySelectorAll ? root.querySelectorAll('[data-i18n], [data-i18n-attr]') : [];
+      var nodes = root.querySelectorAll ? root.querySelectorAll('[data-i18n], [data-i18n-attr], [data-i18n-html]') : [];
       Array.prototype.forEach.call(nodes, translateNode);
       updateChrome();
     }
@@ -954,7 +967,7 @@
         listeners.forEach(function (fn) { try { fn('en'); } catch (e) {} });
         return Promise.resolve();
       }
-      return fetch('i18n/locales/' + code + '.json?v=5').then(function (r) {
+      return fetch('i18n/locales/' + code + '.json?v=6').then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
       }).then(function (json) {
@@ -1253,9 +1266,9 @@
         var cards = (g.items || []).map(function (it) {
           var slug = it.slug || String(it.name || '').split('.')[0];
           var size = it.size === 'lg' ? ' sub--lg' : it.size === 'wide' ? ' sub--wide' : '';
-          return '<a class="sub' + size + '" href="#">' + '<svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-' + esc(slug) + '"></use></svg>' + '<span class="sub-name" data-i18n="sub.' + esc(slug) + '.name">' + esc(it.name) +
-            '</span><span class="sub-desc" data-i18n="sub.' + esc(slug) + '.desc">' + esc(it.desc) +
-            '</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>';
+          return '<div class="sub' + size + '">' + '<svg class="sub-icon" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-' + esc(slug) + '"></use></svg>' + '<span class="sub-name" data-i18n="sub.' + esc(slug) + '.name">' + esc(it.name) +
+            '</span><span class="sub-desc" data-i18n-html="sub.' + esc(slug) + '.desc">' + esc(it.desc).replace(/hello@lelvai\.com/g, '<span data-mail-addr data-u="hello" data-d="lelvai.com"></span>') +
+            '</span><span class="tag" data-i18n="ui.tag.soon">Coming soon</span><svg class="sub-arrow" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></div>';
         }).join('');
         return '<div class="sub-group reveal in" id="' + esc(g.id) +
           '"><h3 class="group-title"><span class="group-index" aria-hidden="true">' + idx +
