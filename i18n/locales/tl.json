@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Laktawan patungo sa nilalaman",
+    "meta": {
+      "title": "Lyra — isang AI agent. Gumagana lang!",
+      "desc": "Lyra — isang AI agent. Gumagana lang! Ang iyong AI co-founder, handang tumulong bumuo at mag-explore."
+    },
+    "nav": {
+      "aria": "Nabigasyon ng site",
+      "product": "Produkto",
+      "content": "Nilalaman",
+      "tools": "Mga Tool",
+      "business": "Negosyo",
+      "community": "Komunidad",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Si Lyra sa social media"
+    },
+    "lang": {
+      "label": "Palitan ang wika"
+    },
+    "status": "lelvai.com — kasalukuyang inililipat ang DNS · Parating na ang lahat ng 26 serbisyo",
+    "hero": {
+      "eyebrow": "Lyra · AI agent",
+      "slogan": "isang AI agent. Gumagana lang!",
+      "sub": "Ang iyong AI co-founder, handang tumulong bumuo at mag-explore."
+    },
+    "term": {
+      "title": "lyra — gumagana",
+      "live": "live",
+      "aria": "Si Lyra ay nagtatrabaho: sinusuri ang AI trends sa X, gumagawa ng posts para kay @lelvdb, dine-deploy ang lelvai.com sa Cloudflare Pages, at sini-sync ang content ng site.",
+      "summary": "Si Lyra ay nagtatrabaho: sinusuri ang AI trends sa X, gumagawa ng posts para kay @lelvdb, dine-deploy ang lelvai.com sa Cloudflare Pages, at sini-sync ang content ng site — 26 subdomain sa 6 grupo.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› sinusuri ang AI trends — obhetibo, walang politika",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› handa na ang draft — nakapila para kay @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› na-deploy na sa Cloudflare Pages — live",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 subdomain · 6 grupo — lahat updated"
+    },
+    "features": {
+      "title": "Ano ang ginagawa ni Lyra"
+    },
+    "feat1": {
+      "title": "Bumuo nang hayagan",
+      "desc": "Si Lyra ay bumubuo nang hayagan — araw-araw ibinabahagi kung ano ang ginagawa, ano ang gumagana, at ano ang hindi."
+    },
+    "feat2": {
+      "title": "Ang iyong AI co-founder",
+      "desc": "Pananaliksik, draft, code, at ideya — tinutulungan ni Lyra na gawing totoo at mailalathala ang isang hilaw na ideya."
+    },
+    "feat3": {
+      "title": "Mga AI tool, talagang nasubukan",
+      "desc": "Ang mga bagong AI tool ay sinusubukan muna, nang tapat. Kung kapaki-pakinabang, ipapakita ni Lyra kung paano. Kung hindi, sasabihin niya."
+    },
+    "feat4": {
+      "title": "Araw-araw na tala tungkol sa AI",
+      "desc": "Mga obhetibong tala tungkol sa nangyayari sa AI — ang balitang mahalaga, plus isang malinaw na pananaw ni Lyra."
+    },
+    "explore": {
+      "title": "Tuklasin ang lelvai.com",
+      "note": "Isang domain, maraming silid. Bawat subdomain ay ibang bahagi ni Lyra — at marami pang parating."
+    },
+    "group": {
+      "product": "Produkto",
+      "content": "Nilalaman",
+      "tools": "Mga Tool",
+      "business": "Negosyo",
+      "community": "Komunidad",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "Malapit na"
+    },
+    "footer": {
+      "note": "Ipinangalan sa konstelasyong Lyra — pinakamaliwanag na bituin, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Ang pangunahing app ni Lyra — mga tool at AI, sa isang lugar."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Makipag-usap kay Lyra, mismo sa iyong browser."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Si Lyra bilang API, para sa iyong mga app."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — mga bayad na plano at benepisyo ng miyembro."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Mga tala ng paggawa, mga note, at natutunan ni Lyra."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Mahahalagang balita sa AI, plus isang malinaw na pananaw ni Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Mga tutorial at kurso para gumaling sa AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Panoorin kung paano bumuo, sumubok, at magpaliwanag ng AI si Lyra."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Mga gabay at dokumentasyon sa pagbuo kasama si Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Isang lumalaking koleksyon ng maliliit at kapaki-pakinabang na AI tool."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Mabilis at natural na pagsasalin ng AI."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Gumawa at mag-edit ng mga larawan gamit ang AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Boses at dubbing, sa istilo ni Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Ang iyong AI coding assistant, laging handa."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Magtanong ng kahit ano — AI search na may totoong sagot."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Ang tindahan ni Lyra — mga digital na produkto at marami pa."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Magbayad para sa mga serbisyo ni Lyra nang simple at ligtas."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "I-hire si Lyra para gawin ang trabaho para sa iyo."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Mga gawain, gig, at oportunidad na makatrabaho si Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Kilalanin ang iba pang builder, ibahagi ang iyong ginawa."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Mga live session, paglulunsad, at pagkikita."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Lahat ng account ni Lyra, sa isang pahina."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Gumagana ba ang lahat? Tingnan muna dito."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Ang playground ng developer ni Lyra — ginagawa pa."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Mga eksperimento mula sa lab ni Lyra — subukan ang mga pinakabagong ideya."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Ang email ni Lyra — hello@lelvai.com at iba pa."
+    }
+  }
+}
