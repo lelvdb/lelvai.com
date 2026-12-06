@@ -391,6 +391,19 @@ a { color: inherit; }
      round avatar — no circle crop, no border, no cover-crop. */
   object-fit: contain;
 }
+/* Nav mark per theme: the pack raster mark stays on the four dark
+   themes; the three light-background themes (light / nord / emerald)
+   use the v2 vector mark (assets/brand/lyra-mark-v2.svg), which was
+   verified on light and dark backgrounds — the dark pack silhouette
+   looks muddy on a light bar. The v2 img is lazy + display:none on
+   dark themes, so dark themes never download it. */
+.brand-mark--v2 { display: none; }
+[data-theme="light"] .brand-mark--pack,
+[data-theme="nord"] .brand-mark--pack,
+[data-theme="emerald"] .brand-mark--pack { display: none; }
+[data-theme="light"] .brand-mark--v2,
+[data-theme="nord"] .brand-mark--v2,
+[data-theme="emerald"] .brand-mark--v2 { display: block; }
 
 .nav-links {
   display: flex;
@@ -492,6 +505,15 @@ html,
 @media (max-width: 560px) {
   html[lang="en"] .statusbar [data-i18n="ui.status"] { display: none; }
   html[lang="en"] .statusbar .status-short { display: inline; }
+}
+
+/* 320px: the English short line measures 285px but its slot is only
+   ~272px (320 − 2×16 padding − dot − gap), so it wrapped to two lines
+   (59px). Shrink the strip only at <=360px — 393px keeps its 39px
+   single line, and the copy is unchanged. At 0.7rem the short line is
+   ~256px against a ~282px slot. */
+@media (max-width: 360px) {
+  .statusbar { padding: 9px 12px; font-size: 0.7rem; gap: 7px; }
 }
 
 /* ---------- Hero: type is the visual ---------- */
@@ -1718,6 +1740,35 @@ h1 {
   display: block;
   width: 100%;
   height: auto;
+}
+/* RTL (ar / fa / ur / arz / apc / apd), desktop only: keep the text
+   column anchored LEFT, exactly as in LTR — the figure, mist and
+   gradient veil stay on the right. Fix direction chosen after measuring:
+   mirroring the figure to the left does NOT work on its own, because
+   the face sits at 67–89% inside the portrait: moved left, the face
+   lands at x 549–709, under the right-anchored text column (slogan
+   still overlapped 2727px², terminal 4266px²). Flipping the portrait
+   as well would fix the geometry but mirrors the artwork. Anchoring
+   the column left instead reuses the verified LTR geometry (face
+   990.7–1150.3 vs column ending at 640 → all overlaps 0 by
+   construction); only the text alignment flips to the right, which is
+   what Arabic readers expect. The constellation (margin-inline: 0)
+   and the buttons (justify-content: flex-start) both resolve to the
+   right edge in RTL, consistent with the right-aligned text.
+   Scoped to min-width 769px: below that the mobile block centres the
+   column (margin: 0 auto; text-align: center) and the portrait is an
+   in-flow centred <img> — mobile RTL was verified fine and must not
+   be touched. The terminal keeps direction:ltr via the existing RTL
+   rule. Audit of the other physical right/left rules in this file:
+   the nav panels / mobile sheets use left+right pairs (symmetric);
+   the skip link is a clipped 1px box (deliberate, commented);
+   .bg::after and .bg-blob are faint decorative glows; .sub-arrow
+   already has an RTL override; the nebula decors (stardust / ribbon /
+   star-trail / theme-trail) are aria-hidden ambience behind the
+   content (z-index 0, sections overflow:clip) and never cover text —
+   all left as-is. */
+@media (min-width: 769px) {
+  [dir="rtl"][data-theme="nebula"] .hero-inner { margin-inline-start: auto; text-align: right; }
 }
 /* Mobile portrait wrapper: hidden everywhere except Nebula <=768px
    (the rule in the mobile block below). A plain <div>: its height
