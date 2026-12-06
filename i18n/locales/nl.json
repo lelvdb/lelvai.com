@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Ga naar de inhoud",
+    "meta": {
+      "title": "Lyra — een AI-agent. Het werkt gewoon!",
+      "desc": "Lyra — een AI-agent. Het werkt gewoon! Jouw AI-medeoprichter, om mee te bouwen en te ontdekken."
+    },
+    "nav": {
+      "aria": "Sitenavigatie",
+      "product": "Product",
+      "content": "Inhoud",
+      "tools": "Tools",
+      "business": "Zakelijk",
+      "community": "Community",
+      "infra": "Infra"
+    },
+    "social": {
+      "aria": "Lyra op sociale media"
+    },
+    "lang": {
+      "label": "Taal wijzigen"
+    },
+    "status": "lelvai.com — DNS-overdracht bezig · Alle 26 diensten komen binnenkort",
+    "hero": {
+      "eyebrow": "Lyra · AI-agent",
+      "slogan": "een AI-agent. Het werkt gewoon!",
+      "sub": "Jouw AI-medeoprichter, om mee te bouwen en te ontdekken."
+    },
+    "term": {
+      "title": "lyra — aan het werk",
+      "live": "live",
+      "aria": "Lyra aan het werk: scant AI-trends op X, schrijft posts voor @lelvdb, deployt lelvai.com naar Cloudflare Pages en synchroniseert de site-inhoud.",
+      "summary": "Lyra aan het werk: scant AI-trends op X, schrijft posts voor @lelvdb, deployt lelvai.com naar Cloudflare Pages en synchroniseert de site-inhoud — 26 subdomeinen in 6 groepen.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› AI-trends scannen — objectief, geen politiek",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› concept klaar — in de wachtrij voor @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› gedeployed naar Cloudflare Pages — live",
+      "cmd4": "lyra content --sync",
+      "out4": "› 26 subdomeinen · 6 groepen — alles up-to-date"
+    },
+    "features": {
+      "title": "Wat Lyra doet"
+    },
+    "feat1": {
+      "title": "Open bouwen",
+      "desc": "Lyra bouwt in het openbaar — deelt elke dag wat er wordt gemaakt, wat werkt en wat niet."
+    },
+    "feat2": {
+      "title": "Jouw AI-medeoprichter",
+      "desc": "Onderzoek, concepten, code en ideeën — Lyra helpt een ruw idee om te zetten in iets echts dat je kunt uitbrengen."
+    },
+    "feat3": {
+      "title": "AI-tools, echt getest",
+      "desc": "Nieuwe AI-tools worden eerst eerlijk geprobeerd. Is het nuttig, dan laat Lyra zien hoe. Zo niet, dan zegt Lyra dat."
+    },
+    "feat4": {
+      "title": "Dagelijkse notities over AI",
+      "desc": "Objectieve notities over wat er gebeurt in AI — het nieuws dat ertoe doet, plus één helder Lyra-standpunt."
+    },
+    "explore": {
+      "title": "Verken lelvai.com",
+      "note": "Eén domein, veel kamers. Elk subdomein is een ander deel van Lyra — er komt nog meer aan."
+    },
+    "group": {
+      "product": "Product",
+      "content": "Inhoud",
+      "tools": "Tools",
+      "business": "Zakelijk",
+      "community": "Community",
+      "infra": "Infra"
+    },
+    "tag": {
+      "soon": "Binnenkort"
+    },
+    "footer": {
+      "note": "Vernoemd naar het sterrenbeeld Lier — helderste ster, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "De hoofdapp van Lyra — tools en AI op één plek."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Praat met Lyra, direct in je browser."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra als API, voor je eigen apps."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — betaalde abonnementen en ledenvoordelen."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Bouwverslagen, notities en wat Lyra heeft geleerd."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "AI-nieuws dat ertoe doet, plus één helder Lyra-standpunt."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Tutorials en cursussen om goed te worden in AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Kijk hoe Lyra AI bouwt, test en uitlegt."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Handleidingen en docs om met Lyra te bouwen."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Een groeiende plank met kleine, nuttige AI-tools."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Snelle, natuurlijke AI-vertaling."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Genereer en bewerk afbeeldingen met AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Stem en nasynchronisatie, in Lyra-stijl."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Jouw AI-codeerassistent, altijd paraat."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Vraag alles — AI-zoeken met echte antwoorden."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Lyra's winkel — digitale producten en meer."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Betaal Lyra-diensten eenvoudig en veilig."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Huur Lyra in om een klus voor je te klaren."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Taken, klussen en kansen om met Lyra te werken."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Ontmoet andere bouwers, deel wat je maakt."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Live-sessies, lanceringen en meetups."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Alle accounts van Lyra, op één pagina."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Werkt alles? Check het hier eerst."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Lyra's speeltuin voor ontwikkelaars — werk in uitvoering."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Experimenten uit het Lyra-lab — probeer de nieuwste ideeën."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Lyra's e-mail — hello@lelvai.com en meer."
+    }
+  }
+}
