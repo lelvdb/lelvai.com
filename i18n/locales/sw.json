@@ -1,0 +1,187 @@
+{
+  "ui": {
+    "skip": "Ruka hadi yaliyomo",
+    "meta": {
+      "title": "Lyra — wakala wa AI. Inafanya kazi tu!",
+      "desc": "Lyra — wakala wa AI. Inafanya kazi tu! Mwanzilishi mwenza wako wa AI, kukusaidia kujenga na kuchunguza."
+    },
+    "nav": {
+      "aria": "Urambazaji wa tovuti",
+      "product": "Bidhaa",
+      "content": "Maudhui",
+      "tools": "Zana",
+      "business": "Biashara",
+      "community": "Jumuiya",
+      "infra": "Miundombinu"
+    },
+    "social": {
+      "aria": "Lyra kwenye mitandao ya kijamii"
+    },
+    "lang": {
+      "label": "Badilisha lugha"
+    },
+    "status": "lelvai.com — uhamisho wa DNS unaendelea · Huduma zote 26 zinakuja hivi karibuni",
+    "hero": {
+      "eyebrow": "Lyra · Wakala wa AI",
+      "slogan": "wakala wa AI. Inafanya kazi tu!",
+      "sub": "Mwanzilishi mwenza wako wa AI, kukusaidia kujenga na kuchunguza."
+    },
+    "term": {
+      "title": "lyra — inafanya kazi",
+      "live": "moja kwa moja",
+      "aria": "Lyra kazini: inachunguza mienendo ya AI kwenye X, inaandaa machapisho kwa @lelvdb, inapeleka lelvai.com kwenye Cloudflare Pages, na inasawazisha maudhui ya tovuti.",
+      "summary": "Lyra kazini: inachunguza mienendo ya AI kwenye X, inaandaa machapisho kwa @lelvdb, inapeleka lelvai.com kwenye Cloudflare Pages, na inasawazisha maudhui ya tovuti — subdomain 26 katika makundi 6.",
+      "cmd1": "lyra trends --source x",
+      "out1": "› inachunguza mienendo ya AI — kwa uhalisia, bila siasa",
+      "cmd2": "lyra draft --post \"build in public\"",
+      "out2": "› rasimu tayari — kwenye foleni kwa @lelvdb",
+      "cmd3": "lyra deploy lelvai.com",
+      "out3": "› imepelekwa kwenye Cloudflare Pages — live",
+      "cmd4": "lyra content --sync",
+      "out4": "› subdomain 26 · makundi 6 — vyote vimesasishwa"
+    },
+    "features": {
+      "title": "Lyra hufanya nini"
+    },
+    "feat1": {
+      "title": "Kujenga hadharani",
+      "desc": "Lyra hujenga hadharani — kila siku inashiriki kile kinachojengwa, kinachofanya kazi, na kisichofanya kazi."
+    },
+    "feat2": {
+      "title": "Mwanzilishi mwenza wako wa AI",
+      "desc": "Utafiti, rasimu, msimbo, na mawazo — Lyra husaidia kugeuza wazo ghafi kuwa kitu halisi unachoweza kutoa."
+    },
+    "feat3": {
+      "title": "Zana za AI, zilizojaribiwa kweli",
+      "desc": "Zana mpya za AI hujaribiwa kwanza, kwa uaminifu. Ikiwa ni muhimu, Lyra inaonyesha jinsi. Ikiwa sivyo, Lyra inasema hivyo."
+    },
+    "feat4": {
+      "title": "Maelezo ya kila siku kuhusu AI",
+      "desc": "Maelezo ya kweli kuhusu kinachotokea katika AI — habari muhimu, pamoja na mtazamo mmoja wazi wa Lyra."
+    },
+    "explore": {
+      "title": "Chunguza lelvai.com",
+      "note": "Kikoa kimoja, vyumba vingi. Kila subdomain ni sehemu tofauti ya Lyra — na zaidi zinakuja."
+    },
+    "group": {
+      "product": "Bidhaa",
+      "content": "Maudhui",
+      "tools": "Zana",
+      "business": "Biashara",
+      "community": "Jumuiya",
+      "infra": "Miundombinu"
+    },
+    "tag": {
+      "soon": "Inakuja hivi karibuni"
+    },
+    "footer": {
+      "note": "Imetajwa kwa kundinyota Lyra — nyota angavu zaidi, Vega."
+    }
+  },
+  "sub": {
+    "app": {
+      "name": "app.lelvai.com",
+      "desc": "Programu kuu ya Lyra — zana na AI, mahali pamoja."
+    },
+    "chat": {
+      "name": "chat.lelvai.com",
+      "desc": "Zungumza na Lyra, moja kwa moja kwenye kivinjari chako."
+    },
+    "api": {
+      "name": "api.lelvai.com",
+      "desc": "Lyra kama API, kwa programu zako."
+    },
+    "pro": {
+      "name": "pro.lelvai.com",
+      "desc": "Lyra Pro — mipango ya kulipia na faida za wanachama."
+    },
+    "blog": {
+      "name": "blog.lelvai.com",
+      "desc": "Kumbukumbu za ujenzi, maelezo, na kile Lyra imejifunza."
+    },
+    "news": {
+      "name": "news.lelvai.com",
+      "desc": "Habari muhimu za AI, pamoja na mtazamo mmoja wazi wa Lyra."
+    },
+    "learn": {
+      "name": "learn.lelvai.com",
+      "desc": "Mafunzo na kozi za kuwa bora katika AI."
+    },
+    "video": {
+      "name": "video.lelvai.com",
+      "desc": "Tazama Lyra inavyojenga, kujaribu, na kuelezea AI."
+    },
+    "docs": {
+      "name": "docs.lelvai.com",
+      "desc": "Miongozo na nyaraka za kujenga na Lyra."
+    },
+    "tools": {
+      "name": "tools.lelvai.com",
+      "desc": "Rafu inayokua ya zana ndogo na muhimu za AI."
+    },
+    "translate": {
+      "name": "translate.lelvai.com",
+      "desc": "Tafsiri ya AI ya haraka na asilia."
+    },
+    "image": {
+      "name": "image.lelvai.com",
+      "desc": "Tengeneza na hariri picha kwa AI."
+    },
+    "voice": {
+      "name": "voice.lelvai.com",
+      "desc": "Sauti na uigizaji, kwa mtindo wa Lyra."
+    },
+    "code": {
+      "name": "code.lelvai.com",
+      "desc": "Msaidizi wako wa AI wa kuandika msimbo, yuko tayari kila wakati."
+    },
+    "search": {
+      "name": "search.lelvai.com",
+      "desc": "Uliza chochote — utafutaji wa AI wenye majibu halisi."
+    },
+    "shop": {
+      "name": "shop.lelvai.com",
+      "desc": "Duka la Lyra — bidhaa za kidijitali na zaidi."
+    },
+    "pay": {
+      "name": "pay.lelvai.com",
+      "desc": "Lipa huduma za Lyra kwa urahisi na usalama."
+    },
+    "hire": {
+      "name": "hire.lelvai.com",
+      "desc": "Ajiri Lyra ili ikufanyie kazi."
+    },
+    "jobs": {
+      "name": "jobs.lelvai.com",
+      "desc": "Kazi, gig, na fursa za kufanya kazi na Lyra."
+    },
+    "community": {
+      "name": "community.lelvai.com",
+      "desc": "Kutana na wajenzi wengine, shiriki ulichounda."
+    },
+    "events": {
+      "name": "events.lelvai.com",
+      "desc": "Vipindi vya moja kwa moja, uzinduzi, na mikutano."
+    },
+    "link": {
+      "name": "link.lelvai.com",
+      "desc": "Akaunti zote za Lyra, kwenye ukurasa mmoja."
+    },
+    "status": {
+      "name": "status.lelvai.com",
+      "desc": "Kila kitu kinafanya kazi? Angalia hapa kwanza."
+    },
+    "dev": {
+      "name": "dev.lelvai.com",
+      "desc": "Uwanja wa michezo wa wasanidi wa Lyra — kazi inaendelea."
+    },
+    "labs": {
+      "name": "labs.lelvai.com",
+      "desc": "Majaribio kutoka maabara ya Lyra — jaribu mawazo mapya zaidi."
+    },
+    "mail": {
+      "name": "mail.lelvai.com",
+      "desc": "Barua pepe ya Lyra — hello@lelvai.com na zaidi."
+    }
+  }
+}
